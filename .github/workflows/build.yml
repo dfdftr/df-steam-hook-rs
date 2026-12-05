@@ -2,25 +2,6 @@ name: Build
 
 on:
   workflow_dispatch:
-
-  push:
-    branches: ["main"]
-    paths:
-      - "Cargo.toml"
-      - "Cargo.lock"
-      - "rust-toolchain.toml"
-      - "src/**"
-      - ".github/workflows/build.yml"
-
-  pull_request:
-    branches: ["main"]
-    paths:
-      - "Cargo.toml"
-      - "Cargo.lock"
-      - "rust-toolchain.toml"
-      - "src/**"
-      - ".github/workflows/build.yml"
-
   workflow_call:
 
 env:
@@ -28,10 +9,7 @@ env:
 
 jobs:
   build:
-    strategy:
-      matrix:
-        os: [ubuntu-latest, windows-2022]
-    runs-on: ${{ matrix.os }}
+    runs-on: windows-2022
 
     steps:
       - uses: actions/checkout@v7
@@ -40,11 +18,9 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
-      - name: Install linux build deps
-        if: matrix.os == 'ubuntu-latest'
-        run: |
-          sudo apt install libxi-dev
-          sudo apt install libxtst-dev
+      - name: Apply log patch
+        shell: bash
+        run: cp patch/misslog.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
 
       - name: Build
         shell: bash
@@ -52,14 +28,6 @@ jobs:
 
       - name: Upload artifact (win)
         uses: actions/upload-artifact@v7
-        if: matrix.os == 'windows-latest'
         with:
           name: dfint_hook.dll
           path: ./target/release/dfint_hook.dll
-
-      - name: Upload artifact (linux)
-        uses: actions/upload-artifact@v7
-        if: matrix.os == 'ubuntu-latest'
-        with:
-          name: libdfint_hook.so
-          path: ./target/release/libdfint_hook.so
