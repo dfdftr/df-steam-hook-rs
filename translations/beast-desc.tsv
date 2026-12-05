@@ -1,0 +1,412 @@
+# русский перевод; источники: словарь автора, правки (corrections.tsv), модель. Строки без перевода пропущены.
+manual	core	A {1} composed of {2}.	{1} состоит из {2}.
+manual	core	A {1} with lidless eyes composed of {2}.	У {1} с глазами без век состоит из {2}.
+manual	core	A {1} with lidless eyes.	{1} с глазами без век.
+manual	core	A {1} with external ribs composed of {2}.	{1} с внешними рёбрами, состоящий из {2}.
+manual	core	A {1} with external ribs.	{1} с внешними рёбрами.
+manual	core	A {1} in humanoid form composed of {2}.	{1} в человекоподобную форму, состоящий из {2}.
+manual	core	A {1} in humanoid form.	Человекоподобный {1}.
+manual	core	A {1} in humanoid form with lidless eyes composed of {2}.	{1} в человекоподобной форме из {2}.
+manual	core	A {1} in humanoid form with lidless eyes.	Гуманоид с беззрачными {1}.
+manual	core	A {1} in humanoid form with external ribs composed of {2}.	{1} в человекоподобной форме с наружными ребрами из {2}.
+manual	core	A {1} in humanoid form with external ribs.	Человекоподобный {1} с внешними ребрами.
+manual	core	A {1} twisted into humanoid form composed of {2}.	Скрученный в человекоподобную форму {1} из {2}.
+manual	core	A {1} twisted into humanoid form.	Скрученный в человекоподобную форму {1}.
+manual	core	A {1} twisted into humanoid form with lidless eyes composed of {2}.	{1}, обращённый в человекоподобную форму, с безглазыми глазами из {2}.
+manual	core	A {1} twisted into humanoid form with lidless eyes.	{1}, обращённый в человекоподобную форму, с глазами без век.
+manual	core	A {1} twisted into humanoid form with external ribs composed of {2}.	{1}, обращённый в человекоподобную форму, с ребраминаружу из {2}.
+manual	core	A {1} twisted into humanoid form with external ribs.	{1}, обращённый в человекоподобную форму, с внешними рёбрами.
+manual	core	A great {1} composed of {2}.	Прекрасный {1} из {2}.
+manual	core	A great {1}.	Прекрасный {1}.
+manual	core	A great {1} with lidless eyes composed of {2}.	Прекрасный {1} с глазами без век из {2}.
+manual	core	A great {1} with lidless eyes.	Прекрасный {1} с глазами без век.
+manual	core	A great {1} with external ribs composed of {2}.	Прекрасный {1} с внешними рёбрами из {2}.
+manual	core	A great {1} with external ribs.	Прекрасный {1} с внешними рёбрами.
+manual	core	A great {1} in humanoid form composed of {2}.	Прекрасный {1} в человекоподобную форму из {2}.
+manual	core	A great {1} in humanoid form.	Прекрасный {1} в человекоподобную форму.
+manual	core	A great {1} in humanoid form with lidless eyes composed of {2}.	Прекрасный {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A great {1} in humanoid form with lidless eyes.	Прекрасный {1} в человекоподобную форму с глазами без век.
+manual	core	A great {1} in humanoid form with external ribs composed of {2}.	Прекрасный {1} в человекоподобной форме с ребраминаружу из {2}.
+manual	core	A great {1} in humanoid form with external ribs.	Прекрасный {1} в человекоподобную форму с внешними рёбрами.
+manual	core	A great {1} twisted into humanoid form composed of {2}.	Прекрасный {1}, обращённый в человекоподобную форму, из {2}.
+manual	core	A great {1} twisted into humanoid form.	Прекрасный {1} обращённый в человекоподобную форму.
+manual	core	A great {1} twisted into humanoid form with lidless eyes composed of {2}.	Прекрасный {1}, обращённый в человекоподобную форму, с безглазыми глазами из {2}.
+manual	core	A great {1} twisted into humanoid form with lidless eyes.	Возвышающийся {1} обращённый в человекоподобную форму с безглазыми глазами.
+manual	core	A great {1} twisted into humanoid form with external ribs composed of {2}.	Прекрасный {1} обращён в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A great {1} twisted into humanoid form with external ribs.	Возвышающийся {1} обращённый в человекоподобную форму с наружными ребрами.
+manual	core	A gigantic {1} composed of {2}.	Гигантский {1}, состоящий из {2}.
+manual	core	A gigantic {1}.	Гигантский {1}.
+manual	core	A gigantic {1} with lidless eyes composed of {2}.	Гигантский {1} с глазами без век из {2}.
+manual	core	A gigantic {1} with lidless eyes.	Гигантский {1} с глазами без век.
+manual	core	A gigantic {1} with external ribs composed of {2}.	Гигантский {1} с внешними рёбрами из {2}.
+manual	core	A gigantic {1} with external ribs.	Гигантский {1} с внешними рёбрами.
+manual	core	A gigantic {1} in humanoid form composed of {2}.	Гигантский {1} в человекоподобную форму из {2}.
+manual	core	A gigantic {1} in humanoid form.	Гигантский {1} в человекоподобную форму.
+manual	core	A gigantic {1} in humanoid form with lidless eyes composed of {2}.	Гигантский {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A gigantic {1} in humanoid form with lidless eyes.	Гигантский {1} в человекоподобную форму с глазами без век.
+manual	core	A gigantic {1} in humanoid form with external ribs composed of {2}.	Гигантский {1} в человекоподобной форме с ребраминаружу из {2}.
+manual	core	A gigantic {1} in humanoid form with external ribs.	Гигантский {1} в человекоподобной форме с внешними рёбрами.
+manual	core	A gigantic {1} twisted into humanoid form composed of {2}.	Гигантский {1} обращённый в человекоподобную форму из {2}.
+manual	core	A gigantic {1} twisted into humanoid form.	Гигантский {1} был обращён в человекоподобную форму.
+manual	core	A gigantic {1} twisted into humanoid form with lidless eyes composed of {2}.	Гигантский {1} обращён в человекоподобную форму с безглазыми глазами из {2}.
+manual	core	A gigantic {1} twisted into humanoid form with lidless eyes.	Гигантский {1} обращён в человекоподобную форму с безглазыми глазами.
+manual	core	A gigantic {1} twisted into humanoid form with external ribs composed of {2}.	Гигантский {1} обращён в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A gigantic {1} twisted into humanoid form with external ribs.	Гигантский {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	A towering {1} composed of {2}.	Возвышающийся {1}, состоящий из {2}.
+manual	core	A towering {1}.	Возвышающийся {1}.
+manual	core	A towering {1} with lidless eyes composed of {2}.	Возвышающийся {1} с глазами без век из {2}.
+manual	core	A towering {1} with lidless eyes.	Возвышающийся {1} с глазами без век.
+manual	core	A towering {1} with external ribs composed of {2}.	Возвышающийся {1} с внешними рёбрами из {2}.
+manual	core	A towering {1} with external ribs.	Возвышающийся {1} с внешними рёбрами.
+manual	core	A towering {1} in humanoid form composed of {2}.	Возвышающийся {1} в человекоподобную форму из {2}.
+manual	core	A towering {1} in humanoid form.	Возвышающийся {1} в человекоподобную форму.
+manual	core	A towering {1} in humanoid form with lidless eyes composed of {2}.	Возвышающийся {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A towering {1} in humanoid form with lidless eyes.	Возвышающийся {1} в человекоподобную форму с глазами без век.
+manual	core	A towering {1} in humanoid form with external ribs composed of {2}.	Возвышающийся {1} в человекоподобной форме с ребраминаружу из {2}.
+manual	core	A towering {1} in humanoid form with external ribs.	Возвышающийся {1} в человекоподобной форме с внешними рёбрами.
+manual	core	A towering {1} twisted into humanoid form composed of {2}.	Возвышающийся {1} обращённый в человекоподобную форму из {2}.
+manual	core	A towering {1} twisted into humanoid form.	Возвышающийся {1} обращён в человекоподобную форму.
+manual	core	A towering {1} twisted into humanoid form with lidless eyes composed of {2}.	Возвышающийся {1} обращён в человекоподобную форму с безглазыми глазами из {2}.
+manual	core	A towering {1} twisted into humanoid form with lidless eyes.	Возвышающийся {1} обращён в человекоподобную форму с безглазыми глазами.
+manual	core	A towering {1} twisted into humanoid form with external ribs composed of {2}.	Возвышающийся {1} обращён в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A towering {1} twisted into humanoid form with external ribs.	Возвышающийся {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	An enormous {1} composed of {2}.	Огромный {1}, состоящий из {2}.
+manual	core	An enormous {1}.	Огромный {1}.
+manual	core	An enormous {1} with lidless eyes composed of {2}.	Огромный {1} с глазами без век из {2}.
+manual	core	An enormous {1} with lidless eyes.	Огромный {1} с глазами без век.
+manual	core	An enormous {1} with external ribs composed of {2}.	Огромный {1} с внешними рёбрами из {2}.
+manual	core	An enormous {1} with external ribs.	Огромный {1} с внешними рёбрами.
+manual	core	An enormous {1} in humanoid form composed of {2}.	Огромный {1} в человекоподобную форму из {2}.
+manual	core	An enormous {1} in humanoid form.	Огромный {1} в человекоподобную форму.
+manual	core	An enormous {1} in humanoid form with lidless eyes composed of {2}.	Огромный {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	An enormous {1} in humanoid form with lidless eyes.	Огромный {1} в человекоподобной форме с глазами без век.
+manual	core	An enormous {1} in humanoid form with external ribs composed of {2}.	Огромный {1} в человекоподобной форме с внешними ребрами из {2}.
+manual	core	An enormous {1} in humanoid form with external ribs.	Огромный {1} в человекоподобной форме с внешними рёбрами.
+manual	core	An enormous {1} twisted into humanoid form composed of {2}.	Огромный {1} обращён в человекоподобную форму из {2}.
+manual	core	An enormous {1} twisted into humanoid form.	Огромный {1} обращён в человекоподобную форму.
+manual	core	An enormous {1} twisted into humanoid form with lidless eyes composed of {2}.	Огромный {1} обращён в человекоподобную форму с безглазыми глазами из {2}.
+manual	core	An enormous {1} twisted into humanoid form with lidless eyes.	Огромный {1} обращён в человекоподобную форму с безглазыми глазами.
+manual	core	An enormous {1} twisted into humanoid form with external ribs composed of {2}.	Огромный {1} обращён в человекоподобную форму с внешними ребрами из {2}.
+manual	core	An enormous {1} twisted into humanoid form with external ribs.	Огромный {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	A huge {1} composed of {2}.	Большой {1} из {2}.
+manual	core	A huge {1}.	Огромный {1}.
+manual	core	A huge {1} with lidless eyes composed of {2}.	Большой {1} с глазами без век из {2}.
+manual	core	A huge {1} with lidless eyes.	Большой {1} с глазами без век.
+manual	core	A huge {1} with external ribs composed of {2}.	Большой {1} с внешними рёбрами из {2}.
+manual	core	A huge {1} with external ribs.	Большой {1} с внешними рёбрами.
+manual	core	A huge {1} in humanoid form composed of {2}.	Хорошо сложенный {1} в человекоподобную форму из {2}.
+manual	core	A huge {1} in humanoid form.	Большой {1} в человекоподобную форму.
+manual	core	A huge {1} in humanoid form with lidless eyes composed of {2}.	Гигантский {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A huge {1} in humanoid form with lidless eyes.	Большой {1} в человекоподобную форму с глазами без век.
+manual	core	A huge {1} in humanoid form with external ribs composed of {2}.	Гигантский {1} в человекоподобной форме с наружными ребрами из {2}.
+manual	core	A huge {1} in humanoid form with external ribs.	Гигантский {1} в человекоподобную форму с внешними рёбрами.
+manual	core	A huge {1} twisted into humanoid form composed of {2}.	Огромный {1}, обращённый в человекоподобную форму, из {2}.
+manual	core	A huge {1} twisted into humanoid form.	Большой {1} обращённый в человекоподобную форму.
+manual	core	A huge {1} twisted into humanoid form with lidless eyes composed of {2}.	Гигантский {1}, обращённый в человекоподобную форму, с безглазыми глазами из {2}.
+manual	core	A huge {1} twisted into humanoid form with lidless eyes.	Гигантский {1} обращённый в человекоподобную форму с безглазыми глазами.
+manual	core	A huge {1} twisted into humanoid form with external ribs composed of {2}.	Гигантский {1}, обращённый в человекоподобную форму, с внешними ребрами из {2}.
+manual	core	A huge {1} twisted into humanoid form with external ribs.	Гигантский {1} обращённый в человекоподобную форму с наружными ребрами.
+manual	core	A very large {1} composed of {2}.	Очень большой {1}, состоящий из {2}.
+manual	core	A very large {1}.	Очень большой {1}.
+manual	core	A very large {1} with lidless eyes composed of {2}.	Большой {1} с глазами без век из {2}.
+manual	core	A very large {1} with lidless eyes.	Очень большой {1} с глазами без век.
+manual	core	A very large {1} with external ribs composed of {2}.	Очень большой {1} с внешними рёбрами из {2}.
+manual	core	A very large {1} with external ribs.	Очень большой {1} с внешними рёбрами.
+manual	core	A very large {1} in humanoid form composed of {2}.	Очень большой {1} в человекоподобную форму из {2}.
+manual	core	A very large {1} in humanoid form.	Очень большой {1} в человекоподобную форму.
+manual	core	A very large {1} in humanoid form with lidless eyes composed of {2}.	Очень большой {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A very large {1} in humanoid form with lidless eyes.	Очень большой {1} в человекоподобную форму с безглазыми глазами.
+manual	core	A very large {1} in humanoid form with external ribs composed of {2}.	Очень большой {1} в человекоподобной форме с внешними ребрами из {2}.
+manual	core	A very large {1} in humanoid form with external ribs.	Очень большой {1} в человекоподобную форму с внешними рёбрами.
+manual	core	A very large {1} twisted into humanoid form composed of {2}.	Очень большой {1} обращён в человекоподобную форму из {2}.
+manual	core	A very large {1} twisted into humanoid form.	Очень большой {1} обращён в человекоподобную форму.
+manual	core	A very large {1} twisted into humanoid form with lidless eyes composed of {2}.	Очень большой {1} обращён в человекоподобную форму с безглазыми глазами из {2}.
+manual	core	A very large {1} twisted into humanoid form with lidless eyes.	Очень большой {1} обращён в человекоподобную форму с безглазыми глазами.
+manual	core	A very large {1} twisted into humanoid form with external ribs composed of {2}.	Большой {1}, обращённый в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A very large {1} twisted into humanoid form with external ribs.	Очень большой {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	A large {1} composed of {2}.	Большой {1} из {2}.
+manual	core	A large {1}.	Большой {1}.
+manual	core	A large {1} with lidless eyes composed of {2}.	Большой {1} с глазами без век из {2}.
+manual	core	A large {1} with lidless eyes.	Большой {1} с безглазыми глазами.
+manual	core	A large {1} with external ribs composed of {2}.	Большой {1} с внешними рёбрами из {2}.
+manual	core	A large {1} with external ribs.	Большой {1} с внешними рёбрами.
+manual	core	A large {1} in humanoid form composed of {2}.	Большой {1} в человекоподобную форму из {2}.
+manual	core	A large {1} in humanoid form.	Большой {1} в человекоподобную форму.
+manual	core	A large {1} in humanoid form with lidless eyes composed of {2}.	Большой {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A large {1} in humanoid form with lidless eyes.	Большой {1} в человекоподобную форму с безглазыми глазами.
+manual	core	A large {1} in humanoid form with external ribs composed of {2}.	Большой {1} в человекоподобной форме с ребраминаружу из {2}.
+manual	core	A large {1} in humanoid form with external ribs.	Большой {1} в человекоподобную форму с внешними рёбрами.
+manual	core	A large {1} twisted into humanoid form composed of {2}.	Большой {1}, обращённый в человекоподобную форму, из {2}.
+manual	core	A large {1} twisted into humanoid form.	Большой {1} обращён в человекоподобную форму.
+manual	core	A large {1} twisted into humanoid form with lidless eyes composed of {2}.	Большой {1}, обращённый в человекоподобную форму, с безглазыми глазами из {2}.
+manual	core	A large {1} twisted into humanoid form with lidless eyes.	Большой {1} обращённый в человекоподобную форму с безглазыми глазами.
+manual	core	A large {1} twisted into humanoid form with external ribs composed of {2}.	Большой {1} обращён в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A large {1} twisted into humanoid form with external ribs.	Большой {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	A very small {1} composed of {2}.	Очень малый {1}, состоящий из {2}.
+manual	core	A very small {1}.	Очень малый {1}.
+manual	core	A very small {1} with lidless eyes composed of {2}.	Маленький {1} с глазами без век из {2}.
+manual	core	A very small {1} with lidless eyes.	Очень малый {1} с глазами без век.
+manual	core	A very small {1} with external ribs composed of {2}.	Очень малый {1} с внешними рёбрами из {2}.
+manual	core	A very small {1} with external ribs.	Очень малый {1} с внешними рёбрами.
+manual	core	A very small {1} in humanoid form composed of {2}.	Маленький {1} в человекоподобной форме из {2}.
+manual	core	A very small {1} in humanoid form.	Очень малый {1} в человекоподобную форму.
+manual	core	A very small {1} in humanoid form with lidless eyes composed of {2}.	Очень малый {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A very small {1} in humanoid form with lidless eyes.	Очень малый {1} в человекоподобную форму с безглазыми глазами.
+manual	core	A very small {1} in humanoid form with external ribs composed of {2}.	Очень малый {1} в человекоподобной форме с внешними ребрами из {2}.
+manual	core	A very small {1} in humanoid form with external ribs.	Очень малый {1} в человекоподобную форму с внешними рёбрами.
+manual	core	A very small {1} twisted into humanoid form composed of {2}.	Очень маленький {1} обращён в человекоподобную форму из {2}.
+manual	core	A very small {1} twisted into humanoid form.	Маленький {1} обращён в человекоподобную форму.
+manual	core	A very small {1} twisted into humanoid form with lidless eyes.	Очень маленький {1} обращён в человекоподобную форму с безглазыми глазами.
+manual	core	A very small {1} twisted into humanoid form with external ribs composed of {2}.	Маленький {1}, обращённый в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A very small {1} twisted into humanoid form with external ribs.	Очень маленький {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	A small {1} composed of {2}.	Малый {1} из {2}.
+manual	core	A small {1}.	Малый {1}.
+manual	core	A small {1} with lidless eyes composed of {2}.	Малый {1} с глазами без век из {2}.
+manual	core	A small {1} with lidless eyes.	Маленький {1} с глазами без век.
+manual	core	A small {1} with external ribs composed of {2}.	Малый {1} с внешними рёбрами из {2}.
+manual	core	A small {1} with external ribs.	Малый {1} с внешними рёбрами.
+manual	core	A small {1} in humanoid form composed of {2}.	Малый {1} в человекоподобную форму из {2}.
+manual	core	A small {1} in humanoid form with lidless eyes composed of {2}.	Малый {1} в человекоподобной форме с безглазыми глазами из {2}.
+manual	core	A small {1} in humanoid form with lidless eyes.	Малый {1} в человекоподобную форму с безглазыми глазами.
+manual	core	A small {1} in humanoid form with external ribs composed of {2}.	Малый {1} в человекоподобной форме с ребраминаружу из {2}.
+manual	core	A small {1} in humanoid form with external ribs.	Малый {1} в человекоподобную форму с внешними рёбрами.
+manual	core	A small {1} twisted into humanoid form composed of {2}.	Малый {1}, обращённый в человекоподобную форму, из {2}.
+manual	core	A small {1} twisted into humanoid form.	Малый {1} обращён в человекоподобную форму.
+manual	core	A small {1} twisted into humanoid form with lidless eyes composed of {2}.	Малый {1}, обращённый в человекоподобную форму, с безглазыми глазами из {2}.
+manual	core	A small {1} twisted into humanoid form with lidless eyes.	Малый {1} обращённый в человекоподобную форму с безглазыми глазами.
+manual	core	A small {1} twisted into humanoid form with external ribs composed of {2}.	Малый {1} обращён в человекоподобную форму с внешними ребрами из {2}.
+manual	core	A small {1} twisted into humanoid form with external ribs.	Маленький {1} обращён в человекоподобную форму с наружными ребрами.
+manual	core	It has a proboscis and {1}.	У него есть хобот и {1}.
+manual	core	It has a long, swinging trunk and {1}.	У него длинный, качающийся хобот и {1}.
+manual	core	It has a short trunk and {1}.	У него короткий хобот и {1}.
+manual	core	It has a fat, bulging trunk and {1}.	У него жирный, выпуклый хобот и {1}.
+manual	core	It has a twisting, jointed trunk and {1}.	У него есть скрученный, суставной хобот и {1}.
+manual	core	It has a curling trunk and {1}.	У него крутящийся хобот и {1}.
+manual	core	It has a knobby trunk and {1}.	У него хобот и {1}.
+manual	core	It has a round shell and {1}.	У него круглый панцирь и {1}.
+manual	core	It has a spiral shell and {1}.	У него спиральный панцирь и {1}.
+manual	core	It has a square shell and {1}.	У него квадратный панцирь и {1}.
+manual	core	It has a knobby shell and {1}.	У него хоботчатый панцирь и {1}.
+manual	core	It has an enormous shell and {1}.	У него есть громадный панцирь и {1}.
+manual	core	It has a broad shell and {1}.	У него широкие панцири и {1}.
+manual	core	It has a pair of long antennae and {1}.	У него есть пара длинных усов и {1}.
+manual	core	It has a pair of fan-like antennae and {1}.	У него есть пара фанерных усиков и {1}.
+manual	core	It has a pair of spindly antennae and {1}.	У него парочка тонких усов и {1}.
+manual	core	It has a pair of squat antennae and {1}.	У него есть пара приземистых усиков и {1}.
+manual	core	It has a pair of branching antennae and {1}.	У него есть пара ветвящихся усиков и {1}.
+manual	core	It has a pair of knobby antennae and {1}.	У него есть усы и {1}.
+manual	core	It has large mandibles and {1}.	У него большие челюсти и {1}.
+manual	core	It has thin wings of stretched skin and {1}.	У него есть тонкие кожистые крылья и {1}.
+manual	core	It has wings and {1}.	У него есть крылья и {1}.
+manual	core	It has feathered wings and {1}.	У него крылья с оперением и {1}.
+manual	core	It has lacy wings and {1}.	У него есть ажурные крылья и {1}.
+manual	core	It has two long, spiral  horns and {1}.	У него есть два длинных спиральных рога и {1}.
+manual	core	It has two long, spiral  horn and {1}.	У него два длинных спиральных рога и {1}.
+manual	core	It has two long, curving  horns and {1}.	У него есть два длинных, изогнутых рога и {1}.
+manual	core	It has two long, curving  horn and {1}.	У него есть два изогнутых рога и {1}.
+manual	core	It has two short  horns and {1}.	У него есть два коротких рога и {1}.
+manual	core	It has two short  horn and {1}.	У него два невысоких рога и {1}.
+manual	core	It has two stubby  horns and {1}.	У него есть два обрубленных рога и {1}.
+manual	core	It has two stubby  horn and {1}.	У него есть два обрубленных рога и {1}.
+manual	core	It has two broad  horns and {1}.	У него есть два широких рога и {1}.
+manual	core	It has two broad  horn and {1}.	У него есть два широких рога и {1}.
+manual	core	It has two long, straight  horns and {1}.	У него есть длинные прямые рога и {1}.
+manual	core	It has two long, straight  horn and {1}.	У него есть два длинных прямых рога и {1}.
+manual	core	It has three long, spiral  horns and {1}.	У него есть три длинных спиральных рога и {1}.
+manual	core	It has three long, spiral  horn and {1}.	У него есть три длинных спиральных рога и {1}.
+manual	core	It has three long, curving  horns and {1}.	У него три длинных изогнутых рога и {1}.
+manual	core	It has three long, curving  horn and {1}.	У него есть три длинных изогнутых рога и {1}.
+manual	core	It has three short  horns and {1}.	У него есть три короткие рога и {1}.
+manual	core	It has three short  horn and {1}.	У него есть три невысоких рога и {1}.
+manual	core	It has three stubby  horns and {1}.	У него четыре обрубленных рога и {1}.
+manual	core	It has three stubby  horn and {1}.	У него есть три обрубленные рога и {1}.
+manual	core	It has three broad  horns and {1}.	У него есть три широких рога и {1}.
+manual	core	It has three broad  horn and {1}.	У него есть три широких рога и {1}.
+manual	core	It has three long, straight  horns and {1}.	У него есть три длинных прямых рога и {1}.
+manual	core	It has three long, straight  horn and {1}.	У него три длинные прямые рога и {1}.
+manual	core	It has four long, spiral  horns and {1}.	У него есть четыре длинных спиральных рога и {1}.
+manual	core	It has four long, spiral  horn and {1}.	У него есть четыре длинных спиральных рога и {1}.
+manual	core	It has four long, curving  horns and {1}.	У него есть четыре длинных изогнутых рога и {1}.
+manual	core	It has four long, curving  horn and {1}.	У него есть четыре длинных изогнутых рога и {1}.
+manual	core	It has four short  horns and {1}.	У него есть четыре невысоких рога и {1}.
+manual	core	It has four short  horn and {1}.	У него есть четыре коротких рога и {1}.
+manual	core	It has four stubby  horns and {1}.	У него четыре обрубленных рога и {1}.
+manual	core	It has four stubby  horn and {1}.	У него есть четыре обрубленных рог и {1}.
+manual	core	It has four broad  horns and {1}.	У него есть четыре широких рога и {1}.
+manual	core	It has four broad  horn and {1}.	У него есть четыре широких рога и {1}.
+manual	core	It has four long, straight  horns and {1}.	У него четыре длинные прямые рога и {1}.
+manual	core	It has four long, straight  horn and {1}.	У него есть четыре длинные прямые рога и {1}.
+manual	core	It has a long, spiral  horns and {1}.	У него длинные спиральные рога и {1}.
+manual	core	It has a long, spiral  horn and {1}.	У него длинная спиральная рог и {1}.
+manual	core	It has a long, curving  horns and {1}.	У него длинные скрученные рога и {1}.
+manual	core	It has a long, curving  horn and {1}.	У него длинноизогнутый рог и {1}.
+manual	core	It has a short  horns and {1}.	У него короткие рога и {1}.
+manual	core	It has a short  horn and {1}.	У него невысокий рог и {1}.
+manual	core	It has a stubby  horns and {1}.	У него есть обрубленные рога и {1}.
+manual	core	It has a stubby  horn and {1}.	У него обрубленный рог и {1}.
+manual	core	It has a broad  horns and {1}.	У него широкие рога и {1}.
+manual	core	It has a broad  horn and {1}.	У него широкие рога и {1}.
+manual	core	It has a long, straight  horns and {1}.	У него есть длинные прямые рога и {1}.
+manual	core	It has a long, straight  horn and {1}.	У него длинный прямой рог и {1}.
+manual	core	It has two long, hanging  tails and {1}.	У него есть два длинных повешенных хвоста и {1}.
+manual	core	It has two long, hanging  tail and {1}.	У него есть два длинных висячих хвоста и {1}.
+manual	core	It has two long, straight  tails and {1}.	У него есть два длинные прямые хвоста и {1}.
+manual	core	It has two long, straight  tail and {1}.	У него есть два длинных прямых хвоста и {1}.
+manual	core	It has two long, curly  tails and {1}.	У него два длинных кудрявых хвоста и {1}.
+manual	core	It has two long, curly  tail and {1}.	У него два длинных скрученных хвоста и {1}.
+manual	core	It has two short  tails and {1}.	У него есть два коротких хвоста и {1}.
+manual	core	It has two short  tail and {1}.	У него есть два невысоких хвоста и {1}.
+manual	core	It has two stubby  tails and {1}.	У него есть два обрубленных хвоста и {1}.
+manual	core	It has two stubby  tail and {1}.	У него есть два обрубленных хвоста и {1}.
+manual	core	It has two narrow  tails and {1}.	У него есть два узких хвоста и {1}.
+manual	core	It has two narrow  tail and {1}.	У него есть два узких хвоста и {1}.
+manual	core	It has three long, hanging  tails and {1}.	У него три длинных висячих хвоста и {1}.
+manual	core	It has three long, hanging  tail and {1}.	У него три длинных висячих хвоста и {1}.
+manual	core	It has three long, straight  tails and {1}.	У него есть три длинных прямых хвоста и {1}.
+manual	core	It has three long, straight  tail and {1}.	У него три длинные прямые хвоста и {1}.
+manual	core	It has three long, curly  tails and {1}.	У него есть три длинных кудрявых хвоста и {1}.
+manual	core	It has three long, curly  tail and {1}.	У него есть три длинных кудрявых хвоста и {1}.
+manual	core	It has three short  tails and {1}.	У него три коротких хвоста и {1}.
+manual	core	It has three short  tail and {1}.	У него есть три короткие хвосты и {1}.
+manual	core	It has three stubby  tails and {1}.	У него три коротких хвоста и {1}.
+manual	core	It has three stubby  tail and {1}.	У него три обрубленных хвоста и {1}.
+manual	core	It has three narrow  tails and {1}.	У него три узких хвоста и {1}.
+manual	core	It has three narrow  tail and {1}.	У него три узких хвоста и {1}.
+manual	core	It has a long, hanging  tails and {1}.	У него длинный повешенный хвост и {1}.
+manual	core	It has a long, hanging  tail and {1}.	У него длинный висячий хвост и {1}.
+manual	core	It has a long, straight  tails and {1}.	У него есть длинные прямые хвосты и {1}.
+manual	core	It has a long, straight  tail and {1}.	У него длинный прямой хвост и {1}.
+manual	core	It has a long, curly  tails and {1}.	У него длинные скрученные хвосты и {1}.
+manual	core	It has a long, curly  tail and {1}.	У него длинный скрученный хвост и {1}.
+manual	core	It has a short  tails and {1}.	У него короткие хвосты и {1}.
+manual	core	It has a short  tail and {1}.	У него короткий хвост и {1}.
+manual	core	It has a stubby  tails and {1}.	У него есть обрубленные хвосты и {1}.
+manual	core	It has a stubby  tail and {1}.	У него обрубленный хвост и {1}.
+manual	core	It has a narrow  tails and {1}.	У него есть узкий хвост и {1}.
+manual	core	It has a narrow  tail and {1}.	У него узкий хвост и {1}.
+manual	core	Its {1} hair is {2}.	Волосы {1} — {2}.
+manual	core	Its {1} feathers are {2}.	Перья {1} — {2}.
+manual	core	Its {1} scales are {2}.	Чешуя {1} — {2}.
+manual	core	Its {1} skin is {2}.	Кожа {1} — {2}.
+manual	core	Its {1} exoskeleton is {2}.	Его {1} экзоскелет {2}.
+manual	core	Beware its {1}!	Бойтесь его {1}!
+manual	core	This night creature was first created by the {1} through the fiend's terrifying power in the year {2}.	В эту ночь существо было создано {1} через ужасающую силу изверга в {2}.
+manual	core	This night creature was first created by the {1} through the fiend's terrifying power in {2} in the year {3}.	В эту ночь существо было создано первым {1} через ужасную силу изверга в {2} в году {3}.
+manual	core	This night creature was first created by the {1} through the fiend's terrifying power unleashed upon {2} in the year {3}.	Эта ночная сущность была создана {1} через ужасную силу изверга, разразившуюся над {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's terrifying power unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} через ужасающую силу изверга, разрушившуюся на {2} в {3} в году {4}.
+manual	core	This night creature was first created by the {1} through the fiend's terrifying power on {2} in the year {3}.	В эту ночь существо было создано первым {1} через ужасную силу изверга на {2} в году {3}.
+manual	core	This night creature was first created by the {1} through the fiend's terrifying power on {2} in {3} in the year {4}.	Эта ночная сущность была создана первым {1} через ужасающую силу изверга на {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} through the fiend's twisted power in the year {2}.	В эту ночь существо было создано {1} через силу изверга, скрученную в {2}.
+manual	core	This night creature was first created by the {1} through the fiend's twisted power in {2} in the year {3}.	В эту ночь существо было создано {1} через хаотичную силу изверга в {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's twisted power unleashed upon {2} in the year {3}.	Эта ночная сущность была создана первым {1} через хаотичную силу изверга, разразившуюся над {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's twisted power unleashed upon {2} in {3} in the year {4}.	В эту ночь существо было создано {1} через хаотическую силу изверга, развернутую против {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} through the fiend's twisted power on {2} in the year {3}.	В эту ночь существо было создано {1} через хаотичную силу изверга на {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's twisted power on {2} in {3} in the year {4}.	В эту ночь существо было создано {1} силой изверга через его хаотичную силу на {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} through the fiend's chaotic power in the year {2}.	В эту хаотичную ночь существо было создано {1} через силу изверга в {2}.
+manual	core	This night creature was first created by the {1} through the fiend's chaotic power in {2} in the year {3}.	В эту ночь существо было создано {1} через хаотичную силу изверга в {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's chaotic power unleashed upon {2} in the year {3}.	Эта ночная сущность была создана первым {1} через хаотичную силу изверга, разразившуюся над {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's chaotic power unleashed upon {2} in {3} in the year {4}.	В эту ночь существо было создано {1} через хаотическую силу изверга, развернутую против {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} through the fiend's chaotic power on {2} in the year {3}.	В эту ночь существо было создано {1} через хаотичную силу изверга на {2} в {3}.
+manual	core	This night creature was first created by the {1} through the fiend's chaotic power on {2} in {3} in the year {4}.	В эту ночь существо было создано {1} силой изверга через его хаотичную силу на {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} after horrible experiments in the year {2}.	В эту ночь существо было создано {1} после ужасных экспериментов в {2}.
+manual	core	This night creature was first created by the {1} after horrible experiments in {2} in the year {3}.	В эту ночь существо было первым создано {1} после ужасных экспериментов в {2} в году {3}.
+manual	core	This night creature was first created by the {1} after horrible experiments unleashed upon {2} in the year {3}.	В эту ночь существо было создано первым {1} после ужасных экспериментов, разразившихся над {2} в году {3}.
+manual	core	This night creature was first created by the {1} after horrible experiments unleashed upon {2} in {3} in the year {4}.	В эту ночь существо было создано {1} после ужасных экспериментов, развернутых на {2} в {3} году {4}.
+manual	core	This night creature was first created by the {1} after horrible experiments on {2} in the year {3}.	В эту ночь существо было создано {1} после ужасных экспериментов над {2} в году {3}.
+manual	core	This night creature was first created by the {1} after horrible experiments on {2} in {3} in the year {4}.	В эту ночь существо было создано {1} после ужасных экспериментов на {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} after horrible experiments gone wrong in the year {2}.	В эту ночь существо было создано {1} после ужасных экспериментов, закончившихся неудачей в {2}.
+manual	core	This night creature was first created by the {1} after horrible experiments gone wrong in {2} in the year {3}.	В эту ночь существо было создано первым {1} после провальных экспериментов в {2} в году {3}.
+manual	core	This night creature was first created by the {1} after horrible experiments gone wrong unleashed upon {2} in the year {3}.	Эта ночная сущность была создана {1} после провальных экспериментов, разразившихся над {2} в {3}.
+manual	core	This night creature was first created by the {1} after horrible experiments gone wrong unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} после ужасных экспериментов, пошедших не по плану, и разрушившихся над {2} в {3} в году {4}.
+manual	core	This night creature was first created by the {1} after horrible experiments gone wrong on {2} in the year {3}.	В эту ночь существо было создано первым {1} после провальных экспериментов на {2} в году {3}.
+manual	core	This night creature was first created by the {1} after horrible experiments gone wrong on {2} in {3} in the year {4}.	Эта ночная сущность была создана первым {1} после ужасных экспериментов, окончившихся неудачей на {2} в {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's terrifying power in the year {3}.	В эту ночь существо было создано первым {1} из {2} через ужасную силу изверга в году {3}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's terrifying power in {3} in the year {4}.	Эта ночная сущность была создана первым {1} {2} через ужасающую силу изверга в {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's terrifying power unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через ужасающую силу изверга, разрушившуюся на {3} в году {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's terrifying power unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым {1} {2} через ужасную силу изверга, разразившуюся над {3} в {4} году {5}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's terrifying power on {3} in the year {4}.	Эта ночная сущность была создана первым {1} {2} через ужасающую силу изверга на {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's terrifying power on {3} in {4} in the year {5}.	Эта ночная сущность была создана {1} {2} через ужасную силу изверга на {3} в {4} в {5}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's twisted power in the year {3}.	В эту ночь существо было создано {1} из {2} через хаотичную силу изверга в {3}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's twisted power in {3} in the year {4}.	В эту ночь существо было создано {1} {2} силой изверга через его скрученную силу в {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's twisted power unleashed upon {3} in the year {4}.	В эту ночь существо было создано {1} {2} через хаотическую силу изверга, развернутую против {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's twisted power unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым {1} {2} через ужасную силу изверга, разразившуюся над {3} в {4} году {5}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's twisted power on {3} in the year {4}.	В эту ночь существо было создано {1} {2} силой изверга через его скрученную силу на {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's twisted power on {3} in {4} in the year {5}.	Эта ночная сущность была создана {1} {2} через хаотическую силу изверга на {3} в {4} в {5}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's chaotic power in the year {3}.	В эту ночь существо было создано {1} из {2} через хаотичную силу изверга в {3}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's chaotic power in {3} in the year {4}.	В эту ночь существо было создано {1} {2} силой изверга через его хаотичную силу в {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's chaotic power unleashed upon {3} in the year {4}.	В эту ночь существо было создано {1} {2} через хаотическую силу изверга, развернутую против {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's chaotic power unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым {1} {2} через хаотичную силу изверга, разразившуюся над {3} в {4} году {5}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's chaotic power on {3} in the year {4}.	В эту ночь существо было создано {1} {2} силой изверга через его хаотичную силу на {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} through the fiend's chaotic power on {3} in {4} in the year {5}.	Эта ночная сущность была создана {1} {2} через хаотическую силу изверга на {3} в {4} в {5}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments in the year {3}.	В эту ночь существо было создано первым {1} {2} после ужасных экспериментов в {3}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments in {3} in the year {4}.	В эту ночь существо было создано {1} из {2} после ужасных экспериментов в {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments unleashed upon {3} in the year {4}.	В эту ночь существо было создано {1} {2} после ужасных экспериментов, развернутых на {3} году {4}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments unleashed upon {3} in {4} in the year {5}.	В эту ночь существо было создано {1} {2} после ужасных экспериментов, которые были развернуты против {3} в {4} в {5}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments on {3} in the year {4}.	В эту ночь существо было создано первым {1} из {2} после ужасных экспериментов над {3} в году {4}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments on {3} in {4} in the year {5}.	В эту ночь существо было создано {1} {2} после ужасных экспериментов на {3} в {4} в {5}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments gone wrong in the year {3}.	В эту ночь существо было создано первым {1} из {2} после провальных экспериментов в году {3}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments gone wrong in {3} in the year {4}.	Эта ночная сущность была создана первым {1} {2} после ужасных экспериментов, окончившихся неудачей в {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments gone wrong unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов, пошедших не по плану, и разрушившихся над {3} в году {4}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments gone wrong unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым {1} {2} после ужасных экспериментов, пошедших прахом, разразившихся над {3} в {4} году {5}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments gone wrong on {3} in the year {4}.	Эта ночная сущность была создана первым {1} {2} после ужасных экспериментов, окончившихся неудачей на {3} в {4}.
+manual	core	This night creature was first created by the {1} of {2} after horrible experiments gone wrong on {3} in {4} in the year {5}.	В эту ночь существо было создано {1} {2} после ужасных экспериментов, которые не удалось остановить на {3} в {4} в {5}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's terrifying power in the year {2}.	Эта ночная сущность была создана первым {1} случайно через ужасающую силу изверга в {2}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's terrifying power in {2} in the year {3}.	В эту ночь существо было создано первым случайно {1} через ужасную силу изверга в {2} году {3}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's terrifying power unleashed upon {2} in the year {3}.	Эта ночная сущность была создана первым {1} через ужасную силу изверга, разразившуюся над {2} в {3} году.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's terrifying power unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} через ужасную силу изверга, выпущенную на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's terrifying power on {2} in the year {3}.	В эту ночь существо было создано первым случайно {1} через ужасную силу изверга на {2} в году {3}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's terrifying power on {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} случайно через ужасную силу изверга на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's twisted power in the year {2}.	В эту ночь существо было создано случайно {1} через скрученную силу изверга в году {2}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's twisted power in {2} in the year {3}.	В эту ночь существо было создано {1} случайно через хаотическую силу изверга в {2} году {3}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's twisted power unleashed upon {2} in the year {3}.	Эта ночная сущность была создана {1} через скрученную силу изверга, разрушившуюся над {2} в {3} году.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's twisted power unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} случайно через ужасную силу изверга, выпущенную на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's twisted power on {2} in the year {3}.	В эту ночь существо было создано {1} случайно через хаотическую силу изверга на {2} году {3}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's twisted power on {2} in {3} in the year {4}.	В эту ночь существо было создано {1} случайно через хаотическую силу изверга на {2} в {3} в {4}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's chaotic power in the year {2}.	В эту ночь существо было создано случайно {1} через хаотичную силу изверга в году {2}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's chaotic power in {2} in the year {3}.	В эту ночь существо было создано {1} случайно через хаотическую силу изверга в {2} году {3}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's chaotic power unleashed upon {2} in the year {3}.	Эта ночная сущность была создана {1} через хаотичную силу изверга, разрушившуюся над {2} в {3} году.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's chaotic power unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} случайно через хаотичную силу изверга, выпущенную на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's chaotic power on {2} in the year {3}.	В эту ночь существо было создано {1} случайно через хаотическую силу изверга на {2} году {3}.
+manual	core	This night creature was first created accidentally by the {1} through the fiend's chaotic power on {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} случайно через хаотическую силу изверга на {2} в {3} в году {4}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments in the year {2}.	В эту ночь существо было создано {1} по ошибке после ужасных экспериментов в {2}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments in {2} in the year {3}.	В эту ночь существо было создано {1} по ошибке после ужасных экспериментов в {2} в {3}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments unleashed upon {2} in the year {3}.	В эту ночь существо было создано {1} случайно после ужасных экспериментов, которые были развернуты против {2} в {3}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} после ужасных экспериментов, которые не удалось остановить, разрушившихся над {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments on {2} in the year {3}.	В эту ночь существо было создано {1} по ошибке после ужасных экспериментов на {2} в {3}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments on {2} in {3} in the year {4}.	В эту ночь существо было создано {1} случайно после ужасных экспериментов на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments gone wrong in the year {2}.	Эта ночная сущность была создана первым {1} после ужасных экспериментов, окончившихся неудачей, в {2}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments gone wrong in {2} in the year {3}.	Эта ночная сущность была создана {1} после провальных экспериментов в {2} в {3}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments gone wrong unleashed upon {2} in the year {3}.	Эта ночная сущность была случайно создана первым {1} после ужасных экспериментов, пошедших прахом, разразившихся над {2} в {3} году.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments gone wrong unleashed upon {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} после ужасных экспериментов, пошедших не по плану, выпущенных на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments gone wrong on {2} in the year {3}.	В эту ночь существо было создано {1} случайно после ужасных экспериментов, которые не удалось остановить на {2} в {3}.
+manual	core	This night creature was first created accidentally by the {1} after horrible experiments gone wrong on {2} in {3} in the year {4}.	Эта ночная сущность была создана {1} после ужасных экспериментов, которые не удалось остановить на {2} в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's terrifying power in the year {3}.	В эту ночь существо было создано случайно силой {1} {2} через ужасную силу изверга в {3}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's terrifying power in {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через ужасную силу изверга в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's terrifying power unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через ужасную силу изверга, выпущенную на {3} в {4} году.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's terrifying power unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым случайно {1} {2} через ужасную силу изверга, выпущенную на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's terrifying power on {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через ужасную силу изверга на {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's terrifying power on {3} in {4} in the year {5}.	Эта ночная сущность была случайно создана первым {1} {2} через ужасную силу изверга на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's twisted power in the year {3}.	В эту ночь существо было первым создано случайно силой {1} {2} через изверженную силу зла в году {3}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's twisted power in {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через скрученную силу изверга в {3} в году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's twisted power unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через ужасную силу изверга, выпущенную на {3} в {4} году.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's twisted power unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана {1} {2} через ужасную силу изверга, выпущенную на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's twisted power on {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через скрученную силу изверга на {3} в году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's twisted power on {3} in {4} in the year {5}.	Эта ночная сущность была случайно создана первым {1} {2} через ужасную силу изверга на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's chaotic power in the year {3}.	В эту хаотичную ночь существо было создано случайно силой {1} из {2} через силу изверга в году {3}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's chaotic power in {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через хаотическую силу изверга в {3} в году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's chaotic power unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через хаотичную силу изверга, выпущенную на {3} в {4} году.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's chaotic power unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым случайно {1} {2} через хаотическую силу изверга, выпущенную на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's chaotic power on {3} in the year {4}.	Эта ночная сущность была создана {1} {2} через хаотическую силу изверга на {3} в году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} through the fiend's chaotic power on {3} in {4} in the year {5}.	Эта ночная сущность была случайно создана первым {1} {2} через хаотичную силу изверга на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments in the year {3}.	В эту ночь существо было создано {1} {2} после ужасных экспериментов в {3}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments in {3} in the year {4}.	В эту ночь существо было создано {1} {2} случайно после ужасных экспериментов в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов, которые не удалось остановить, разрушившихся над {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов, выпущенных на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments on {3} in the year {4}.	Эта ночная сущность была создана {1} {2} по ошибке после ужасных экспериментов над {3} в {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments on {3} in {4} in the year {5}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов над {3} в {4} в году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments gone wrong in the year {3}.	В эту ночь существо было создано {1} {2} после ужасных экспериментов, которые не удалось остановить в {3}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments gone wrong in {3} in the year {4}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов, которые не удалось остановить в {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments gone wrong unleashed upon {3} in the year {4}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов, пошедших не по плану, выпущенных на {3} в {4} году.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments gone wrong unleashed upon {3} in {4} in the year {5}.	Эта ночная сущность была создана первым случайно {1} {2} после ужасных экспериментов, пошедших не по плану, выпущенных на {3} в {4} году {5}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments gone wrong on {3} in the year {4}.	Эта ночная сущность была создана {1} {2} после ужасных экспериментов, которые не удалось остановить на {3} году {4}.
+manual	core	This night creature was first created accidentally by the {1} of {2} after horrible experiments gone wrong on {3} in {4} in the year {5}.	Эта ночная сущность была случайно создана первым {1} {2} после ужасных экспериментов, пошедших прахом, на {3} в {4} году {5}.

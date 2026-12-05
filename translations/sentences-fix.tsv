@@ -1,0 +1,1219 @@
+# русский перевод; источники: словарь автора, правки (corrections.tsv), модель. Строки без перевода пропущены.
+manual	core	Explore the history of {1}.	Исследуйте историю {1}.
+manual	core	In {1}, {2} became a {3} in {4}.	В {1}, {2} стал {3} в {4}.
+manual	core	In {1}, {2} became an {3} in {4}.	В {1}, {2} стал {3} в {4}.
+manual	core	In {1}, {2} attacked {3}.	В {1}, {2} атакован {3}.
+manual	core	In {1}, {2} of {3} constructed {4} in {5}.	В {1}, {2} {3} построили {4} в {5}.
+manual	core	In {1}, {2} constructed {3} in {4}.	В {1}, {2} построили {3} в {4}.
+manual	core	In {1}, {2} was stolen from {3} by {4} during {5} and brought to {6}.	В {1}, {2} был украден у {3} {4} во время {5} и привезен в {6}.
+manual	core	In {1}, {2} was stolen from {3} in {4} by {5} during {6} and brought to {7}.	В {1}, {2} был украден у {3} в {4} {5} во время {6} и привезен в {7}.
+manual	core	While defeated, the latter escaped unscathed.	Несмотря на поражение, последний бежал невредимым.
+manual	core	It was the only one of its kind.	Это было единственное своего рода.
+manual	core	{1} was a {2}.	{1} был {2}.
+manual	core	{1} was an {2}.	{1} был {2}.
+manual	core	{1} was associated with {2}.	{1} был ассоциирован с {2}.
+manual	core	The Theft at {1}	Кража в {1}
+manual	core	The Second Theft at {1}	Вторая кража в {1}
+manual	core	The Third Theft at {1}	Третья кража в {1}
+manual	core	He is {1} when {2}.	Он — {1} в {2}.
+manual	core	She is {1} when {2}.	Она {1}, когда {2}.
+manual	core	They are {1} when {2}.	Они {1}, когда {2}.
+manual	core	Prepare for the Journey to {1}	Тщательно подготовьтесь к путешествию в {1}
+manual	core	He didn't feel anything {1}.	Он не чувствует ничего {1}.
+manual	core	He felt {1} {2}.	Он чувствовал {1} {2}.
+manual	core	He felt nothing {1}.	Он не чувствовал {1}.
+manual	core	She didn't feel anything {1}.	Она не чувствовала ничего {1}.
+manual	core	She felt {1} {2}.	Она чувствует {1} {2}.
+manual	core	She felt nothing {1}.	Она не чувствовала ничего {1}.
+manual	core	They didn't feel anything {1}.	Они не переживают о {1}.
+manual	core	They felt {1} {2}.	Они чувствуют {1} {2}.
+manual	core	They felt nothing {1}.	Они не чувствовали {1}.
+manual	core	He feels {1} {2}.	Он чувствует {1} {2}.
+manual	core	He doesn't feel anything {1}.	Он не чувствует ничего {1}.
+manual	core	She feels {1} {2}.	Она чувствует {1} {2}.
+manual	core	She doesn't feel anything {1}.	Она не переживает о {1}.
+manual	core	They feel {1} {2}.	Они чувствуют {1} {2}.
+manual	core	They don't feel anything {1}.	Они не чувствуют ничего {1}.
+manual	core	Histories of {1} and {2}	Истории о {1} и {2}
+manual	core	{1} trunk	{1} хобот
+manual	core	In {1}, {2} purchased {3} in {4}.	В {1}, {2} купил {3} в {4}.
+manual	core	In {1}, {2} purchased {3} in {4} formerly owned by {5}.	В {1}, {2} купил {3} в {4}, бывшее у {5}.
+manual	core	In {1}, {2} inherited {3} in {4}.	В {1}, {2} унаследовал {3} в {4}.
+manual	core	In {1}, {2} inherited {3} in {4} formerly owned by {5}.	В {1}, {2} унаследовал {3} в {4}, бывшее у {5}.
+manual	core	In {1}, {2} rebuilt {3} in {4}.	В {1}, {2} перестроил {3} в {4}.
+manual	core	In {1}, {2} rebuilt {3} in {4} formerly owned by {5}.	В {1}, {2} перестроил {3} в {4}, бывшее владение {5}.
+manual	core	{1}, early spring, {2}	{1}, ранние весны, {2}
+manual	core	{1}, midspring, {2}	{1}, середина весны, {2}
+manual	core	{1}, mid-spring, {2}	{1}, середине весны, {2}
+manual	core	{1}, late spring, {2}	{1}, поздняя весна, {2}
+manual	core	{1}, early summer, {2}	{1}, раннее лето, {2}
+manual	core	{1}, midsummer, {2}	{1}, летнее солнцестояние, {2}
+manual	core	{1}, mid-summer, {2}	{1}, середине лета, {2}
+manual	core	{1}, late summer, {2}	{1}, позднее лето, {2}
+manual	core	{1}, early autumn, {2}	{1}, ранняя осень, {2}
+manual	core	{1}, midautumn, {2}	{1}, осеннее равноденствие, {2}
+manual	core	{1}, mid-autumn, {2}	{1}, середине осени, {2}
+manual	core	{1}, late autumn, {2}	{1}, поздняя осень, {2}
+manual	core	{1}, early winter, {2}	{1}, ранняя зима, {2}
+manual	core	{1}, midwinter, {2}	{1}, зимнее солнцестояние, {2}
+manual	core	{1}, mid-winter, {2}	{1}, середине зимы, {2}
+manual	core	{1}, late winter, {2}	{1}, поздняя зима, {2}
+manual	core	male {1}	Мужчина {1}
+manual	core	female {1}	женский {1}
+manual	core	He was the only one of his kind.	Он был единственным своего рода.
+manual	core	She was the only one of her kind.	Она была единственной своей породы.
+manual	core	They were the only ones of their kind.	Они были единственными своего рода.
+manual	core	male {1} follower of {2}	мужской последователь {1} {2}
+manual	core	female {1} follower of {2}	женский {1} последователь {2}
+manual	core	In {1}, {2} of {3} founded {4}.	В {1}, {2} основали {3} {4}.
+manual	core	In {1}, {2} held {3} in {4} as part of {5}.	В {1}, {2} удерживает {3} в {4} как часть {5}.
+manual	core	a performance of {1}	Выступление {1}
+manual	core	a telling of the story of {1}	Рассказ о истории {1}
+manual	core	the story of {1}	История о {1}
+manual	core	the ascension of {1} to the position of {2} of {3} in {4}	повышение {1} до должности {2} дварфа {3} в {4}
+manual	core	a {1} throwing competition	соревнование по метанию {1}
+manual	core	Competing were {1}.	Соперниками были {1}.
+manual	core	The event featured {1}.	Событие включало {1}.
+manual	core	{1} swore to support {2} in war if the latter did likewise.	{1} клялся поддерживать {2} в войне, если тот сделал бы то же самое.
+manual	core	{1} led the attack, and the defenders were led by {2}.	{1} возглавил атаку, а защитники были возглавлены {2}.
+manual	core	{1} led the attack.	{1} привела в действие атаку.
+manual	core	In {1}, {2} defeated {3} and pillaged {4}.	В {1}, {2} одержали {3} и разграбили {4}.
+manual	core	{1} was a dwarven civilization of {2}.	{1} была дварфийской цивилизацией {2}.
+manual	core	{1} was a human civilization of {2}.	{1} была человеческой цивилизацией {2}.
+manual	core	{1} was an elven civilization of {2}.	{1} была эльфийской цивилизацией {2}.
+manual	core	{1} was a goblin civilization of {2}.	{1} была гоблинской цивилизацией {2}.
+manual	core	{1} was a kobold civilization of {2}.	{1} была кобольдской цивилизацией {2}.
+manual	core	In {1}, {2} swore to support {3} in war if the latter did likewise.	В {1}, {2} клялся поддерживать {3} в войне, если тот сделает то же самое.
+manual	core	In {1}, {2} held the story of {3} in {4} in {5} as part of {6}.	В {1}, {2} хранил историю {3} в {4} в {5} как часть {6}.
+manual	core	the ascension of {1} to the position of {2} of {3}	повышение {1} до должности {2} {3}
+manual	core	In {1}, {2} attacked {3} of {4} at {5}.	В {1}, {2} атакован {3} {4} в {5}.
+manual	core	{1} was a {2} in {3}.	{1} был {2} в {3}.
+manual	core	{1} was an {2} in {3}.	{1} был {2} в {3}.
+manual	core	In {1}, {2} thrust a spire of slade up from the underworld, naming it {3}, and established a gateway between worlds in {4}.	В {1}, {2} подняли в подземный мир стержень слэда, назвав его {3}, и создали проход между мирами в {4}.
+manual	core	In {1}, {2} occurred.	В {1}, произошло {2}.
+manual	core	In {1}, {2} began.	В {1}, {2} начал.
+manual	core	In {1}, {2} ended.	В {1}, {2} закончилась.
+manual	core	In {1}, {2} created {3}.	В {1}, {2} создал {3}.
+manual	core	In {1}, {2} was created by {3}.	В {1}, {2} было создано {3}.
+manual	core	In {1}, {2} of {3} created the position of {4} as a matter of course.	В {1}, {2} {3} создал должность {4} как дело рук.
+manual	core	In {1}, {2} created the position of {3} as a matter of course.	В {1}, {2} создал должность {3} как данность.
+manual	core	In {1}, {2} accepted an offer of peace from {3}.	В {1}, {2} предложил мир {3}.
+manual	core	In {1}, {2} was stored in {3} by {4}.	В {1}, {2} хранился в {3} {4}.
+manual	core	{1} was a time when {2} were the only great powers in the world.	{1} был временем, когда {2} были единственными великими силами в мире.
+manual	core	{1} was a time when {2} was the only great power in the world.	{1} было время, когда {2} был единственной великой державой в мире.
+manual	core	{1} was a legendary {2}.	{1} был легендарный {2}.
+manual	core	This is a {1}.	Это {1}.
+manual	core	This is an {1}.	Это — {1}.
+manual	core	All craftsmanship is of the highest quality.	Все мастерство имеет высшее качество.
+manual	core	The Age of {1} was a time when {2} were the only great powers in the world.	Время {1} было временем, когда {2} были единственными великими силами в мире.
+manual	core	The Age of {1} was a time when {2} was the only great power in the world.	Эра {1} была временем, когда {2} было единственной великой силой в мире.
+manual	core	In {1}, {2} attacked {3} in {4}.	В {1}, {2} атаковал {3} в {4}.
+manual	core	Otherwise your citizens will continue to gather by the [C:6:0:0]Wagon[C:7:0:0] outside.	Иначе ваши граждане продолжат собираться возле [C:6:0:0]Вагона[C:7:0:0] снаружи.
+manual	core	Later you can create a room with a [C:6:0:0]Door[C:7:0:0] and use the [C:5:0:1]Zones[C:7:0:0] menu to assign an official [C:3:0:0]Bedroom[C:7:0:0] for each resident.	Позже вы можете создать комнату с [C:6:0:0]Дверью[C:7:0:0] и использовать меню [C:5:0:1]Зоны[C:7:0:0], чтобы назначить официальную [C:3:0:0]Спальню[C:7:0:0] для каждого жителя.
+manual	core	[C:3:0:1]Encrust[C:7:0:0] them on [C:6:0:1]Crafts[C:7:0:0] and other items to add even more value.	[C:3:0:1]Обложи[C:7:0:0] их на [C:6:0:1]Изделия[C:7:0:0] и другие предметы, чтобы добавить еще больше ценности.
+manual	core	You may find water underground.	Вы можете найти воду под землей.
+manual	core	A [C:3:0:0]Water Source[C:7:0:0] zone and a [C:6:0:1]Bucket[C:7:0:0] are also required.	Также требуется зона [C:3:0:0]Источник воды[C:7:0:0] и [C:6:0:1]Кубок[C:7:0:0].
+manual	core	To keep them alive use the [C:3:0:0]Pen/Pasture[C:7:0:0] zone from the [C:5:0:1]Zones[C:7:0:0] menu to select a section of grass and click the add button to assign the [C:2:0:0]Animals[C:7:0:0].	Чтобы сохранить их в живых, используйте зону [C:3:0:0]Пастбище/Овощеводство[C:7:0:0] из меню [C:5:0:1]Зоны[C:7:0:0], чтобы выбрать часть травы и кликнуть кнопку добавления, чтобы назначить [C:2:0:0]Животных[C:7:0:0].
+manual	core	Once you assign citizens to the task, you can then set [C:5:0:1]"Only selected do this"[C:7:0:0] if you want to restrict it.	Когда вы назначите гражданам задачу, вы сможете затем установить [C:5:0:1]"Только выбранные делают это"[C:7:0:0], если хотите ограничить его.
+manual	core	If you find that your stockpiles are filling up too fast, you can create room by building [C:6:0:1]Bins[C:7:0:0], [C:6:0:1]Barrels[C:7:0:0], and [C:6:0:1]Bags[C:7:0:0].	Если вы обнаружите, что ваши склады заполняются слишком быстро, вы можете создать место, построив [C:6:0:1]Корзины[C:7:0:0], [C:6:0:1]Бочки[C:7:0:0] и [C:6:0:1]Сумки[C:7:0:0].
+manual	core	[C:6:0:1]Barrels[C:7:0:0] are used to store [C:6:0:1]Food[C:7:0:0].	[C:6:0:1]Бочки[C:7:0:0] используются для хранения [C:6:0:1]Питание[C:7:0:0].
+manual	core	[C:6:0:1]Bags[C:7:0:0] are used to store [C:6:0:1]Seeds[C:7:0:0] (and some other things like [C:6:0:1]Sand[C:7:0:0]).	[C:6:0:1]Сумки[C:7:0:0] используются для хранения [C:6:0:1]Семян[C:7:0:0] (и некоторых других вещей, таких как [C:6:0:1]Песок[C:7:0:0]).
+manual	core	[C:6:0:1]Bins[C:7:0:0] hold just about everything else except [C:6:0:1]Furniture[C:7:0:0], [C:6:0:1]Wood[C:7:0:0] and [C:6:0:1]Boulders[C:7:0:0].	[C:6:0:1]Корзины[C:7:0:0] содержат практически всё, кроме [C:6:0:1]мебели[C:7:0:0], [C:6:0:1]древа[C:7:0:0] и [C:6:0:1]валунов[C:7:0:0].
+manual	core	You may switch to other forms of [C:6:0:1]Fuel[C:7:0:0] later, such as [C:6:0:1]Coal[C:7:0:0], but you will usually need [C:6:0:1]Charcoal[C:7:0:0] from the [C:6:0:0]Wood Furnace[C:7:0:0] to start the process.	Вы можете переключиться на другие формы [C:6:0:1]Топливо[C:7:0:0] позже, такие как [C:6:0:1]Уголь[C:7:0:0], но обычно вам понадобится [C:6:0:1]Древесный уголь[C:7:0:0] из [C:6:0:0]Печи из Дерева[C:7:0:0], чтобы начать процесс.
+manual	core	It is possible to find water underground, or divert it from the surface.	Можно найти воду под землей или перенаправлять ее с поверхности.
+manual	core	Clicking on the column itself will assign the routine to the selected squad.	Нажимая на колонку сама назначит рутину выбранному отряду.
+manual	core	This can be done either from the [C:5:0:1]Item's Info Sheet[C:7:0:0] or by dragging a rectangle over everything you want to dump using the [C:5:0:1]Dump Designation[C:7:0:0] tool.	Это можно сделать либо из [C:5:0:1]Информационной карты предмета[C:7:0:0], либо перетаскивая прямоугольник над всем, что вы хотите выбросить, используя инструмент [C:5:0:1]Назначение выбрасывания[C:7:0:0].
+manual	core	Valuable gems and precious metals can be found, along with richer soil, desperately needed water, fungal lumber, and other tantalizing mysteries.	Валютные камни и ценные металлы можно найти, а также более плодородная земля, необходимая вода, грибная древесина и другие дразнящие тайны.
+manual	core	Unhappy citizens can act out and cause trouble, and fewer people will risk travel to a miserable fortress.	Грустные граждане могут выразить себя и причинить неприятность, а меньше людей будут рисковать путешествовать в несчастную крепость.
+manual	core	The total follower amount is based on the [C:3:0:1]Leadership[C:7:0:0] skill and the [C:2:0:1]Social Awareness[C:7:0:0] attribute.	Общее количество последователей основано на навыке [C:3:0:1]Лидерства[C:7:0:0] и атрибуте [C:2:0:1]Социальной Сознательности[C:7:0:0].
+manual	core	You can change your money between currency types in this fashion.	Вы можете изменить деньги между видами валюты таким образом.
+manual	core	Most villages will be happy that you've slain a dragon, for instance, whether you've received the quest from them or not, and it might be worth a drink in the tavern to let the people you meet know who you are.	Большинство деревень будут рады, что вы убили дракона, например, независимо от того, получили ли вы задание от них или нет, и может быть стоит выпить в таверне, чтобы люди узнали про вас.
+manual	core	Some injuries will require [C:6:0:0]Traction Benches[C:7:0:0] which can be built at the [C:6:0:0]Mechanic's Shop[C:7:0:0].	Некоторые раны требуют [C:6:0:0]Вытяжных Банок[C:7:0:0], которые можно построить в [C:6:0:0]Мастерской Механика[C:7:0:0].
+manual	core	You will also need [C:6:0:0]Tables[C:7:0:0] for your [C:5:0:0]Scribes[C:7:0:0] to work on.	Для работы ваших [C:5:0:0]писцов[C:7:0:0] также понадобится [C:6:0:0]столы[C:7:0:0].
+manual	core	This can be increased by decorating the hall and building [C:6:0:0]Furniture[C:7:0:0] like [C:6:0:0]Statues[C:7:0:0].	Это можно увеличить, украшением зала и постройкой [C:6:0:0]Мебели[C:7:0:0], подобной [C:6:0:0]Скульптурам[C:7:0:0].
+manual	core	If a strike is barely dodged, the defender may have no choice but to jump or scramble to another tile (or else be hit.	Если удар почти уклоняется, защитник может не иметь выбора, кроме как прыгнуть или ползти на другую клетку (или быть ранен.
+manual	core	) Parrying is by weapon skill and only works on other weapons.	) Блокирование осуществляется с помощью навыка владения оружием и работает только на другие оружия.
+manual	core	Select {1}	Выберите {1}
+manual	core	From {1}	Из {1}
+manual	core	You are a {1} in {2}, a {3}, and you have never strayed far from home.	Вы — {1} в {2}, {3}, и никогда не бывали вдалеке от дома.
+manual	core	You are an {1} in {2}, a {3}, and you have never strayed far from home.	Вы - {1} в {2}, {3}, и никогда не бывали вдалеке от дома.
+manual	core	You are a {1} in {2}, a {3}.	Вы - {1} в {2}, {3}.
+manual	core	You are an {1} in {2}, a {3}.	Вы — {1} в {2}, {3}.
+manual	core	Destiny is calling!	Судьба зовет!
+manual	core	You are a casual worshipper of {1}, the {2} of {3}, and you belong to {4}.	Вы верующий {1}, {2} {3}, и принадлежите к {4}.
+manual	core	You are a casual worshipper of {1}, the {2} of {3}.	Вы верующий {1}, {2} {3}.
+manual	core	You are a casual worshipper of {1}, and you belong to {2}.	Вы - не ревнитель {1}, и вы принадлежите {2}.
+manual	core	You are a casual worshipper of {1}.	Вы верующий {1}.
+manual	core	You are a faithful worshipper of {1}, the {2} of {3}, and you belong to {4}.	Вы верный верующий {1}, {2} {3}, и вы принадлежите к {4}.
+manual	core	You are a faithful worshipper of {1}, the {2} of {3}.	Вы верующий {1}, {2} {3}.
+manual	core	You are a faithful worshipper of {1}, and you belong to {2}.	Вы верный последователь {1}, и вы принадлежите к {2}.
+manual	core	You are a faithful worshipper of {1}.	Вы верующий {1}.
+manual	core	You are an ardent worshipper of {1}, the {2} of {3}, and you belong to {4}.	Вы ревностный верующий {1}, {2} {3}, и принадлежите к {4}.
+manual	core	You are an ardent worshipper of {1}, the {2} of {3}.	Вы - ревностный верующий {1}, божество {2} {3}.
+manual	core	You are an ardent worshipper of {1}, and you belong to {2}.	Вы — ревностный верующий {1} и член {2}.
+manual	core	You are an ardent worshipper of {1}.	Вы ревностный верующий {1}.
+manual	core	You are a dubious worshipper of {1}, the {2} of {3}, and you belong to {4}.	Вы сомнительный верующий {1}, {2} {3}, и принадлежите к {4}.
+manual	core	You are a dubious worshipper of {1}, the {2} of {3}.	Вы - сомнительный верующий {1}, божество {2} {3}.
+manual	core	You are a dubious worshipper of {1}, and you belong to {2}.	Вы — сомнительный верующий {1} и член {2}.
+manual	core	You are a dubious worshipper of {1}.	Вы сомнительный верующий {1}.
+manual	core	You are a devout worshipper of {1}, the {2} of {3}, and you belong to {4}.	Вы ревностный верующий {1}, {2} {3}, и принадлежите к {4}.
+manual	core	You are a devout worshipper of {1}, the {2} of {3}.	Вы ревностный верующий {1}, {2} {3}.
+manual	core	You are a devout worshipper of {1}, and you belong to {2}.	Вы - ревнитель {1}, и вы принадлежите {2}.
+manual	core	You are a devout worshipper of {1}.	Вы верующий {1}.
+e3eb80	prefix	He 	Он 
+e3eb80	prefix	She 	Она 
+e3eb80	prefix	They 	Они 
+e3eb80	prefix	It 	Он 
+e3eb80	prefix	You 	Вы 
+e3eb80	core	desires little for {1} in the way of possessions	хочет мало для {1} в отношении имущества
+e3eb80	core	often neglects {1} own wellbeing, having no interest in material goods	часто пренебрегает {1} собственным благополучием, не имея интереса к материальным вещам
+e3eb80	core	is unbelievably stubborn and will stick with even the most futile action once {1} mind is made up	является чрезвычайно упрямым и будет придерживаться даже самых безнадежных действий, когда {1} умы решены
+e3eb80	core	revels in chaos and discord, and {1} encourages it whenever possible	развлекается в хаосе и хаосе, и {1} поощряет это всегда, когда возможно
+e3eb80	core	disdains even the best advice of associates and family, relying strictly on {1} own counsel	не уважает даже лучшие советы союзников и семьи, полагаясь исключительно на {1} собственный совет
+e3eb80	core	dislikes receiving advice, preferring to keep {1} own counsel	не любит получать советы, предпочитая сохранять {1} собственные мысли
+e3eb80	core	presupposes success in any venture requiring {1} skills with what could be called blind overconfidence	предполагает успех в любом предприятии, требующем {1} навыков с теми же чертами слепой самоуверенности
+e3eb80	core	is extremely confident of {1} in situations requiring {2} skills	очень уверен в {1} в ситуациях, требующих {2} навыков
+e3eb80	core	is generally quite confident of {1} abilities when undertaking specific ventures	Обычно очень уверен в способностях {1} при осуществлении конкретных предприятий
+e3eb80	core	lacks confidence in {1} abilities	У {1} нет уверенности в его способностях
+e3eb80	core	has no confidence at all in {1} talent and abilities	у меня нет никакой уверенности в {1} таланте и способностях
+e3eb80	core	is completely wrapped up in {1} own appearance, abilities and other personal matters	Completely увлечён {1} собственным внешним видом, способностями и другими личными делами
+e3eb80	core	is greatly pleased by {1} own looks and accomplishments	Очень доволен {1} своим видом и достижениями
+e3eb80	core	is pleased by {1} own appearance and talents	доволен своим {1} и талантами
+e3eb80	core	is not inherently proud of {1} talents and accomplishments	{1} не гордится своими талантами и достижениями
+e3eb80	core	takes no pleasure in {1} talents and appearance	Только редко пытается утверждать {1} таланты и внешний вид
+e3eb80	core	could not care less about {1} appearance, talents or other personal vanities	не может заботиться о {1} Внешний вид, талантах или других личных тщеславиях
+e3eb80	core	is very ambitious, always looking for a way to better {1} situation	очень амбициозен, всегда ищет способ улучшить ситуацию {1}
+e3eb80	core	feels a strong need to reciprocate any favor done for {1}	чувствует сильное желание возместить любую услугу, оказанную {1}
+e3eb80	core	is grateful when others help {1} out and tries to return favors	{1} благодарен, когда другие помогают ему и пытается вернуть услуги
+e3eb80	core	does not feel the slightest need to reciprocate favors that others do for {1}, no matter how major the help or how much {2} needed it	не чувствует даже малейшей потребности возмещать услуги, оказанные {1}, независимо от того, сколько {2} нуждался в помощи
+e3eb80	core	always presents {1} as extravagantly as possible, displaying a magnificent image to the world	всегда представляет {1} с максимальным размахом, демонстрируя великолепное изображение миру
+e3eb80	core	likes to present {1} boldly, even if it would offend an average sense of modesty	Хочет представить {1} решительно, даже если это оскорбит средний чувство скромности
+e3eb80	core	prefers to present {1} modestly	предпочитает представить {1} скромно
+e3eb80	core	presents {1} modestly and frowns on any flashy accoutrements	представляет {1} скромно и не одобряет любых броских аксессуаров
+e3eb80	core	thinks {1} is fairly important in the grand scheme of things	думает, что {1} достаточно важно в общей схеме вещей
+e3eb80	core	is completely convinced of {1} own worthlessness	полностью убеждён в {1} собственной бесполезности
+e3eb80	core	is deliberately cruel to those unfortunate enough to be subject to {1} sadism	осознанно жесток к тем, несчастным enough быть подвергнуты {1} садизму
+e3eb80	core	always acts with mercy and compassion at the forefront of {1} considerations	всегда действует с милосердием и сочувствием на переднем плане {1} рассуждений
+e3eb80	core	has such a developed sense of optimism that {1} always assumes the best outcome will eventually occur, no matter what	имеет такой высокий уровень оптимизма, что {1} всегда считает, что лучшее будет, независимо от того
+e3eb80	core	generally finds {1} quite hopeful about the future	всегда обнаруживает {1}, что полон надежд на будущее
+e3eb80	core	is very curious, sometimes to {1} detriment	очень любопытен, иногда к {1} вреду
+e3eb80	core	is incurious and never seeks out knowledge or information to satisfy {1}	Он Нелюбопытный и никогда не стремится получить знания или информацию для удовлетворения {1}
+e3eb80	core	is gripped by a crippling shyness	всего стесняется
+e3eb80	core	tends to consider what others think of {1}	старается учитывать мнение других о {1}
+e3eb80	core	is not particularly interested in what others think of {1}	{1} не интересуется мнением других о себе
+e3eb80	core	is generally unhindered by the thoughts of others concerning {1} actions	Он в целом не беспокоится о мыслях других людей о действиях {1}
+e3eb80	core	is private to the point of paranoia, unwilling to reveal even basic information about {1}	является частным до параноидального уровня, не желающий раскрыть даже базовые сведения о {1}
+e3eb80	core	has a strong tendency toward privacy	очень склонен к скрытности
+e3eb80	core	tends to share {1} own experiences and thoughts with others	склонен делиться {1} своими мыслями и опытом с другими
+e3eb80	core	is not a private person and freely shares details of {1} life	не является частным человеком и свободно делится подробностями {1} жизни
+e3eb80	core	shares intimate details of {1} life without sparing a thought to repercussions or propriety	делятся подробностями {1} жизни без раздумий о последствиях или благопристойности
+e3eb80	core	is inattentive to detail in {1} own work	является невнимательным к {1} работе
+e3eb80	core	is frustratingly sloppy and careless with every task {1} sets to carry out	является небрежным и безответственным в отношении каждого задания {1}, которое он предпринимает
+e3eb80	core	is completely closed-minded and never changes {1} mind after forming an initial idea	Completely закрыт в своих мыслях и никогда не меняет {1} мнение после формирования первоначальной идеи
+e3eb80	core	is intellectually stubborn, rarely changing {1} mind during a debate regardless of the merits	является упрямым, редко меняет {1} мнение во время дискуссии, несмотря на достоинство
+e3eb80	core	tends to be a bit stubborn in changing {1} mind about things	склонен быть немного упрямым в изменении {1} мнения о вещах
+e3eb80	core	doesn't cling tightly to ideas and is open to changing {1} mind	{1} не слишком привязан к идеям и открыт для изменения своего мнения
+e3eb80	core	often finds {1} changing {2} mind to agree with somebody else	часто обнаруживает, что {1} меняет {2} мнение, чтобы согласиться с кем-то другим
+e3eb80	core	easily changes {1} mind and will generally go with the prevailing view on anything	Легко меняет {1} мнение и обычно идет по господствующему мнению о чем угодно
+e3eb80	core	is very comfortable around others that are different from {1}	чувствует себя достаточно уютно среди тех, кто отличается от {1}
+e3eb80	core	is quite comfortable with others that have a different appearance or culture	чувствует себя достаточно уютно среди тех, у кого отличается внешний вид или культура
+e3eb80	core	is somewhat uncomfortable around those that appear unusual or live differently from {1}	что-то неуютно рядом с теми, кто кажется необычным или живет по-другому от {1}
+e3eb80	core	is made deeply uncomfortable by differences in culture or appearance	испытывает сильное неудобство из-за различий в культуре или внешности
+e3eb80	core	forms strong emotional bonds with others, at times to {1} detriment	формирует сильные эмоциональные связи с другими, иногда на вред {1}
+e3eb80	core	does not go out of {1} way to help others	никому не помогает, не выходя из {1}
+e3eb80	core	feels helping others is an imposition on {1} time	Чувствует, что помогать другим — это навязчивое требование к {1} времени
+e3eb80	core	hates vows, obligations, promises and other binding elements that could restrict {1} life	не любит клятвы, обязательства, обещания и другие элементы переплёта, которые могли бы ограничить жизнь {1}
+e3eb80	core	never acts without prolonged deliberation, even to {1} own detriment and the harm of those around	никогда не действует без долгих рассуждений, даже на {1} собственный вред и вред тех, кто вокруг
+e3eb80	core	is obsessed with order and structure in {1} own life, with everything kept in its proper place	является одержимым порядком и структурой в {1} собственной жизни, со всеми вещами на своем месте
+e3eb80	core	tries to keep {1} things orderly	пытается сохранить {1} вещи организованными
+e3eb80	core	tends to make a small mess with {1} own possessions	Часто {1} делает небольшую грязь с собственными вещами
+e3eb80	core	is sloppy with {1} living space	ведет небрежное управление {1} жилым пространством
+e3eb80	core	is assertive to the point of aggression, unwilling to let others get a word in edgewise when {1} has something to say	является напористым, не позволяя другим вставить слово, когда {1} имеет что сказать
+e3eb80	core	only rarely tries to assert {1} in conversation	редко пытается утверждать {1} в общении
+e3eb80	core	would never under any circumstances speak up or otherwise put forth {1} point of view in a discussion	никогда не высказывает свое мнение, хотя {1} тревожится из-за своей природы
+e3eb80	core	does everything in {1} power to avoid excitement and stress	делает всё в {1} власти, чтобы избежать восторга и стресса
+e3eb80	suffix	, and {1} is troubled by this because {2} values romance	, и {1} обеспокоен этим, потому что {2} ценит романтику
+e3eb80	suffix	, and {1} is troubled by this because {2} holds romance in low regard	, и {1} тревожится по этому поводу, потому что {2} не ценит романтику
+e3eb80	suffix	, and {1} is conflicted by this as {2} values parties and merrymaking in the abstract	, и {1} находится в конфликте из-за этого, поскольку {2} ценит вечеринки и веселье в аннотации
+e3eb80	suffix	, though {1} remains put off by deliberate merrymaking	, хотя {1} остается разочарован от намеренного веселья
+e3eb80	suffix	, and {1} is troubled by this because {2} values self-control	, и {1} тревожится этим, поскольку {2} ценит самоконтроль
+e3eb80	suffix	, and {1} is troubled by this because {2} values such powerful forces in life	, и {1} расстроен этим, поскольку {2} ценит такие мощные силы в жизни
+e3eb80	suffix	, though {1} is conflicted by this for more than one reason	, хотя {1} находится в конфликте из-за этого по более чем одной причине
+e3eb80	suffix	, though {1} is disturbed by this since {2} values quiet so, at least in the abstract	, хотя {1} тревожится этим, поскольку {2} ценит тишину, по крайней мере в аннотации
+e3eb80	suffix	, even though {1} likes the way that they would break up the monotony on some level	, хотя {1} любит то, как они разбивают монотонность на каком-то уровне
+e3eb80	suffix	, though {1} dislikes the adoration of fighting as an art to be refined	, хотя {1} не любит обожание боя как искусства, которое можно очистить
+e3eb80	suffix	, and {1} works to square this natural tendency with {2} respect of martial prowess	, и {1} работает над тем, чтобы сбалансировать эту природную склонность с {2} уважением к военным умениям
+e3eb80	suffix	, and {1} finds this troubling, since {2} values perseverance	, и {1} находит это тревожным, поскольку {2} ценит настойчивость
+e3eb80	suffix	, though {1} is conflicted by this part of	, хотя {1} находится в конфликте по этому поводу
+e3eb80	suffix	, and {1} is conflicted by this since {2} values harmony as an intellectual concept	, и {1} находится в конфликте из-за этого, поскольку {2} ценит гармонию как интеллектуальный концепт
+e3eb80	suffix	, and {1} is troubled by {2} nature since {3} values harmony	, и {1} тревожится из-за {2} природы, поскольку {3} ценит гармонию
+e3eb80	suffix	, and {1} is conflicted by {2} nature since {3} would ideally prefer more strife in {4} life	, а {1} находится в конфликте с природой {2}, поскольку {3} идеально хотел бы больше конфликтов в {4}
+e3eb80	suffix	, and {1} is bothered by this since {2} values friendship	, и {1} беспокоится по этому поводу, поскольку {2} ценит дружбу
+e3eb80	suffix	, and {1} is burdened by this tendency because {2} dislikes the idea of friendship	, и {1} перегружен этим свойством, потому что {2} не любит идею дружбы
+e3eb80	suffix	, though {1} finds rules of etiquette to be valuable in the abstract	, хотя {1} считает, что правила этикета имеют ценность в аннотации
+e3eb80	suffix	, though {1} is troubled by this natural tendency in {2} since {3} finds dignified society to be stifling and silly when properly considered	, хотя {1} обеспокоен естественным наклонностью {2}, поскольку {3} считает достойное общество тесным и глупым при надлежащем рассмотрении
+e3eb80	suffix	, and {1} is conflicted by this since {2} sees these tendencies as an impediment to the quest for power	, и {1} находится в конфликте из-за этого, поскольку {2} видит эти тенденции как препятствие на пути к власти
+e3eb80	suffix	, and {1} is disturbed by this as someone who dislikes those that seek to acquire power over others	, и {1} потревожен этим, поскольку кто-то, кто не любит тех, кто стремится получить власть над другими
+e3eb80	suffix	, and {1} struggles against this tendency, as {2} finds such open expression offensive	, и {1} сражается против этого наклонности, поскольку {2} считает такие открытые выражения оскорбительными
+e3eb80	suffix	, though {1} is conflicted by this as {2} dislikes this sort of concealment in the abstract	, хотя {1} находится в конфликте из-за того, что {2} не любит такого сокрытия в его природе
+e3eb80	suffix	, and {1} is troubled by this because {2} truly respects sacrifice	, и {1} тревожится по этому поводу, поскольку {2} действительно уважает жертву
+e3eb80	suffix	, though {1} wishes this were not the case as {2} considers altruism foolish	хотя {1} желает, чтобы это не было так, поскольку {2} считает альтруизм глупостью
+e3eb80	suffix	, and {1} is conflicted by this since {2} believes in the importance of the rule of the law	, и {1} находится в конфликте, поскольку {2} считает важным соблюдение закона
+e3eb80	suffix	, though {1} still holds the law in disdain	, хотя {1} все еще пренебрегает законом
+e3eb80	suffix	, though {1} values the concept of loyalty and is troubled by {2} natural tendencies	, хотя {1} ценит концепцию верности и тревожится природными наклонностями {2}
+e3eb80	suffix	, though {1} still views loyalty in a dim light, at least in the abstract	Хотя {1} все еще смотрит на верность сквозь призму тумана, по крайней мере в теории
+e3eb80	suffix	, although {1} finds this can conflict with {2} sense of independence	, хотя {1} считает, что это может конфликтовать с {2} чувством независимости
+e3eb80	suffix	, though {1} still holds the idea of freedom itself in low regard	, хотя {1} все еще держит идею свободы себя в низком отношении
+e3eb80	suffix	, and {1} is conflicted by this because {2} considers tranquility preferable to tumult, conceptually	, и {1} находится в конфликте из-за этого, потому что {2} считает спокойствие предпочтительнее суматохи концептуально
+e3eb80	suffix	, and {1} is conflicted by this since {2} feels intellectually that life should be more tumultuous	, и {1} находится в конфликте из-за этого, поскольку {2} чувствует, что жизнь должна быть более бурной
+e3eb80	suffix	, and {1} is conflicted by this as {2} values artwork and its creation	, и {1} находится в конфликте из-за этого, поскольку {2} ценит искусство и его творение
+e3eb80	suffix	, and {1} is torn by this since {2} sees the whole pursuit of art as a waste	, и {1} расстроен этим, поскольку {2} считает само занятие искусством глупостью
+e3eb80	suffix	, and {1} is conflicted by this because {2} holds nature in high regard	, и {1} находится в конфликте из-за этого, потому что {2} ценит природу высоко
+e3eb80	suffix	, and {1} is troubled by this since {2} dislikes the natural world	, и {1} тревожится по этому поводу, поскольку {2} не любит природный мир
+manual	core	Like others in his culture, he {1}.	Как и другие в его культуре, он {1}.
+manual	core	He personally {1}.	Он лично {1}.
+manual	core	He dreams of {1}, and this dream was realized.	Он мечтает о {1}, и эта мечта исполнилась.
+manual	core	He dreams of {1}.	Он мечтает о {1}.
+manual	core	His {1} is {2}.	Его {1} — {2}.
+manual	core	His {1} are {2}.	Его {1} — это {2}.
+manual	core	Like others in her culture, she {1}.	Как и другие в ее культуре, она {1}.
+manual	core	She personally {1}.	Она лично {1}.
+manual	core	She dreams of {1}, and this dream was realized.	Она мечтает о {1}, и эта мечта исполнилась.
+manual	core	She dreams of {1}.	Она мечтает о {1}.
+manual	core	Her {1} is {2}.	Её {1} — {2}.
+manual	core	Her {1} are {2}.	Ее {1} - {2}.
+manual	core	Like others in their culture, they {1}.	Как и другие в своей культуре, они {1}.
+manual	core	They personally {1}.	Они лично {1}.
+manual	core	They dreams of {1}, and this dream was realized.	Им мечтаются {1}, и эта мечта исполнилась.
+manual	core	They dreams of {1}.	Они мечтают о {1}.
+manual	core	Their {1} is {2}.	Их {1} — это {2}.
+manual	core	Their {1} are {2}.	Их {1} — {2}.
+manual	core	Like others in its culture, it {1}.	Как и другие в своей культуре, оно {1}.
+manual	core	It personally {1}.	Это лично {1}.
+manual	core	It dreams of {1}, and this dream was realized.	Он мечтает о {1}, и эта мечта исполнилась.
+manual	core	It dreams of {1}.	У него мечтают о {1}.
+manual	core	Its {1} is {2}.	Имя {1} - {2}.
+manual	core	Its {1} are {2}.	Его {1} - {2}.
+manual	core	finds {1} somewhat disgusted with eloquent speakers	{1}наблюдает за отвращением к эloquent ораторам
+manual	core	finds the idea of fair-dealing foolish and cheats when {1} finds it profitable	считает идею честного обращения глупостью и обманывает, когда {1} видит в этом выгоду
+manual	core	is disgusted by tradition and would flout any {1} encounters if given a chance	отвращается от традиций и нарушит любое {1} встречи, если получит шанс
+manual	core	sees concealment of emotions as a betrayal and tries {1} best never to associate with such secretive fools	видит сокрытие эмоций как предательство и пытается {1} никогда не ассоциироваться с такими скрытными дураками
+manual	core	views {1} with disgust and would desecrate a so-called masterwork or two if {2} could get away with it	смотрит на {1} отвратительно и бы бы разрушил так называемый шедевр или два, если {2} мог бы это сделать
+manual	core	The event featured a telling of the story of {1}, {2}.	Событие включало в себя рассказ о истории {1}, {2}.
+manual	core	The event featured a telling of the story of {1}.	Событие включало в себя рассказ о истории {1}.
+manual	core	His {1} have {2}.	Его {1} имеют {2}.
+manual	core	Her {1} have {2}.	Ее {1} имеют {2}.
+manual	core	Their {1} have {2}.	Их {1} имеют {2}.
+manual	core	Its {1} have {2}.	Его {1} имеют {2}.
+manual	core	The view is dark underground.	Взгляд тёмный подземный.
+manual	core	You can recenter on yourself with the [KEY:{1}] hotkey or by clicking the recenter button.	Вы можете переключиться на себя с помощью горячей клавиши [KEY:{1}] или нажав кнопку центрирования.
+manual	core	Right-clicking can always be used to close most menus, as well as [KEY:{1}].	Правой кнопкой мыши всегда можно закрыть большинство меню, а также [KEY:{1}].
+manual	core	If you have a number pad, you can move one tile at a time by pressing [KEY:{1}][KEY:{2}][KEY:{3}][KEY:{4}] etc.	Если у вас есть клавиатура с числовой клавишей, вы можете переместиться на один блок за раз, нажав [KEY:{1}][KEY:{2}][KEY:{3}][KEY:{4}] и т. д.
+manual	core	If you want to move carefully, confirming your selection, you can press [KEY:{1}] etc.	Если вы хотите переместиться осторожно, подтвердив выбор, вы можете нажать [KEY:{1}] и т. д.
+manual	core	If you miss an announcement or would like to review old messages, you can click the indicated button or press [KEY:{1}] to view the message log.	Если вы пропустили оповещение или хотите просмотреть старые сообщения, вы можете кликнуть указанную кнопку или нажать [KEY:{1}], чтобы просмотреть журнал сообщений.
+manual	core	You can initiate throwing from the inventory menu, or by pressing [KEY:{1}] from play.	Вы можете начать метание из меню инвентаря или нажав [KEY:{1}] во время игры.
+manual	core	When flying, use [KEY:{1}] etc. and[KEY:{2}] etc. to change altitude.	Когда летите, используйте [KEY:{1}] и т. д., а также [KEY:{2}] и т. д., чтобы изменить высоту.
+manual	core	View the {1}	Просмотреть {1}
+manual	core	View {1}	Обзор {1}
+manual	core	Talk to the {1}	Разговор с {1}
+manual	core	Talk to {1}	Разговор с {1}
+manual	core	Attack the {1}	Атакуйте {1}
+manual	core	Attack {1}	Атакуйте {1}
+manual	core	To move the camera around, press [KEY:{1}] [KEY:{2}] [KEY:{3}] [KEY:{4}] or hold the middle mouse button and drag the view.	Чтобы переместить камеру, нажмите [KEY:{1}] [KEY:{2}] [KEY:{3}] [KEY:{4}] или зажмите среднюю кнопку мыши и перетащите обзор.
+manual	core	To change the camera's elevation, press [KEY:{1}] and [KEY:{2}] or [C:2:0:1]roll the mouse wheel[C:7:0:0].	Чтобы изменить высоту камеры, нажмите [KEY:{1}] и [KEY:{2}] или [C:2:0:1]перетаскивайте мышку[C:7:0:0].
+manual	core	Hold shift to move faster.	Нажмите Shift, чтобы двигаться быстрее.
+manual	core	The [KEY:{1}] hotkey will recenter on your wagon.	Горячая клавиша [KEY:{1}] переместит вас к вашей повозке.
+manual	core	You can alternate between standing and a prone position by clicking the indicated button or pressing [KEY:{1}].	Вы можете чередовать стояние и лежачее положение, кликнув указанную кнопку или нажав [KEY:{1}].
+manual	core	You can set your gait/speed and other movement options by clicking the indicated button or pressing [KEY:{1}].	Вы можете установить шаг/скорость и другие параметры перемещения, щёлкнув указанную кнопку или нажав [KEY:{1}].
+manual	core	This menu will also show you how stealthfully you are moving.	Это окно также показывает, насколько скрытно вы движетесь.
+manual	core	If you see brown downward triangles under your character, you will move very slowly and should try to stand if you are able.	Если вы видите коричневые треугольники, направленные вниз, под вашим персонажем, это значит, что вы будете двигаться очень медленно, и нужно постараться встать, если это возможно.
+manual	core	You can click the indicated button or press [KEY:{1}] to view your character's status.	Вы можете кликнуть указанную кнопку или нажать [KEY:{1}], чтобы просмотреть статус своего персонажа.
+manual	core	You can click the indicated button or press [KEY:{1}] to view your log.	Вы можете щёлкнуть указанную кнопку или нажать [KEY:{1}] для просмотра бревна.
+manual	core	You can click the indicated button or press [KEY:{1}] to view and interact with your worn and carried items.	Вы можете щёлкнуть указанную кнопку или нажать [KEY:{1}] для просмотра и взаимодействия с вашими изношенными и носящимися предметами.
+manual	core	You can click the indicated button or press [KEY:{1}] to interact with nearby objects and environmental features.	Вы можете кликнуть указанную кнопку или нажать [KEY:{1}], чтобы взаимодействовать с окружающими объектами и средой.
+manual	core	You can click the indicated button or press [KEY:{1}] to continue an active conversation.	Вы можете щёлкнуть указанную кнопку или нажать [KEY:{1}], чтобы продолжить активное общение.
+manual	core	Right click on people to initiate conversations.	Правой кнопкой мыши начните общение с людьми.
+manual	core	You can click the indicated button or press [KEY:{1}] to butcher a carcass or to engage in crafting activities.	Вы можете кликнуть указанную кнопку или нажать [KEY:{1}], чтобы убить тушу или участвовать в ремесленных деятельностих.
+manual	core	You can click the indicated button or press [KEY:{1}] to yield in combat.	Вы можете кликнуть указанную Кнопку или нажать [KEY:{1}] для сдачи в бою.
+manual	core	You can click the indicated button or press [KEY:{1}] to draw or strap your weapon.	Вы можете щёлкнуть указанную кнопку или нажать [KEY:{1}], чтобы вытащить или убрать оружие.
+manual	core	You can click the indicated button or press [KEY:{1}] to unpause or use the highlighted controls at the top of the screen.	Вы можете кликнуть указанную кнопку или нажать [KEY:{1}] чтобы продолжить игру или использовать подсвеченные кнопки в верхней правой части экрана.
+manual	core	Move to {1} ({2})	Двигайтесь в {1} ({2})
+manual	core	Move to {1}	Двигаться к {1}
+manual	core	This event occurred on the {1} in the year {2}.	Этот событие произошло на {1} в году {2}.
+manual	core	Start new conversation with {1}	Начать новое общение с {1}
+manual	core	Continue conversation with {1}	Продолжить общение с {1}
+manual	core	Hello {1}.	Привет, {1}!
+manual	core	Greetings, {1}.	Здравствуйте, {1}.
+manual	core	Hello, {1}.	Привет, {1}.
+manual	core	I'm {1}.	Я - {1}.
+manual	core	I am {1}.	Я - {1}.
+manual	core	My name is {1}.	Мое имя - {1}.
+manual	core	and the {1} said, "Are you going to eat that?"	и {1} сказал: "Вы собираетесь съесть это?"
+manual	core	So, the {1} saw the sun and vomited on the spot!	Так, {1} увидел солнце и рвало прямо на месте!
+manual	core	{1} really makes the outfit.	{1} действительно вызывает образовавшийся наряд.
+manual	core	{1} really make the outfit.	{1} действительно делают одежду.
+manual	core	Attack {1}:	Атака {1}:
+manual	core	{1} rules {2}.	{1} следуют Правилам {2}.
+manual	core	I rule {1}.	Я правлю {1}.
+manual	core	{1} has occupied {2}.	{1} занял {2}.
+manual	core	The seat of {1} is also located here.	Сиденье {1} также находится здесь.
+manual	core	{1} abides here in magnificence.	{1} пребывает здесь в великолепии.
+manual	core	{1} is a group of {2}.	{1} - группа {2}.
+manual	core	{1} are vying for control.	{1} соревнуются за власть.
+manual	core	There are no fewer than {1} other groups vying for control.	Имеется не менее {1} других групп, претендующих на контроль.
+manual	core	No fewer than {1} groups fled.	Бежало не менее {1} групп.
+manual	core	{1} fled before the attack.	{1} бежали от атаки.
+manual	core	{1} lives in {2}.	{1} живет в {2}.
+manual	core	If you want to find a relative, {1} lives in {2}.	Если вы хотите найти родственника, {1} живет в {2}.
+manual	core	You must kill {1}.	Вы должны убить {1}.
+manual	core	The trouble started because of {1}.	Неприятность началась из-за {1}.
+manual	core	You are hereby charged to retrieve {1}.	Вы обязаны получить {1}.
+manual	core	You are hereby charged to retrieve {1} from {2}.	Вы обязаны получить {1} из {2}.
+manual	core	I merely ask that you serve {1} in a way that suits you.	Я просто прошу, чтобы вы служили {1} так, как вам нравится.
+manual	core	Blessed be {1} and the chosen!	Благословен {1} и избранный!
+manual	core	{1} sent {2} to try to boss us around, but you'll show them the true nature of power.	{1} отправил {2}, чтобы пытаться нас командовать, но вы покажете им истинную природу силы.
+manual	core	{1} came try to boss us around, but you'll teach that coward a lesson.	{1} пришел, чтобы нас командовать, но вы научите этого труса урок.
+manual	core	{1} should talk to {2}.	{1} должен разговаривать с {2}.
+manual	core	{1} should travel to {2}.	{1} следует отправиться в {2}.
+manual	core	If you want to offer your condolences, {1} should travel to {2}.	Если вы хотите выразить соболезнования, {1} должен поехать в {2}.
+manual	core	We rent out {1} for {2} a night.	Мы сдают {1} за {2} ночь.
+manual	core	We have {1}.	У нас есть {1}.
+manual	core	All drinks cost {1} for a mug.	Все напитки стоят {1} за чашку.
+manual	core	Your room is {1}.	Ваша комната — {1}.
+manual	core	I'd like the {1}.	Я хочу {1}.
+manual	core	Would you agree to become {1}, taking over my duties and responsibilities?	Вы согласитесь стать {1}, приняв мои обязанности и ответственность?
+manual	core	Would you please adopt {1}?	Пожалуйста, примите {1}?
+manual	core	This must be the will of {1}.	Это должно быть воля {1}.
+manual	core	Perhaps you'd be willing to trade {1}?	Возможно, вы согласитесь на торговлю {1}?
+manual	core	{1} is yours.  Please consider my offer.	{1} за вами.  Пожалуйста, рассмотрите мое предложение.
+manual	core	{1} is yours.	{1} за вами.
+manual	core	Where is {1}?	Где {1}?
+manual	core	Let there be peace between {1} and {2}!	Пусть будет мир между {1} и {2}!
+manual	core	{1} will no longer pay homage to {2}!	{1} больше не будет отдавать дань {2}!
+manual	core	{1} must pay homage to {2} or suffer the consequences.	{1} должен отдать дань {2} или понесет последствия.
+manual	core	{1} offers to pay homage to {2}.	{1} предлагает платить дань {2}.
+manual	core	Join me and we can shake off the yoke of {1} forever!	Присоединитесь ко мне, и мы можем навсегда сбросить ярмо {1}!
+manual	core	Join me and we'll bring {1} back home!	Присоединитесь ко мне, и мы принесем {1} домой!
+manual	core	I'm in charge of {1}.	Я контролирую {1}.
+manual	core	I've decided.  Let's call our troupe {1}.	Я решил.  Наша труппа будет называться {1}.
+manual	core	Let's call our troupe {1}.	Давайте назовем нашу труппу {1}.
+manual	core	I have no master, but {1} sometimes has need for my services.	У меня нет хозяина, но {1} иногда нуждается в моих услугах.
+manual	core	I serve {1}.	Я служу {1}.
+manual	core	I do not know!  My instructions come from {1}.	Я не знаю!  Мои инструкции исходят от {1}.
+manual	core	My instructions come from {1}.	Мои инструкции идти от {1}.
+manual	core	{1} appears to acquiesce.	{1} кажется уступает.
+manual	core	{1} engages in trade with {2}.	{1} занимается торговлей с {2}.
+manual	core	There are {1} villages which utilize the market here.	Есть {1} деревень, использующих рынок здесь.
+manual	core	The villages {1} utilize the market here.	Поселения {1} используют рынок здесь.
+manual	core	{1} utilize the market here.	{1} использует рынок здесь.
+manual	core	{1} is the only other settlement to utilize the market here.	{1} - единственная другая поселение, использующая рынок здесь.
+manual	core	{1} is the only other settlement to utilize the market there.	{1} - единственное другое поселение, использующее рынок там.
+manual	core	{1} also utilize the market there.	{1} также использует рынок там.
+manual	core	The people of {1} also utilize the market there.	Народ {1} также использует рынок там.
+manual	core	There are {1} other villages which utilize the market there.	Есть {1} другие деревни, которые используют рынок там.
+manual	core	{1} trades directly with no fewer than {2} other major settlements.	{1} торгует напрямую с не менее чем {2} другими крупными поселениями.
+manual	core	The largest of these is {1}.	Самый большой из этих - {1}.
+manual	core	However, the {1} is well-traveled and would probably have that information.	Однако, {1} хорошо travelled и, вероятно, знает эту информацию.
+manual	core	I may not be able to guide you personally.  It is the best I can do.	Я, возможно, не смогу вам лично дать руководство. Это лучшее, что я могу сделать.
+manual	core	I'm going to {1} in search of work.	Я собираюсь {1} в поисках работы.
+manual	core	I'm going to {1} in search of a thrilling adventure.	Я собираюсь {1} в поисках захватывающего приключения.
+manual	core	I'm going to {1} to start a new life.	Я собираюсь {1}, чтобы начать новую жизнь.
+manual	core	I'm going to {1} in search of adventure.	Я собираюсь {1} в поисках приключения.
+manual	core	I'm going to {1} in search of excitement.	Я собираюсь в {1} в поисках азарта.
+manual	core	I'm going to {1} to take up my position.	Я собираюсь {1}, чтобы занять свою должность.
+manual	core	I'm returning to my home in {1}.	Я возвращаюсь в свой дом в {1}.
+manual	core	I'm traveling to {1}.	Я путешествую в {1}.
+manual	core	I'm preparing to travel to {1}.	Я готовлюсь к {1}.
+manual	core	I visited {1}.	Я посетил {1}.
+manual	core	I started my pilgrimage in {1}.	Я начал паломничество в {1}.
+manual	core	{1} is dead.	{1} мёртв.
+manual	core	This is {1}.	Это {1}.
+manual	core	I am searching for {1}.	Я ищу {1}.
+manual	core	I have obtained {1}.	Я получил {1}.
+manual	core	I am returning it to {1}.	Я возвращаю его в {1}.
+manual	core	I will return it to {1}.	Я верну его {1}.
+manual	core	The treasure is sought by {1}.	Сокровище ищет {1}.
+manual	core	Recovering from attacking {1} with {2}, aiming for the {3}	Восстановление после атаки {1} с помощью {2}, направленной на {3}
+manual	core	Recovering from attacking {1} with {2}	Восстановление после атаки {1} с помощью {2}
+manual	core	Recovering from attacking {1}	Восстановление после атаки {1}
+manual	core	Attacking {1} with {2}, aiming for the {3}	Атака {1} с помощью {2}, направленная на {3}
+manual	core	Attacking {1} with {2}	Атака {1} с помощью {2}
+manual	core	Attacking {1}	Атака {1}
+manual	core	Your party of seven is to make an outpost for the glory of all of {1}.	Ваше племя из семи должно создать форпост в честь всех {1}.
+manual	core	Although it is a grim reminder of the winter hardships to come, the supply caravan from {1} is a welcome sight.	Хотя это grim reminder о зимних трудностях, которые еще впереди, караван снабжения из {1} - приветственный зрелищ.
+manual	core	Their eyes are alight with the anticipation of inspecting the splendid products of your industrious craftsdwarves.	В их глазах светится ожидание осмотра великолепных продуктов вашего ремесленного дварфов.
+manual	core	An animal has grown to become a {1}.	Животное выросло и стало {1}.
+manual	core	The outpost liaison {1} from {2} has arrived.	Представитель поселения {1} из {2} прибыл.
+manual	core	There is nothing to catch in {1}.	В {1} ничего не ловить.
+manual	core	I am not scared!	Я не боюсь!
+manual	core	You have arrived.	Вы прибыли.
+manual	core	Ask for the whereabouts of {1}	Спросите о местоположении {1}
+manual	core	Ask for directions to {1}	Попросите о направлении к {1}
+manual	core	Ask about {1}	Спросите о {1}
+manual	core	{1} is lord.	{1} - лорд.
+manual	core	{1} is lady.	{1} - леди.
+manual	core	{1} live in the indicated locations above.	Разумные дикие существа {1} живут в указанных выше местах.
+manual	core	He has {1}, but he has {2}.	У него есть {1}, но у него есть {2}.
+manual	core	He likes {1}.	Он нравится {1}.
+manual	core	When possible, he prefers to consume {1}.	Когда возможно, он предпочитает потреблять {1}.
+manual	core	He absolutely detests {1}.	Он абсолютно ненавидит {1}.
+manual	core	He needs alcohol to get through the working day.	Ему нужно алкоголь, чтобы пережить рабочий день.
+manual	core	He needs alcohol to get through the working day and can't even remember the last time he had some.	Ему нужен алкоголь, чтобы пережить рабочий день, и он даже не помнит последнего раза, когда он выпил.
+manual	core	He needs alcohol to get through the working day and has gone without a drink for far, far too long.	Ему нужен алкоголь, чтобы пережить рабочий день, и он уже слишком долго без питья.
+manual	core	He needs alcohol to get through the working day and really wants a drink.	Ему нужно алкоголь, чтобы пережить рабочий день и он действительно хочет выпить.
+manual	core	He needs alcohol to get through the working day and is starting to work slowly due to its scarcity.	Ему нужно алкоголь, чтобы пережить рабочий день, и он начинает работать медленно из-за его редкости.
+manual	core	He likes working outdoors and grumbles only mildly at inclement weather.	Он любит работать на открытом воздухе и ворчит только слабо из-за плохой погоды.
+manual	core	He does not mind being outdoors, at least for a time.	Он не возражает против того, чтобы быть на открытом воздухе, по крайней мере в течение некоторого времени.
+manual	core	He stiffens up when he's surprised.	Он напрягается, когда удивлён.
+manual	core	She has {1}, but she has {2}.	У нее есть {1}, но у нее есть {2}.
+manual	core	She likes {1}.	Она любит {1}.
+manual	core	When possible, she prefers to consume {1}.	Когда это возможно, она предпочитает потреблять {1}.
+manual	core	She absolutely detests {1}.	Она абсолютно ненавидит {1}.
+manual	core	She needs alcohol to get through the working day.	Ей нужен алкоголь, чтобы пережить рабочий день.
+manual	core	She needs alcohol to get through the working day and can't even remember the last time she had some.	Ей нужно алкоголь, чтобы пережить рабочий день, и она даже не помнит последний раз, когда она его пила.
+manual	core	She needs alcohol to get through the working day and has gone without a drink for far, far too long.	Ей нужно алкоголь, чтобы пережить рабочий день, и она без него слишком долго.
+manual	core	She needs alcohol to get through the working day and really wants a drink.	Ей нужен алкоголь, чтобы пережить рабочий день, и она действительно хочет выпить.
+manual	core	She needs alcohol to get through the working day and is starting to work slowly due to its scarcity.	Ей нужно алкоголь, чтобы пережить рабочий день, и она начинает работать медленно из-за его редкости.
+manual	core	She likes working outdoors and grumbles only mildly at inclement weather.	Ей нравится работать на открытом воздухе и она только slightly жалуется на плохую погоду.
+manual	core	She does not mind being outdoors, at least for a time.	Она не возбраняет быть на открытом воздухе, по крайней мере, в течение некоторого времени.
+manual	core	She stiffens up when she's surprised.	Она напрягается, когда удивлён.
+manual	core	It has {1}, but it has {2}.	У него есть {1}, но у него есть {2}.
+manual	core	It likes {1}.	Его нравится {1}.
+manual	core	When possible, it prefers to consume {1}.	Когда возможно, оно предпочитает потреблять {1}.
+manual	core	It absolutely detests {1}.	Она абсолютно ненавидит {1}.
+manual	core	It needs alcohol to get through the working day.	Ему нужно алкоголь, чтобы пережить рабочий день.
+manual	core	It needs alcohol to get through the working day and can't even remember the last time it had some.	Ему нужно алкоголь, чтобы пережить рабочий день, и он даже не помнит последнего раза, когда он выпил.
+manual	core	It needs alcohol to get through the working day and has gone without a drink for far, far too long.	Ему нужно алкоголь, чтобы пережить рабочий день, и он уже слишком долго без питья.
+manual	core	It needs alcohol to get through the working day and really wants a drink.	Ему нужно алкоголь, чтобы пережить рабочий день и он действительно хочет выпить.
+manual	core	It needs alcohol to get through the working day and is starting to work slowly due to its scarcity.	Ему нужен алкоголь, чтобы пережить рабочий день, и он начинает работать медленно из-за его редкости.
+manual	core	It likes working outdoors and grumbles only mildly at inclement weather.	Он любит работать на открытом воздухе и ворчит только слабо из-за плохой погоды.
+manual	core	It does not mind being outdoors, at least for a time.	Это не возражает против того, чтобы быть на открытом воздухе, по крайней мере в течение некоторого времени.
+manual	core	It stiffens up when it's surprised.	Оно напрягается, когда удивлён.
+manual	core	They have {1}, but they have {2}.	У них есть {1}, но у них есть {2}.
+manual	core	They like {1}.	Они нравятся {1}.
+manual	core	When possible, they prefer to consume {1}.	Когда это возможно, они предпочитают потреблять {1}.
+manual	core	They absolutely detest {1}.	Они абсолютно ненавидят {1}.
+manual	core	They need alcohol to get through the working day.	Им нужно алкоголь, чтобы пережить рабочий день.
+manual	core	They need alcohol to get through the working day and can't even remember the last time they had some.	Им нужен алкоголь, чтобы пережить рабочий день, и они даже не помнят последнего раза, когда имели его.
+manual	core	They need alcohol to get through the working day and have gone without a drink for far, far too long.	Им нужен алкоголь, чтобы пережить рабочий день, и они без него уже слишком долго.
+manual	core	They need alcohol to get through the working day and really want a drink.	Им нужно алкоголь, чтобы пережить рабочий день и они действительно хотят выпить.
+manual	core	They need alcohol to get through the working day and are starting to work slowly due to its scarcity.	Им нужен алкоголь, чтобы пережить рабочий день, и из-за его отсутствия они работают медленно.
+manual	core	They like working outdoors and grumbles only mildly at inclement weather.	Им нравится работать на открытом воздухе и они только slightly жалуется на плохую погоду.
+manual	core	They do not mind being outdoors, at least for a time.	Они не возражают против того, чтобы быть на открытом воздухе, по крайней мере в течение некоторого времени.
+manual	core	They stiffen up when they're surprised.	Они напрягаются, когда удивлён.
+manual	core	You have {1}, but you have {2}.	У вас есть {1}, но у вас есть {2}.
+manual	core	You like {1}.	Вы нравитесь {1}.
+manual	core	When possible, you prefer to consume {1}.	Когда возможно, вы предпочитаете потреблять {1}.
+manual	core	You absolutely detest {1}.	Вы абсолютно ненавидите {1}.
+manual	core	You need alcohol to get through the working day.	Вам нужно алкоголь, чтобы пережить рабочий день.
+manual	core	You need alcohol to get through the working day and can't even remember the last time you had some.	Вам нужно алкоголь, чтобы пережить рабочий день, и вы даже не помните последний раз, когда вы им пользовались.
+manual	core	You need alcohol to get through the working day and have gone without a drink for far, far too long.	Вам нужно алкоголь, чтобы пережить рабочий день, и вы без него слишком долго.
+manual	core	You need alcohol to get through the working day and really want a drink.	Нужно алкоголь, чтобы пережить рабочий день, и хочется пить.
+manual	core	You need alcohol to get through the working day and are starting to work slowly due to its scarcity.	Вам нужно алкоголь, чтобы пережить рабочий день, и вы начинаете работать медленно из-за его редкости.
+manual	core	You like working outdoors and grumbles only mildly at inclement weather.	Он любит работать на открытом воздухе и ворчит только слабо из-за плохой погоды.
+manual	core	You do not mind being outdoors, at least for a time.	Вы не возражаете против того, чтобы находиться на открытом воздухе, хотя бы в течение некоторого времени.
+manual	core	You stiffen up when you're surprised.	Ты напрягаешься, когда удивлён.
+manual	core	{1} likes {2}.	{1} нравится {2}.
+manual	core	{1} absolutely detests {2}.	{1} абсолютно ненавидит {2}.
+manual	core	the color {1}	Цвет {1}
+manual	core	When {1} becomes exasperated, {2} begins to speak very deliberately	Когда {1} становится раздражённым, {2} начинает говорить очень медленно
+manual	core	When {1} becomes exasperated, {2} clicks {3} {4}	Когда {1} становится раздражённым, {2} щёлкает по {3} {4}
+manual	core	When {1} becomes exasperated, {2} starts to mutter under {3} breath	Когда {1} становится раздражённым, {2} начинает ворчать под {3} дыхание
+manual	core	When {1} gets bored, {2}{3}	Когда {1} скука, {2}{3}
+manual	core	When {1} gets exasperated, {2} often points and shakes {3} {4}	Когда {1} раздражается, {2} часто указывает и дёргает {3} {4}
+manual	core	When {1} gets excited, it's easy to tell because {2} drums {3} {4}	Когда {1} становится возбуждённым, легко понять это по тому, что {2} барабанит {3} {4}
+manual	core	When {1} gets excited, {2} often starts talking to {3}	Когда {1} испытывает восторг, {2} часто начинает разговаривать с {3}
+manual	core	When {1} gets excited, {2} often tells stories without any real point	Когда {1} испытывает восторг, {2} часто рассказывает истории без какого-либо реального смысла
+manual	core	When {1} is excited during conversations, {2} often can't help interrupting others	Когда {1} возбуждён во время общения, {2} часто не может помочь прервать других
+manual	core	When {1} is nervous, {2} clicks {3} {4}	Когда {1} нервно себя, {2} щёлкает {3} {4}
+manual	core	When {1} is nervous, {2} never allows pauses to occur in conversation	Когда {1} себя нервно, {2} никогда не позволяет паузам происходить в общении
+manual	core	When {1} is nervous, {2} often interrupts others during conversations	Когда {1} себя нервно, {2} часто перебивает других во время общения
+manual	core	When {1} is speaking, {2} usually lowers {3} {4}	Когда {1} разговаривает, {2} обычно опускает {3} {4}
+manual	core	When {1}'s annoyed, {2} starts to talk slowly	Когда {1} раздражен, {2} начинает говорить медленно
+manual	core	When {1}'s bored, {2} constantly rolls {3} {4}	Когда у {1} скука, {2} постоянно кидает {3} {4}
+manual	core	When {1}'s bored, {2} often scratches {3} {4}	Когда {1} скукожен, {2} часто царапает {3} {4}
+manual	core	When {1}'s nervous, {2} has a habit of chewing on {3} {4}	Когда {1} себя нервно, {2} имеет привычку жевать {3} {4}
+manual	core	When {1}'s nervous, {2} often drums {3} {4}	Когда {1} себя нервно, {2} часто барабанит {3} {4}
+manual	core	When {1}'s nervous, {2} rarely talks	Когда у {1} нервная, {2} редко говорит
+manual	core	When {1}'s nervous, {2} sometimes cracks {3} {4}	Когда {1} себя нервно, {2} иногда трескает {3} {4}
+manual	core	When {1}'s nervous, {2} tends to chew on {3} {4}	Когда {1} себя нервно, {2} склонен жевать {3} {4}
+manual	core	When {1}'s nervous, {2} tends to stretch {3} body	Когда {1} себя нервно, {2} tends to stretch {3}-тело
+manual	core	When {1}'s surprised, {2} has a very unique laugh	Когда {1} удивлён, {2} имеет очень уникальный смех
+manual	core	When {1}'s thinking hard, {2} has a habit of licking {3} {4}	Когда {1} в глубокой задумчивости, {2} имеет привычку лизать {3} {4}
+manual	core	When {1}'s thinking, {2} body becomes very still	Когда {1} думает, тело {2} становится очень неподвижным
+manual	core	When {1}'s thinking, {2} clicks {3} {4} repeatedly	Когда {1} думает, {2} щёлкает {3} {4} повторно
+manual	core	When {1}'s thinking, {2} has a tendency to chew on {3} {4}	Когда {1} думает, {2} любит жевать {3} {4}
+manual	core	When {1}'s trying to remember something, {2} often starts chewing on {3} {4}	Когда {1} пытается вспомнить что-то, {2} часто начинает жевать {3} {4}
+manual	core	When {1}'s trying to remember something, {2} usually starts tapping {3} {4}	Когда {1} пытается вспомнить что-то, {2} обычно начинает тапать по {3} {4}
+manual	core	{1} becomes very rigid when {2}'s angry	{1} становится очень строгим, когда {2} злится
+manual	core	{1} cackles when {2}'s nervous	{1} хихикает, когда {2} нервничает
+manual	core	{1} laughs loudly when {2}'s excited	{1} громко смеётся, когда {2} восторг
+manual	core	{1} laughs very loudly whenever {2}'s nervous	{1} громко смеется всякий раз, когда {2} нервничает
+manual	core	{1} laughs very loudly whenever {2}'s surprised	{1} смех очень громко, когда {2} удивлён
+manual	core	{1} sticks out {2} {3} when {4}'s thinking hard	{1} выставляет {2} {3} когда {4} в глубокой задумчивости
+manual	core	{1} stiffens up when {2}'s surprised	{1} напрягается, когда {2} удивлён
+manual	core	{1} tenses up when {2}'s nervous	{1} напрягается, когда {2} себя нервно
+manual	core	{1} {2} are animated when {3} speaks	{1} и {2} оживлённы, когда {3} говорит
+manual	core	{1} {2} are animated when {3}'s surprised	{1} {2} становятся оживлёнными, когда {3} удивлён
+manual	core	{1} {2} become animated when {3} gets angry	{1} {2} становится оживлённым, когда {3} испытывает злость
+manual	core	{1} {2} begin moving when {3} becomes exasperated	{1} {2} начинают двигаться, когда {3} становится раздраженным
+manual	core	{1} {2} jump all over the place when {3}'s excited	{1} {2} беспорядочно прыгают по месту, когда {3} испытывает восторг
+manual	core	{1} {2} move frantically when {3}'s trying to remember something	{1} {2} бегут взаперти, когда {3} пытается вспомнить что-то
+manual	core	{1} {2} sticks out when {3}'s trying to remember something	{1} палочки {2} высовываются, когда {3} пытается что-то вспомнить
+manual	core	{1}'s bored, {2} often scratches {3} {4}	У {1} скука, {2} часто царапает {3} {4}
+manual	core	{1}always scratches {2} {3} when {4}'s trying to remember something	{1} всегда царапает {2} {3}, когда {4} пытается что-то вспомнить
+manual	core	{1}always snaps {2} {3} when {4}'s greeting somebody	{1}всегда ругается {2} {3} когда {4} кого-то приветствует
+manual	core	{1}always stutters when {2}'s nervous	{1} всегда стонет, когда {2} себя нервно
+manual	core	{1}begins to stammer when {2} becomes exasperated	{1}начинает стаменить, когда {2} становится раздраженным
+manual	core	{1}begins to talk louder when {2} is nervous	{1}начинает разговаривать громче, когда {2} себя нервно
+manual	core	{1}begins to talk more slowly when {2}'s angry	{1} начинает говорить медленнее, когда {2} зол
+manual	core	{1}begins to talk much more slowly when {2}'s exasperated	{1} начинает говорить намного медленнее, когда {2} раздражен
+manual	core	{1}bites {2} {3} when {4} gets bored	{1} кусает {2} {3}, когда {4} скука
+manual	core	{1}bites {2} {3} when {4}'s annoyed	{1}кусает {2} {3}, когда {4} Раздражённый
+manual	core	{1}bounces {2} {3} whenever {4} is sitting down	{1}бьет {2} {3} когда {4} садится
+manual	core	{1}chews {2} {3} intently when {4}'s thinking	{1} тщательно пережевывает {2} {3}, когда {4} думает
+manual	core	{1}chews {2} {3} when {4} gets excited	{1} жует {2} {3}, когда {4} испытывает восторг
+manual	core	{1}chews {2} {3} when {4}'s angry	{1} жует {2} {3} когда {4} зл
+manual	core	{1}chews {2} {3} when {4}'s bored	{1} жует {2} {3} когда {4} скук
+manual	core	{1}chews {2} {3} when {4}'s thinking	{1} жует {2} {3}, когда {4} думает
+manual	core	{1}cracks {2} {3} when {4}'s angry	{1}ломает {2} {3}, когда {4} зл
+manual	core	{1}cracks {2} {3} when {4}'s bored	{1}ломает {2} {3}, когда {4} скук
+manual	core	{1}drums {2} {3} when {4}'s thinking	{1} играет на барабанах {2} {3}, когда {4} думает
+manual	core	{1}drums {2} {3} when {4}'s trying to remember something	{1} барабанит {2} {3}, когда {4} пытается что-то вспомнить
+manual	core	{1}drums {2} {3} whenever {4}'s sitting down	{1}барабаны {2} {3}, когда {4} садится
+manual	core	{1}gets distracted during conversations when {2}'s exasperated	{1} легко отвлекается во время разговора, когда {2} раздражается
+manual	core	{1}gets distracted during conversations when {2}'s excited	Во время разговора {1} легко отвлекается, когда {2} возбуждён
+manual	core	{1}gets distracted during conversations when {2}'s nervous	Во время разговора {1} легко отвлекается, когда {2} нервничает
+manual	core	{1}gets distracted from conversations easily when {2}'s angry	{1} легко отвлекается во время разговора, когда {2} зл
+manual	core	{1}gets easily distracted during conversations when {2}'s annoyed	{1} легко отвлекается во время разговора, когда {2} раздражен
+manual	core	{1}gnaws on {2} {3} when {4}'s excited	{1} жует {2} {3}, когда {4} в восторге
+manual	core	{1}gnaws {2} {3} when {4} is annoyed	{1} кусаёт {2} {3}, когда {4} раздражён
+manual	core	{1}gnaws {2} {3} when {4}'s annoyed	{1}изнашивает {2} {3}, когда {4} Раздражённый
+manual	core	{1}has a certain stare for when {2} gets annoyed	{1}имеет определенный взгляд, когда {2} раздражается
+manual	core	{1}has a habit of chewing on {2} {3}	{1} имеет привычку жевать {2} {3}
+manual	core	{1}has a habit of running {2} {3} through {4} {5}	{1}имеет привычку бегать {2} {3} через {4} {5}
+manual	core	{1}has a menacing stare when {2}'s angry	У {1} угрожающий взгляд, когда {2} зл
+manual	core	{1}has a very distinct laugh for when {2}'s excited	{1}имеет очень характерный смех, когда {2} испытывает восторг
+manual	core	{1}has trouble speaking when {2}'s excited	{1} имеет неприятность при разговоре с {2}, когда он находится в восторге
+manual	core	{1}idly chews {2} {3} when {4}'s bored	{1} бездельничает, жуя {2} {3}, когда {4} скука
+manual	core	{1}interrupts others during conversations when {2} is angry	{1} перебивает других во время общения, когда {2} зол
+manual	core	{1}interrupts others during conversations when {2} is annoyed	{1} прерывает других во время разговора, когда {2} раздражен
+manual	core	{1}interrupts others during conversations when {2} is exasperated	{1} перебивает других во время разговора, когда {2} раздражен
+manual	core	{1}is distracted from conversations easily when {2}'s trying to remember something	{1} легко теряется в общении, когда {2} пытается вспомнить что-то
+manual	core	{1}is easily distracted during conversations when {2}'s bored	{1} легко отвлекается во время разговора, когда {2} скукожен
+manual	core	{1}laughs in a distinct fashion when {2}'s exasperated	{1}смеётся в особом стиле, когда {2} раздражена
+manual	core	{1}laughs in a unique way when {2}'s nervous	{1} смеётся по-своему, когда {2} себя нервно
+manual	core	{1}laughs in a unique way whenever {2}'s annoyed	{1}смеётся в уникальный sposób всякий раз, когда {2} раздражается
+manual	core	{1}lowers {2} {3} when {4}'s angry	{1}снижает {2} {3}, когда {4} зл
+manual	core	{1}lowers {2} {3} when {4}'s annoyed	{1} опускает {2} {3}, когда {4} раздражён
+manual	core	{1}lowers {2} {3} when {4}'s trying to remember something	{1} снижает {2} {3}, когда {4} пытается что-то вспомнить
+manual	core	{1}mutters under {2} breath when {3}'s trying to remember something	{1} бормочет под {2} дыхание, когда {3} пытается вспомнить нечто
+manual	core	{1}mutters under {2} breath when {3}'s {4}	{1}бормочет под {2} дыхание, когда {3}'s {4}
+manual	core	{1}occasionally cracks {2} {3}	{1} время от времени разрывает {2} {3}
+manual	core	{1}often bites {2} {3} when {4}'s trying to remember something	{1} часто кусает {2} {3}, когда {4} пытается вспомнить что-то
+manual	core	{1}often gives {2} {3} a good crack when {4}'s thinking hard	{1} часто дает {2} {3} хорошую трепку, когда {4} в глубокой задумчивости
+manual	core	{1}often has {2} {3} lowered to the ground	{1}часто имеет {2} {3}, опущенные на Землю
+manual	core	{1}often lowers {2} {3} when {4}'s thinking	{1} часто снижает {2} {3}, когда {4} думает
+manual	core	{1}often rubs {2} {3}	{1} часто трется {2} {3}
+manual	core	{1}often snaps {2} {3} when {4}'s bored	{1} часто царапает {2} {3}, когда {4} скука
+manual	core	{1}often snaps {2} {3} when {4}'s nervous	{1}часто царапает {2} {3}, когда {4} нервничает
+manual	core	{1}often tells pointless stories when {2}'s nervous	{1}часто рассказывает безобидные истории, когда {2} себя нервно
+manual	core	{1}often touches others during conversations when {2}'s excited	{1} часто касается других во время разговора, когда {2} испытывает восторг
+manual	core	{1}often touches others during conversations when {2}'s nervous	{1} часто касается других во время разговора, когда {2} нервничает
+manual	core	{1}often touches those to whom {2} is speaking	{1} часто касается тех, с кем {2} разговаривает
+manual	core	{1}points and shakes {2} {3} when {4}'s angry	{1} указывает и дёргает {2} {3}, когда {4} злится
+manual	core	{1}quite often tells pointless stories when {2}'s bored	{1} часто рассказывает безобидные истории, когда {2} скука
+manual	core	{1}rarely speaks when {2}'s angry	{1} редко говорит когда {2} зл
+manual	core	{1}rarely speaks when {2}'s annoyed	{1}редко говорит, когда {2} Раздражённый
+manual	core	{1}rarely speaks when {2}'s exasperated	{1} редко говорит, когда {2} раздражён
+manual	core	{1}repeatedly snaps {2} {3} when {4} is trying to remember something	{1} повторно бьет {2} {3}, когда {4} пытается вспомнить нечто
+manual	core	{1}runs {2} {3} through {4} {5} when {6} becomes exasperated	{1} бежит {2} {3} через {4} {5}, когда {6} становится раздраженным
+manual	core	{1}runs {2} {3} through {4} {5} when {6}'s annoyed	{1}бегает {2} {3} через {4} {5} когда {6} испытывает раздражение
+manual	core	{1}runs {2} {3} through {4} {5} when {6}'s bored	{1}бежит {2} {3} через {4} {5}, когда {6} скука
+manual	core	{1}runs {2} {3} through {4} {5} when {6}'s nervous	{1}бегает {2} {3} через {4} {5} когда {6} нервничает
+manual	core	{1}runs {2} {3} through {4} {5} when {6}'s thinking	{1}бежит {2} {3} через {4} {5} когда {6} думает
+manual	core	{1}runs {2} {3} through {4} {5} when {6}'s trying to remember something	{1} бежит {2} {3} через {4} {5}, когда {6} пытается вспомнить нечто
+manual	core	{1}scratches {2} {3} when {4}'s bored	{1} царапает {2} {3}, когда {4} скуку
+manual	core	{1}scratches {2} {3} when {4}'s thinking	{1} царапает {2} {3}, когда {4} думает
+manual	core	{1}scratches {2} {3} when {4}'s trying to remember something	{1} царапает {2} {3}, когда {4} пытается вспомнить нечто
+manual	core	{1}scratches {2} {3} whenever {4}'s bored	{1}царапает {2} {3}, когда {4} скуку
+manual	core	{1}shakes {2} {3} up and down when {4}'s excited	{1}дёргает {2} {3} вверх и вниз, когда {4} в восторге
+manual	core	{1}shakes {2} {3} up and down when {4}'s trying to remember something	{1} трясет {2} {3} вверх-вниз, когда {4} пытается вспомнить что-то
+manual	core	{1}shouts when {2} is {3} surprised	{1} кричит, когда {2} оказывается {3} удивлён
+manual	core	{1}skips around when {2}'s excited	{1}скакает вокруг, когда {2} в восторге
+manual	core	{1}skips over to others when {2} meets them	{1} прыгает к другим, когда {2} встречает их
+manual	core	{1}skips wherever {2} goes	{1} следует за {2}, где бы он ни пошел
+manual	core	{1}slouches when {2}'s bored	{1} склоняется, когда {2} испытывает скуку
+manual	core	{1}snaps {2} {3} repeatedly when {4}'s excited	{1} резко тянет {2} {3}, когда {4} возбуждён
+manual	core	{1}speaks very deliberately when {2}'s angry	{1}говорит очень решительно, когда {2}зл
+manual	core	{1}speaks very deliberately when {2}'s annoyed	{1} говорит очень решительно, когда {2} раздражён
+manual	core	{1}stammers when {2}'s annoyed	{1} стонет, когда {2} раздражённый
+manual	core	{1}stammers when {2}'s excited	{1} стонет, когда {2} в восторге
+manual	core	{1}stares intently when {2}'s thinking	{1} смотрит внимательно, когда {2} думает
+manual	core	{1}starts talking to {2} when {3} becomes exasperated	{1} начинает Разговор с {2}, когда {3} становится раздраженным
+manual	core	{1}starts to mutter under {2} breath when {3} gets excited	Когда {3} возбуждён, {1} начинает бормотать под {2}
+manual	core	{1}starts to stutter when {2} gets angry	{1} начинает стонать, когда {2} злится
+manual	core	{1}starts to stutter when {2}'s surprised	{1}начинает стонать, когда {2} удивлён
+manual	core	{1}starts yelling whenever {2} gets angry	{1} начинает кричать всякий раз, когда {2} злится
+manual	core	{1}stomps {2} {3} repeatedly when {4}'s angry	{1} топчет {2} {3} снова и снова, когда {4} злится
+manual	core	{1}talks to {2} when {3}'s angry	{1} разговаривает с {2}, когда {3} зл
+manual	core	{1}talks to {2} when {3}'s annoyed	{1}общается с {2}, когда {3} раздражён
+manual	core	{1}talks to {2} when {3}'s nervous	{1}выражает себя перед {2}, когда {3} нервно
+manual	core	{1}talks to {2} when {3}'s thinking	{1} говорит с {2}, когда {3} думает
+manual	core	{1}talks to {2} when {3}'s trying to remember something	{1} разговаривает с {2}, когда {3} пытается вспомнить что-то
+manual	core	{1}talks to {2} whenever {3} gets bored	{1} говорит с {2}, когда {3} скука
+manual	core	{1}talks very loudly when {2} is excited	{1} говорит очень громко, когда {2} в восторге
+manual	core	{1}talks very loudly whenever {2} is annoyed	{1} разговаривает очень громко всякий раз, когда {2} раздражается
+manual	core	{1}talks very loudly whenever {2} is exasperated	{1}говорит очень громко всякий раз, когда {2} раздражено
+manual	core	{1}taps {2} {3} constantly when {4}'s nervous	{1} постоянно таптает {2} {3}, когда {4} нервничает
+manual	core	{1}taps {2} {3} when there's a lull in conversation	{1}кликает {2} {3} когда в общении есть перерыв
+manual	core	{1}taps {2} {3} when {4}'s annoyed	{1}кликает {2} {3} когда {4} раздражённый
+manual	core	{1}taps {2} {3} whenever {4}'s sitting down	{1} тапает {2} {3}, когда {4} садится
+manual	core	{1}tends to chew {2} {3}	{1} склонен жевать {2} {3}
+manual	core	{1}tends to interrupts others during conversations when {2} is trying to remember something	{1} часто перебивает других во время общения, когда {2} пытается вспомнить что-то
+manual	core	{1}tends to scratch {2} {3} a lot	{1} часто царапает {2} {3}
+manual	core	{1}tends to scratch {2} {3} quite often	{1} часто царапает {2} {3} часто
+manual	core	{1}tends to stare unwaveringly when {2}'s speaking to somebody	{1} часто смотрит неподвижно, когда {2} говорит с кем-то
+manual	core	{1}tends to stretch out when {2}'s bored	{1} склонен растягиваться, когда {2} скука
+manual	core	{1}tends to stretch {2} body after {3} stands up	{1}склонен растягивать тело {2}, когда {3} встает
+manual	core	{1}tends to stretch {2} body when {3}'s thinking	{1} склонен растягивать {2} тело, когда {3} думает
+manual	core	{1}walks as if in a terrible hurry whenever {2} goes anywhere	{1} идет как бы в ужасном спеше, когда {2} где-то находится
+manual	core	{1}winks when {2} is nervous	{1} кивает, когда {2} себя нервно
+manual	core	{1}{2} {3} {4} when {5}'s nervous	{1} {2} {3} {4}, когда {5} себя нервно
+manual	core	He is getting used to tragedy.	Он привыкает к трагедии.
+manual	core	He is a hardened individual.	Он - закаленный индивидуум.
+manual	core	He doesn't really care about anything anymore.	Он больше не особенно волнуется о чём-то.
+manual	core	She is getting used to tragedy.	Она привыкает к трагедии.
+manual	core	She is a hardened individual.	Она — опытная личность.
+manual	core	She doesn't really care about anything anymore.	Она больше не особенно волнуется о чем-то.
+manual	core	It is getting used to tragedy.	Ему привыкается к трагедии.
+manual	core	It is a hardened individual.	Это - закаленный индивидуум.
+manual	core	It doesn't really care about anything anymore.	Это больше не особенно волнуется о чём-то.
+manual	core	They are getting used to tragedy.	Они привыкают к Трагедии.
+manual	core	They are a hardened individual.	Они являются упитанным индивидуумом.
+manual	core	They don't really care about anything anymore.	Они больше не заботятся о чем-то.
+manual	core	You are getting used to tragedy.	Вы уже привыкли к Трагедии.
+manual	core	You are a hardened individual.	Вы — опытный индивидуум.
+manual	core	You don't really care about anything anymore.	Вы больше ничему не заботитесь.
+manual	core	He is {1}, {2}.	Он - {1}, {2}.
+manual	core	He is {1} and {2}.	Он — {1} и {2}.
+manual	core	She is {1}, {2}.	Она - {1}, {2}.
+manual	core	She is {1} and {2}.	Она является {1} и {2}.
+manual	core	It is {1}, {2}.	Это - {1}, {2}.
+manual	core	It is {1} and {2}.	Это {1} и {2}.
+manual	core	They are {1}, {2}.	Они — {1}, {2}.
+manual	core	They are {1} and {2}.	Они {1} и {2}.
+manual	core	You are {1}, {2}.	Вы — {1}, {2}.
+manual	core	You are {1} and {2}.	Вы {1} и {2}.
+manual	core	{1} has assumed the position of {2} of {3}.	{1} занял должность {2} {3}.
+manual	core	{1} has assumed the position of {2}.	{1} занял должность {2}.
+manual	core	{1} has given birth to {2}.	{1} родила {2}.
+manual	core	The merchants from {1} will be leaving soon.	Торговцы из {1} скоро уйдут.
+manual	core	The merchants from {1} have embarked on their journey.	Торговцы из {1} начали свое путешествие.
+manual	core	{1} has gone berserk!	{1} стал берсерком!
+manual	core	{1} has gone stark raving mad!	{1} стал зовсім сумасшедшим!
+manual	core	{1} is stricken by melancholy!	{1} охвачен тоской!
+manual	core	{1} has stopped responding to the world...	{1} перестал отвечать миру...
+manual	core	{1} shakes {2} around by the {3}, {4}!	{1} дёргает {2} за {3}, {4}.
+manual	core	{1} releases the grip of {2} from {3}.	{1} выпускает {2} из {3}.
+manual	core	{1} releases the joint lock of {2} on {3}.	(Борьба) {1} разрывает захват сустава {2} на {3}.
+manual	core	{1} bends {2} with {3} and the {4} collapses!	{1} согнул {2} с {3}, и {4} рухнул!
+manual	core	{1} passes out from exhaustion.	{1} теряет сознание от истощения.
+manual	core	{1} collapses and falls to the ground from over-exertion.	{1} рухнул и упал на землю из-за перенапряжения.
+manual	core	{1} is no longer enraged.	{1} больше не разъярён.
+manual	core	{1} gains possession of {2}.	{1} завладевает {2}.
+manual	core	{1} pulls on the embedded {2}.	{1} тянет на внедренный {2}.
+manual	core	The XX({1})XX is ripped to shreds!	XX({1})XX разорвана до ниток!
+manual	core	The XX({1})XX breaks!	XX({1})XX Переломы!
+manual	core	The X({1})X is ripped to shreds!	Х({1})Х разорвана!
+manual	core	The X({1})X breaks!	Переломы! {1}!
+manual	core	A {1} has been bruised!	У {1} ушиб.
+manual	core	A {1} has been torn!	Разорвана {1}!
+manual	core	A {1} has been bruised and a {2} has been bruised!	У {1} получена травма, а у {2} также получена травма!
+manual	core	A {1} has been torn and a {2} has been torn!	Разорвана {1}, разорвана {2}!
+manual	core	A {1} in the {2} has been bruised!	В {1} в {2} ушиблена!
+manual	core	A {1} in the {2} has been torn!	В {1} в {2} разорвана!
+manual	core	A {1} in the {2} has been bruised and a {3} has been bruised!	В {1} в {2} получила ушиб, а {3} также получил ушиб.
+manual	core	Seed: {1}	Семя: {1}
+manual	core	Creature Seed: {1}	Зерно существ: {1}
+manual	core	History Seed: {1}	Зерно истории: {1}
+manual	core	Name Seed: {1}	Имя Зерна: {1}
+manual	core	Generating world using parameter set {1}	Создание мира по параметрам {1}
+manual	core	An artery has been opened by the attack, {1}!	От атаки открыта артерия, {1}!
+manual	core	A ligament has been torn, {1}!	Связка {1} разорвана!
+manual	core	A tendon has been torn, {1}!	Разорвана связка {1}!
+manual	core	{1} has adopted {2}.	{1} приручит {2}.
+manual	core	The dwarves were unable to complete the {1}.	Дварфы не смогли завершить постройку {1}.
+133d990	core	Needs {1} building material non-economic items.	Нужно {1} промышленный материал неэкономических предметов.
+e5ac00.1	prefix	  Overall trade sentiments are cautious.	  Общее отношение к торговле настороженное.
+e5ac00.1	prefix	Overall trade sentiments are cautious.	Общее отношение к торговле настороженное.
+e5ac00.1	prefix	  Overall trade sentiments are good.	  Общее отношение к торговле хорошее.
+e5ac00.1	prefix	Overall trade sentiments are good.	Общее отношение к торговле хорошее.
+e5ac00.1	prefix	  Overall trade sentiments are great.	  Общее отношение к торговле отличное.
+e5ac00.1	prefix	Overall trade sentiments are great.	Общее отношение к торговле отличное.
+e5ac00.1	prefix	  Overall trade sentiments are lukewarm.	  Общее отношение к торговле нейтральное.
+e5ac00.1	prefix	Overall trade sentiments are lukewarm.	Общее отношение к торговле нейтральное.
+e5ac00.1	prefix	  Overall trade sentiments are terrible.	  Общее отношение к торговле ужасное.
+e5ac00.1	prefix	Overall trade sentiments are terrible.	Общее отношение к торговле ужасное.
+e5ac00.1	prefix	  Overall trade sentiments are very good.	  Общие торговые настроения очень хорошие.
+e5ac00.1	prefix	Overall trade sentiments are very good.	Общие торговые настроения очень хорошие.
+e5ac00.1	prefix	  Overall trade sentiments are fantastic.	  Общий торговый настрой фантастический.
+e5ac00.1	prefix	Overall trade sentiments are fantastic.	Общий торговый настрой фантастический.
+e5ac00.1	prefix	  Overall trade sentiments are tenuous at best.	  Общее отношение к торговле в лучшем случае шаткое.
+e5ac00.1	prefix	Overall trade sentiments are tenuous at best.	Общее отношение к торговле в лучшем случае шаткое.
+e5ac00.1	core	  Overall trade sentiments are {1}.	  Общие торговые настроения очень {1}.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are cautious.	Прибыл караван {1} из {2}. Общее отношение к торговле настороженное.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are cautious.	Прибыл караван из {1}.  Общее отношение к торговле настороженное.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are good.	Прибыл {1}-караван из {2}.  Общие торговые настроения очень хорошие.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are good.	Прибыл караван из {1}. Общие торговые настроения очень хорошие.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are great.	Прибыл караван {1} из {2}. Общее отношение к торговле отличное.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are great.	Прибыл караван из {1}. Общее отношение к торговле отличное.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are lukewarm.	Прибыл караван {1} из {2}. Общее отношение к торговле нейтральное.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are lukewarm.	Прибыл караван из {1}.  Общее отношение к торговле нейтральное.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are terrible.	Прибыл Караван {1} из {2}. Общее отношение к торговле ужасное.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are terrible.	Прибыл караван из {1}.  Общее отношение к торговле ужасное.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are very good.	Прибыл караван {1} из {2}. Общая торговля идет хорошо.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are very good.	Прибыл караван из {1}. Общие торговые настроения очень хорошие.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are fantastic.	Прибыл Караван {1} из {2}. Общий торговый настрой фантастичный.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are fantastic.	Прибыл караван из {1}. Общий торговый настрой фантастический.
+manual	core	A {1} caravan from {2} has arrived.  Overall trade sentiments are tenuous at best.	Прибыл караван {1} из {2}. Общее отношение к торговле в лучшем случае шаткое.
+manual	core	A caravan from {1} has arrived.  Overall trade sentiments are tenuous at best.	Прибыл Караван из {1}.  Общие торговые настроения в лучшем случае шаткие.
+manual	core	He has a deeply recessed {1}.	У него глубоко посаженные {1}.
+manual	core	She has a deeply recessed {1}.	У нее глубоко посаженные {1}.
+manual	core	It has a deeply recessed {1}.	У него глубоко посаженные {1}.
+manual	core	They have a deeply recessed {1}.	У них глубоко посаженный {1}.
+manual	core	You have a deeply recessed {1}.	У вас глубоко посаженные {1}.
+manual	core	He has a recessed {1}.	У него есть утопленный {1}.
+manual	core	She has a recessed {1}.	У нее есть утопленный {1}.
+manual	core	It has a recessed {1}.	У него есть утопленный {1}.
+manual	core	They have a recessed {1}.	У них есть утопленный {1}.
+manual	core	You have a recessed {1}.	У вас есть утопленный {1}.
+manual	core	He has a prominent {1}.	У него есть выдающийся {1}.
+manual	core	She has a prominent {1}.	У нее есть выдающийся {1}.
+manual	core	It has a prominent {1}.	У него есть выдающийся {1}.
+manual	core	They have a prominent {1}.	У них есть выдающийся {1}.
+manual	core	You have a prominent {1}.	У вас есть выдающийся {1}.
+manual	core	He has a narrow {1}.	У него узкий {1}.
+manual	core	She has a narrow {1}.	У нее узкий {1}.
+manual	core	It has a narrow {1}.	У него узкий {1}.
+manual	core	They have a narrow {1}.	У них есть узкий {1}.
+manual	core	You have a narrow {1}.	У вас есть узкий {1}.
+manual	core	He has a very narrow {1}.	У него очень узкий {1}.
+manual	core	She has a very narrow {1}.	У нее есть узкий {1}.
+manual	core	It has a very narrow {1}.	У него очень узкий {1}.
+manual	core	They have a very narrow {1}.	У них очень узкий {1}.
+manual	core	You have a very narrow {1}.	У вас очень узкий {1}.
+manual	core	He has a broad {1}.	Он широкий в {1}.
+manual	core	She has a broad {1}.	У нее широкий {1}.
+manual	core	It has a broad {1}.	У него широкие {1}.
+manual	core	They have a broad {1}.	У них есть широкие {1}.
+manual	core	You have a broad {1}.	У вас широкие {1}.
+manual	core	He has a very broad {1}.	У него есть очень широкие {1}.
+manual	core	She has a very broad {1}.	У нее очень широкие {1}.
+manual	core	It has a very broad {1}.	У него есть очень широкие {1}.
+manual	core	They have a very broad {1}.	У них очень широкие {1}.
+manual	core	You have a very broad {1}.	У вас есть широкий {1}.
+manual	core	He has a narrow, recessed {1}.	У него узкий, утопленный {1}.
+manual	core	She has a narrow, recessed {1}.	У нее узкий, утопленный {1}.
+manual	core	It has a narrow, recessed {1}.	У него узкий, утопленный {1}.
+manual	core	They have a narrow, recessed {1}.	У них есть узкий, утопленный {1}.
+manual	core	You have a narrow, recessed {1}.	У вас узкий, утопленный {1}.
+manual	core	He has a narrow, prominent {1}.	У него узкий, выступающий {1}.
+manual	core	She has a narrow, prominent {1}.	У нее узкий, выступающий {1}.
+manual	core	It has a narrow, prominent {1}.	У него узкий, выступающий {1}.
+manual	core	They have a narrow, prominent {1}.	У них узкий, выступающий {1}.
+manual	core	You have a narrow, prominent {1}.	У вас есть узкий, выступающий {1}.
+manual	core	He has a broad, prominent {1}.	У него широкий, выступающий {1}.
+manual	core	She has a broad, prominent {1}.	У нее широкий, выступающий {1}.
+manual	core	It has a broad, prominent {1}.	У него широкий, выступающий {1}.
+manual	core	They have a broad, prominent {1}.	У них есть широкий, выступающий {1}.
+manual	core	You have a broad, prominent {1}.	У вас широкий, выступающий {1}.
+manual	core	He has a deeply recessed, narrow {1}.	У него глубоко утопленный узкий {1}.
+manual	core	She has a deeply recessed, narrow {1}.	У нее глубоко утопленный узкий {1}.
+manual	core	It has a deeply recessed, narrow {1}.	У него глубоко утопленный узкий {1}.
+manual	core	They have a deeply recessed, narrow {1}.	У них глубоко утопленный узкий {1}.
+manual	core	You have a deeply recessed, narrow {1}.	У вас глубоко утопленный узкий {1}.
+manual	core	He has a narrow, jutting {1}.	У него узкий выступающий {1}.
+manual	core	She has a narrow, jutting {1}.	У нее узкий выступающий {1}.
+manual	core	It has a narrow, jutting {1}.	У него узкий выступающий {1}.
+manual	core	They have a narrow, jutting {1}.	У них узкий выступающий {1}.
+manual	core	You have a narrow, jutting {1}.	У вас узкий выступающий {1}.
+manual	core	He has a deeply recessed, broad {1}.	У него глубоко утопленный широкий {1}.
+manual	core	She has a deeply recessed, broad {1}.	У неё глубоко утопленный широкий {1}.
+manual	core	It has a deeply recessed, broad {1}.	У него глубоко утопленный широкий {1}.
+manual	core	They have a deeply recessed, broad {1}.	У них глубоко утопленный широкий {1}.
+manual	core	You have a deeply recessed, broad {1}.	У вас глубоко утопленный широкий {1}.
+manual	core	He has a massive {1}.	У него массивный {1}.
+manual	core	She has a massive {1}.	У нее есть массивный {1}.
+manual	core	It has a massive {1}.	У него массивный {1}.
+manual	core	They have a massive {1}.	У них есть массивный {1}.
+manual	core	You have a massive {1}.	У вас есть массивный {1}.
+manual	core	He is {1}, but he is {2}.	Он - {1}, но он - {2}.
+manual	core	He is {1} and {2}, but he is {3}.	Он {1} и {2}, но он {3}.
+manual	core	She is {1}, but she is {2}.	Она {1}, но она {2}.
+manual	core	She is {1} and {2}, but she is {3}.	Она является {1} и {2}, но она {3}.
+manual	core	It is {1}, but it is {2}.	Это - {1}, но это - {2}.
+manual	core	It is {1} and {2}, but it is {3}.	Это {1} и {2}, но это {3}.
+manual	core	They are {1}, but they are {2}.	Они {1}, но они {2}.
+manual	core	They are {1} and {2}, but they are {3}.	Они {1} и {2}, но они {3}.
+manual	core	You are {1}, but you are {2}.	Вы — {1}, но вы — {2}.
+manual	core	You are {1} and {2}, but you are {3}.	Вы - {1} и {2}, но вы - {3}.
+manual	core	It is studded with {1}.	Это усеяно {1}.
+manual	core	It is studded with {1} and studded with {2}.	Это усеяно {1} и усеяно {2}.
+manual	core	It is studded with {1} and encrusted with {2}.	Это усеяно {1} и покрыто {2}.
+manual	core	It is studded with {1} and decorated with {2}.	Это усеяно {1} и украшено {2}.
+manual	core	It is studded with {1} and glazed with {2}.	Это усеяно {1} и покрыто {2}.
+manual	core	It is studded with {1} and encircled with bands of {2}.	Окружено лентами {1} и покрыто {2}.
+manual	core	It is studded with {1} and adorned with hanging rings of {2}.	Он усеян {1} и украшен висячими кольцами {2}.
+manual	core	It is encrusted with {1}.	Это инкрустировано {1}.
+manual	core	It is encrusted with {1} and studded with {2}.	Это покрыто {1} и усеяно {2}.
+manual	core	It is encrusted with {1} and encrusted with {2}.	Это инкрустировано {1} и инкрустировано {2}.
+manual	core	It is encrusted with {1} and decorated with {2}.	Это инкрустировано {1} и украшено {2}.
+manual	core	It is encrusted with {1} and glazed with {2}.	Оно покрыто {1} и глазуровано {2}.
+manual	core	It is encrusted with {1} and encircled with bands of {2}.	Он покрыт {1} и окружен лентами {2}.
+manual	core	It is encrusted with {1} and adorned with hanging rings of {2}.	Это покрыто {1} и украшено висячими кольцами {2}.
+manual	core	It is decorated with {1}.	Это украшено {1}.
+manual	core	It is decorated with {1} and studded with {2}.	Это украшено {1} и усеяно {2}.
+manual	core	It is decorated with {1} and encrusted with {2}.	Это украшено {1} и инкрустировано {2}.
+manual	core	It is decorated with {1} and decorated with {2}.	Это украшено {1} и украшено {2}.
+manual	core	It is decorated with {1} and glazed with {2}.	Оно украшено {1} и глазуровано {2}.
+manual	core	It is decorated with {1} and encircled with bands of {2}.	Он украшен {1} и окружен лентами {2}.
+manual	core	It is decorated with {1} and adorned with hanging rings of {2}.	Это украшено {1} и украшено висячими кольцами {2}.
+manual	core	It is glazed with {1}.	Оно покрыто глазурью из {1}.
+manual	core	It is glazed with {1} and studded with {2}.	Это покрыто {1} и усеяно {2}.
+manual	core	It is glazed with {1} and encrusted with {2}.	Оно глазуровано {1} и покрыто {2}.
+manual	core	It is glazed with {1} and decorated with {2}.	Оно глазуровано {1} и украшено {2}.
+manual	core	It is glazed with {1} and glazed with {2}.	Это глазуровано {1} и глазуровано {2}.
+manual	core	It is glazed with {1} and encircled with bands of {2}.	Он покрыт {1} и окружен лентами {2}.
+manual	core	It is glazed with {1} and adorned with hanging rings of {2}.	Оно покрыто {1} и украшено висячими кольцами {2}.
+manual	core	It is encircled with bands of {1}.	Оно окружено полосами для {1}.
+manual	core	It is encircled with bands of {1} and studded with {2}.	Окружено лентами {1} и покрыто {2}.
+manual	core	It is encircled with bands of {1} and encrusted with {2}.	Он окружен лентами {1} и покрыт {2}.
+manual	core	It is encircled with bands of {1} and decorated with {2}.	Он окружен лентами {1} и украшен {2}.
+manual	core	It is encircled with bands of {1} and glazed with {2}.	Окружено лентами {1} и покрыто {2}.
+manual	core	It is encircled with bands of {1} and encircled with bands of {2}.	Окружено полосами для {1} и окружено полосами для {2}.
+manual	core	It is encircled with bands of {1} and adorned with hanging rings of {2}.	Оно окружено лентами {1} и украшено висячими кольцами {2}.
+manual	core	It is adorned with hanging rings of {1}.	Оно украшено висячими кольцами {1}.
+manual	core	It is adorned with hanging rings of {1} and studded with {2}.	Он украшен висячими кольцами {1} и усеян {2}.
+manual	core	It is adorned with hanging rings of {1} and encrusted with {2}.	Это украшено висячими кольцами {1} и покрыто {2}.
+manual	core	It is adorned with hanging rings of {1} and decorated with {2}.	Это украшено висячими кольцами {1} и украшено {2}.
+manual	core	It is adorned with hanging rings of {1} and glazed with {2}.	Оно украшено висячими кольцами {1} и покрыто {2}.
+manual	core	It is adorned with hanging rings of {1} and encircled with bands of {2}.	Оно украшено висячими кольцами {1} и окружено лентами {2}.
+manual	core	It is adorned with hanging rings of {1} and adorned with hanging rings of {2}.	Украшено висячими кольцами {1} и украшено висячими кольцами {2}.
+manual	core	All craftsdwarfship is of the highest quality.	Всё ремесленное искусство имеет высший уровень качества.
+manual	core	All craftsdwarfship is of the finest quality.	Всё ремесленное мастерство имеет высшее качество.
+manual	core	All craftsmanship is of the finest quality.	Всё мастерство имеет высшее Качество.
+133d990	core	Needs {1}	Нужды {1}
+manual	core	{1} has claimed a {2}.	{1} заявил о захвате {2}.
+manual	core	{1} has begun a mysterious construction!	{1} начал загадочную конструкцию!
+133d990	prefix	{1} cancels {2}: 	{1} отменяет {2}: 
+manual	core	Whether by bolt, plow or hook, provide for your dwarves.	Независимо от молота, плуга или крюка, обеспечивайте своих дварфов.
+manual	core	Enough time to delve secure lodgings, ere the {1} get hungry.	Время для поиска безопасных убежищ, пока {1} не проголодаются.
+manual	core	[B]A new chapter of dwarven history begins here at this place, {1}, "{2}".	[B]Начинается новый раздел дварфийской истории здесь, в этом месте, {1}, "{2}".
+manual	core	[C:2:0:1]Strike the earth![C:7:0:0]	[C:2:0:1]Ударить землю![C:7:0:0]
+manual	core	[B]A new chapter of dwarven history begins here at this place, {1}, "{2}".  [C:2:0:1]Strike the earth![C:7:0:0]	[B]Начинается новый раздел дварфийской истории здесь, в этом месте, {1}, "{2}".  [C:2:0:1]Стряхните землю![C:7:0:0]
+manual	core	{1} seems willing to trade.	{1} готов торговать.
+manual	core	Merchants from {1}	Торговцы из {1}
+manual	core	Your fortress of {1}	Ваш {1} Крепость
+manual	core	{1} is fighting!	{1} сражается!
+manual	core	Somebody is fighting!	Кем-то Бой!
+manual	core	{1} killed {2}.	{1} убил {2}.
+manual	core	Accept as a {1}	Принять как {1}
+manual	core	Accept into {1}	Принять в {1}
+manual	core	Accept invitation to become a {1}	Принять приглашение стать {1}
+manual	core	Accept invitation to join {1}	Принять приглашение присоединиться к {1}
+manual	core	Accept that the listener will not trade {1}	Принимайте, что слушатель не будет {1} торговать
+manual	core	Agree to make peace between {1}	Соглашайтесь заключить мир между {1}
+manual	core	Agree to have {1}	Согласиться на {1}
+manual	core	Ask for {1}	Спросите о {1}
+manual	core	Ask listener to adopt {1}	Спросите у слушателя, чтобы он принял {1}
+manual	core	Ask the listener for the location of {1}	Попросите проводника привести вас к {1}
+manual	core	Ask to become a {1}	Попросите стать {1}
+manual	core	Ask to join {1}	Попросить присоединиться к {1}
+manual	core	Bring up the death of {1}	Поднимите вопрос о смерти {1}
+manual	core	Bring up the reunion of {1}	Указать местоположение {1}
+manual	core	Bring up your reunion with {1}	Принеси к {1} время воссоединения
+manual	core	Cancel tribute from {1}	Отменить дань с {1}
+manual	core	Charge to serve {1}	Нападите, чтобы служить {1}
+manual	core	Claim this site for yourself and {1}	Претендовать на это место для себя и {1}
+manual	core	Continue conversation with {1}	Продолжить общение с {1}
+manual	core	Demand that the listener drop {1}	Требовать, чтобы собеседник выбросил {1}
+manual	core	Demand that {1}	Потребуйте у {1}
+manual	core	Demand tribute from {1}	Требовать дань от {1}
+manual	core	Demand Tribute from {1}	Требовать Дань от {1}
+manual	core	Describe the refugees created by the attack of {1}	Описать беженцев, созданных атакой {1}
+manual	core	Discuss the missing artifact {1}	Обсудите пропавший артефакт {1}
+manual	core	Drive any members of {1}	Прогнать любых членов {1}
+manual	core	Express astonishment at seeing {1}	Выражайте изумление при виде {1}
+manual	core	Extend room rental for {1}	Продлить аренду комнаты для {1}
+manual	core	Give an order based on {1}	Дать приказ на основе {1}
+manual	core	Give report pertaining to service as a {1}	Дайте отчет о работе в качестве {1}
+manual	core	Give your opinion of {1}	Дайте свое мнение о {1}
+manual	core	Go into {1}	Войти в {1}
+manual	core	Grant listener work as {1}	Предоставить {1} работе
+manual	core	Invite listener to become a {1}	Пригласите слушателя стать {1}
+manual	core	Invite listener to join {1}	Попросить присоединиться к {1}
+manual	core	Kick listener out of {1}	Пинок слушателя из {1}
+manual	core	Lay quest to retrieve {1}	Назначьте задание на получение {1}
+manual	core	Offer listener your position as {1}	Предложите слушателю свою позицию как {1}
+manual	core	Offer peace between {1}	Предложить мир между {1}
+manual	core	Offer to have {1}	Предложить {1}
+manual	core	Order listener to {1}	Прикажите {1} следить за приказами
+manual	core	Praise for returning {1}	Похвалы за возвращение {1}
+manual	core	Provide directions to {1}	Предоставьте {1} направление
+manual	core	Provide the location of {1}	Укажите местоположение {1}
+manual	core	Provide the whereabouts of {1}	Покажите местоположение {1}
+manual	core	Recommend {1}	Рекомендуйте {1}
+manual	core	Refuse invitation to become a {1}	Отказаться от приглашения стать {1}
+manual	core	Refuse invitation to join {1}	Отказаться от приглашения присоединиться к {1}
+manual	core	Refuse listener work as {1}	Сказать, что вы не работаете как {1}
+manual	core	Refuse request to become a {1}	Отказ от просьбы стать {1}
+manual	core	Refuse request to join {1}	Отказать в присоединении к {1}
+manual	core	Refuse to make peace between {1}	Отказывайтесь делать мир между {1}
+manual	core	Refuse to have {1}	Отказаться от {1}
+manual	core	Rent room for {1}	Снять комнату за {1}
+manual	core	Request a guide to {1}	Попросите руководство к {1}
+manual	core	Request duty or advice pertaining to service as a {1}	Попросите о службе или совет по поводу услуги как {1}
+manual	core	Revoke listener's status as a {1}	Отозвать статус слушателя как {1}
+manual	core	Search first in {1}	Поищите Первый в {1}
+manual	core	Seek out {1}	Искать {1}
+manual	core	Spread rumor of the abduction of {1}	Распространить слухи о похищении {1}
+manual	core	Spread rumor of the occupation of {1}	Распространите слух о оккупации {1}
+manual	core	Spread rumor of the reunion of {1}	Распространяйте слух о воссоединении {1}
+manual	core	Spread rumor of your lack of possession of {1}	Распространите слух о том, что у вас нет {1}
+manual	core	Spread rumor of your possession of {1}	Распространите слух о том, что у вас есть {1}
+manual	core	Spread rumor of your reunion with {1}	Распространите слух о вашем воссоединении с {1}
+manual	core	Spread rumor of the {1}	Распространить слух о {1}
+manual	core	Suggest talking to {1}	Предложить {1} разговор
+manual	core	Suggest that the listener trade {1}	Предложите слушателю торговлей {1}
+manual	core	Suggest traveling to {1}	Предложить путешествовать в {1}
+manual	core	Summarize the conflict in which {1}	Обобщите конфликт, в котором {1}
+manual	core	Summarize the hold of {1}	Обобщите власть {1}
+manual	core	Summarize the local disposition of the forces of {1}	Сводите местоположение войск {1}
+manual	core	Summarize your views on the opposition to {1}	Обобщите свои взгляды на оппозицию {1}
+manual	core	Summarize your views on {1}	Обобщить свои взгляды на {1}
+manual	core	Tell listener about {1}	Рассказать слушателю о {1}
+manual	core	Tell the listener that {1}	Сказать слушателю, что {1}
+manual	core	Can you tell me the way to {1}	Расскажите мне, как добраться до {1}
+manual	core	Can you tell me where I can find {1}	Можете рассказать, где я смогу найти {1}?
+manual	core	Put or place {1}	Поставь или положи {1}
+manual	core	Put on {1}	Наденьте {1}
+manual	core	Put in {1}	Вставьте {1}
+manual	core	Put {1}	Поставь {1}
+manual	core	Wear {1}	Надень {1}
+manual	core	Get {1}	Получи {1}
+manual	core	Aim carefully and shoot {1}	Наведите прицел и стреляйте в {1}
+manual	core	Aim carefully and throw at {1}	Наведите цель и бросьте в {1}
+manual	core	Quickly shoot {1}	Быстро застрелить {1}
+manual	core	Quickly throw at {1}	Быстро бросьте на {1}
+manual	core	Throw at {1}	Бросить в {1}
+manual	core	Throw by {1}	Бросить {1}
+manual	core	Throw {1}	Бросить {1}
+manual	core	Shoot {1}	Стрелить {1}
+manual	core	Climb to {1}	Карабкайтесь на {1}
+manual	core	Jump to the {1}	Сделайте Прыжок к {1}
+manual	core	Move to {1}	Двигаться к {1}
+manual	core	Dismount to {1}	Спешитесь к {1}
+manual	core	Hang from {1}	Висите от {1}
+manual	core	Release hold on {1}	Отпустите власть над {1}
+manual	core	Stop leading {1}	Прекрати вести {1}
+manual	core	Ride {1}	Ездить на {1}
+manual	core	Topple {1}	Опрокиньте {1}
+manual	core	Bash down {1}	Бейте {1} в башку
+manual	core	Break in {1}	Разрыв в {1}
+manual	core	Name the {1}	Имя {1}
+manual	core	Heat {1}	Жар {1}
+manual	core	Fill {1}	Наполни {1}
+manual	core	Suck {1}	Пить {1}
+manual	core	Commanded by {1}	Командует {1}
+manual	core	Wrestle using {1}	(Борьба) использовать {1}
+manual	core	Take-down by {1}	Сбил {1}
+manual	core	Gain possession of {1}	Охватить {1}
+manual	core	Break grip of {1}	(Борьба) разрыв захвата {1}
+manual	core	Release grip of {1}	Отпустите хватку {1}
+manual	core	Loosen joint lock of {1}	Расслабьте замок сустава {1}
+manual	core	Release joint lock of {1}	Отпустите захват сустава {1}
+manual	core	Loosen choke of {1}	Расслабьте удушение {1}
+manual	core	Release choke of {1}	Отпустите задыхающегося {1}
+manual	core	Grabbed your {1}	Забрал ваше {1}
+manual	core	Grabbed their {1}	Захватили их {1}
+manual	core	Both holding {1}	Оба держатся за {1}
+manual	core	Sharing {1}	Делиться {1}
+manual	core	Pinch {1}	Пинчать {1}
+manual	core	Gouge {1}	Колоть {1}
+manual	core	Lock {1}	Замок {1}
+manual	core	Choke {1}	Удушите {1}
+manual	core	Shake {1}	Потрясите {1}
+manual	core	Strangle {1}	Душите {1}
+manual	core	You put on {1}	Вы поставили это на {1}
+manual	core	You take off {1}	Вы снимаете {1}
+manual	core	You drop {1}	Вы выбросили {1}
+manual	core	You eat the {1}	Едите {1}
+manual	core	You drink the {1}	Вы выпили {1}
+manual	core	You lick the {1}	Вы вылизываете {1}
+manual	core	You empty the {1}	Вы опустошили {1}
+manual	core	You empty {1}	Вы испытываете опустошённость от {1}
+manual	core	You put the {1}	Поставьте это на {1}
+manual	core	You pack the {1}	Вы упаковываете {1}
+manual	core	You take out the {1}	Вы вытащите {1}
+manual	core	You strap {1}	Вы привязываете {1}
+manual	core	You pull out {1}	Вы вытягиваете {1}
+manual	core	You read {1}	Вы читаете {1}
+manual	core	You fill your {1}	Вы наполняете {1}
+manual	core	You heat the {1}	Вы нагреваете {1}
+manual	core	You prepare to shoot {1}	Вы готовитесь стрелять в {1}
+manual	core	You cease nocking {1}	Прекратите заряжать {1}
+manual	core	You begin to throw {1}	Начинать бросать {1}
+manual	core	You fail to grab the {1}	Не удалось схватить {1}
+manual	core	You do not have a free grasp for {1}	Ваши руки заняты для {1}
+manual	core	You don't have any ammunition for {1}	У вас нет боеприпасов для {1}
+manual	core	It won't fit in your {1}	Это не поместится в ваш {1}
+manual	core	Where do you put {1}	Где вы поставите {1}
+manual	core	What will you do with {1}	Что вы сделаете с {1}
+manual	core	Click a target or move the cursor and press {1}	Нажмите на цель или переместите курсор и нажмите {1}
+manual	core	Move the cursor to view and press {1}	Переместите курсор, чтобы просмотреть и нажмите {1}
+manual	core	You can prepare in advance with {1}	Вы можете подготовиться заранее с помощью {1}
+manual	core	You cannot travel through the {1}	Невозможно путешествовать сквозь {1}
+manual	core	You must come down from the mountains before you can {1}	Вы должны спуститься с гор до того, как сможете {1}
+manual	core	You must move away from the water before you can {1}	Вы должны Двигаться от воды, чтобы вы могли {1}
+manual	core	You don't feel safe enough to {1}	Вы не чувствуете себя достаточно безопасно, чтобы {1}
+manual	core	You feel too watched to {1}	Вы чувствуете слишком много внимания, чтобы {1}
+manual	core	You already know the will of {1}	Вы уже знаете волю {1}
+manual	core	You've found a colony of {1}	Вы нашли колонию {1}
+manual	core	You've located a {1}	Вы нашли {1}
+manual	core	You have discovered a {1}	Вы обнаружили {1}
+manual	core	You will sleep as necessary for {1}	Вы будете спать по мере необходимости для {1}
+manual	core	You will wait, staying awake for {1}	Вы будете ждать, бодрствуя до {1}
+manual	core	Your {1} is empty.	Ваш {1} пуст.
+manual	core	Your {1} is already full.	Ваш {1} уже полный.
+manual	core	Your {1} is hot enough already.	Ваш {1} уже достаточно жарко.
+manual	core	Your {1} is already prepared to shoot.	Ваше {1} уже разделано для стрельбы.
+manual	core	Remove {1}	Удалите {1}
+manual	core	You are a newly-minted {1} of the great {2} in {3}, a {4}.	Вы — новичок-верующий {1} великого {2} в {3}, {4}.
+manual	core	You are a newly-minted {1} of the great {2} in {3}.	Вы - новичок {1} великого {2} в {3}.
+manual	core	Your wanderings have led you to {1}, a {2}.	Ваши странствия привели вас к {1}, {2}.
+manual	core	Your wanderings have led you to {1}.	Ваши странствия привели вас к {1}.
+manual	core	You are a {1}, and you have never strayed far from home.	Вы — {1}, и никогда не бывали вдалеке от дома.
+manual	core	You emerged from the wilds and came to be a {1}.	Вы вышли из дикой природы и стали {1}.
+manual	core	Now you are finally a {1}.	Теперь вы наконец стали {1}.
+manual	core	You are a {1}.	Вы — {1}.
+manual	core	Ask to be made a {1} for {2}	Попросите быть сделанным {1} для {2}
+manual	core	Ask to be made a {1}	Попросите сделать вас {1}
+manual	core	In {1}, {2} confronted {3}.	В {1}, {2} столкнулся с {3}.
+manual	core	In {1}, {2} cornered {3}.	В {1}, {2} окружил {3}.
+manual	core	In {1}, {2} surprised {3}.	В {1}, {2} удивлён {3}.
+manual	core	In {1}, {2} ambushed {3}.	В {1}, {2} поставил засаду на {3}.
+manual	core	In {1}, {2} tamed the {3}.	В {1}, {2} приручили {3}.
+manual	core	In {1}, {2} fought with and subdued {3}.	В {1}, {2} сражался и приглушил {3}.
+manual	core	In {1}, {2} got into a brawl with {3}.	В {1}, {2} попал в драку с {3}.
+manual	core	In {1}, {2} happened upon {3}.	В {1}, {2} столкнулся с {3}.
+manual	core	In {1}, the forces shifted, and neither side had a positional advantage in {2}.	В {1}, войска сместились, и ни одна из сторон не имела преимущества в позиции в {2}.
+manual	core	In {1}, the forces shifted, and the attackers had a positional advantage in {2}.	В {1}, войска сместились, и у нападавших было позиционное преимущество в {2}.
+manual	core	In {1}, the forces shifted, and the attackers had a slight positional advantage in {2}.	В {1}, силы сместились, и атакующие имели небольшое преимущество позиции в {2}.
+manual	core	In {1}, the forces shifted, and the attackers had a strong positional advantage in {2}.	В {1}, силы сместились, и атакующие имели сильное преимущество позиции в {2}.
+manual	core	In {1}, the forces shifted, and the defenders had a positional advantage in {2}.	В {1}, войска сместились, и защитники имели преимущество в позиции в {2}.
+manual	core	In {1}, the forces shifted, and the defenders had a slight positional advantage in {2}.	В {1}, силы сместились, и защитники имели позиционное преимущество в {2}.
+manual	core	In {1}, the forces shifted, and the defenders had a strong positional advantage in {2}.	В {1}, силы сместились, и защитники имели сильное преимущество позиции в {2}.
+manual	core	In {1}, the forces were arrayed, and neither side had a positional advantage in {2}.	В {1}, войска были расставлены, и ни одна сторона не имела преимущества в позиции в {2}.
+manual	core	In {1}, the forces were arrayed, and the attackers had a positional advantage in {2}.	В {1}, войска были расставлены, и у нападавших было позиционное преимущество в {2}.
+manual	core	In {1}, the forces were arrayed, and the attackers had a slight positional advantage in {2}.	В {1}, войска были расставлены, и атакующие имели небольшое преимущество позиции в {2}.
+manual	core	In {1}, the forces were arrayed, and the attackers had a strong positional advantage in {2}.	В {1}, войска были расставлены, и атакующие имели сильное преимущество позиции в {2}.
+manual	core	In {1}, the forces were arrayed, and the defenders had a positional advantage in {2}.	В {1}, войска были расставлены, и у защитников было позиционное преимущество в {2}.
+manual	core	In {1}, the forces were arrayed, and the defenders had a slight positional advantage in {2}.	В {1}, войска были расставлены, и защитники имели небольшое преимущество позиции в {2}.
+manual	core	In {1}, the forces were arrayed, and the defenders had a strong positional advantage in {2}.	В {1}, войска были расставлены, и защитники имели сильное преимущество позиции в {2}.
+manual	core	In {1}, {2} blundered terribly, and neither side had a positional advantage in {3}.	В {1}, {2} совершал грубые ошибки, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} blundered terribly, and the attackers had a positional advantage in {3}.	В {1}, {2} совершал страшные ошибки, и у нападавших было позиционное преимущество в {3}.
+manual	core	In {1}, {2} blundered terribly, and the attackers had a slight positional advantage in {3}.	В {1}, {2} совершал ужасные ошибки, и атакующие имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} blundered terribly, and the attackers had a strong positional advantage in {3}.	В {1}, {2} совершал ужасные ошибки, и атакующие имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} blundered terribly, and the defenders had a positional advantage in {3}.	В {1}, {2} совершал страшные ошибки, и защитники имели преимущество в позиции в {3}.
+manual	core	In {1}, {2} blundered terribly, and the defenders had a slight positional advantage in {3}.	В {1}, {2} совершал ужасные ошибки, и защитники имели позиционное преимущество в {3}.
+manual	core	In {1}, {2} blundered terribly, and the defenders had a strong positional advantage in {3}.	В {1}, {2} совершал ужасные ошибки, и защитники имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} entirely outwitted {3}, and neither side had a positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и ни одна из сторон не имела преимущества в позиции в {4}.
+manual	core	In {1}, {2} entirely outwitted {3}, and the attackers had a positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и у нападавших было позиционное преимущество в {4}.
+manual	core	In {1}, {2} entirely outwitted {3}, and the attackers had a slight positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и атакующие имели небольшое преимущество позиции в {4}.
+manual	core	In {1}, {2} entirely outwitted {3}, and the attackers had a strong positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и у атакующих было сильное позиционное преимущество в {4}.
+manual	core	In {1}, {2} entirely outwitted {3}, and the defenders had a positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и защитники имели преимущество в позиции в {4}.
+manual	core	In {1}, {2} entirely outwitted {3}, and the defenders had a slight positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и у защитников было небольшое позиционное преимущество в {4}.
+manual	core	In {1}, {2} entirely outwitted {3}, and the defenders had a strong positional advantage in {4}.	В {1}, {2} полностью обманул {3}, и у защитников было сильное позиционное преимущество в {4}.
+manual	core	In {1}, {2} hatched a stunning strategy, and neither side had a positional advantage in {3}.	В {1}, {2} разработал блестящий план, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} hatched a stunning strategy, and the attackers had a positional advantage in {3}.	В {1}, {2} разработал блестящий план, и атакующие имели преимущество позиции в {3}.
+manual	core	In {1}, {2} hatched a stunning strategy, and the attackers had a slight positional advantage in {3}.	В {1}, {2} разработал блестящий план, и у атакующих было небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} hatched a stunning strategy, and the attackers had a strong positional advantage in {3}.	В {1}, {2} разработал блестящий план, и у атакующих было сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} hatched a stunning strategy, and the defenders had a positional advantage in {3}.	В {1}, {2} разработал блестящий план, и защитники имели преимущество позиции в {3}.
+manual	core	In {1}, {2} hatched a stunning strategy, and the defenders had a slight positional advantage in {3}.	В {1}, {2} разработал блестящий план, и у защитников было позиционное преимущество в {3}.
+manual	core	In {1}, {2} hatched a stunning strategy, and the defenders had a strong positional advantage in {3}.	В {1}, {2} разработал блестящий план, и у защитников было сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} made a poor plan, and neither side had a positional advantage in {3}.	В {1}, {2} сделал плохой план, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} made a poor plan, and the attackers had a positional advantage in {3}.	В {1}, {2} сделал плохой план, и у нападавших было позиционное преимущество в {3}.
+manual	core	In {1}, {2} made a poor plan, and the attackers had a slight positional advantage in {3}.	В {1}, {2} сделал плохой план, и атакующие имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} made a poor plan, and the attackers had a strong positional advantage in {3}.	В {1}, {2} сделал плохой план, и атакующие имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} made a poor plan, and the defenders had a positional advantage in {3}.	В {1}, {2} сделал плохой план, и защитники имели преимущество в позиции в {3}.
+manual	core	In {1}, {2} made a poor plan, and the defenders had a slight positional advantage in {3}.	В {1}, {2} сделал плохой план, и защитники имели позиционное преимущество в {3}.
+manual	core	In {1}, {2} made a poor plan, and the defenders had a strong positional advantage in {3}.	В {1}, {2} сделал плохой план, и защитники имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and neither side had a positional advantage in {3}.	В {1}, {2} разработал абсолютный безумный план, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and the attackers had a positional advantage in {3}.	В {1}, {2} сделал очевидно глупый план, и у атакующих было позиционное преимущество в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and the attackers had a slight positional advantage in {3}.	В {1}, {2} сделал очевидно глупое решение, и атакующие имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and the attackers had a strong positional advantage in {3}.	В {1}, {2} сделал очевидно глупое решение, и атакующие имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and the defenders had a positional advantage in {3}.	В {1}, {2} сделал очевидно глупый план, и у защитников было позиционное преимущество в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and the defenders had a slight positional advantage in {3}.	В {1}, {2} сделал очевидно глупое решение, и защитники имели позиционное преимущество в {3}.
+manual	core	In {1}, {2} made an outright foolish plan, and the defenders had a strong positional advantage in {3}.	В {1}, {2} сделал очевидно глупое решение, и защитники имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} outmanuevered {3}, and neither side had a positional advantage in {4}.	В {1}, {2} изменил тактику на {3}, и ни одна из сторон не имела преимущества в позиции в {4}.
+manual	core	In {1}, {2} outmanuevered {3}, and the attackers had a positional advantage in {4}.	В {1}, {2} обошёл {3}, и у нападавших было позиционное преимущество в {4}.
+manual	core	In {1}, {2} outmanuevered {3}, and the attackers had a slight positional advantage in {4}.	В {1}, {2} обошли {3}, и атакующие имели небольшое преимущество позиции в {4}.
+manual	core	In {1}, {2} outmanuevered {3}, and the attackers had a strong positional advantage in {4}.	В {1}, {2} обошли {3}, и атакующие имели сильное преимущество позиции в {4}.
+manual	core	In {1}, {2} outmanuevered {3}, and the defenders had a positional advantage in {4}.	В {1}, {2} обошёл {3}, и у защитников было преимущество в позиции в {4}.
+manual	core	In {1}, {2} outmanuevered {3}, and the defenders had a slight positional advantage in {4}.	В {1}, {2} обошли {3}, и защитники имели позиционное преимущество в {4}.
+manual	core	In {1}, {2} outmanuevered {3}, and the defenders had a strong positional advantage in {4}.	В {1}, {2} обошли {3}, и защитники имели сильное преимущество позиции в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and neither side had a positional advantage in {4}.	В {1}, {2} превзошли {3} хитростью, и ни одна сторона не имела преимущества в позиции в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and the attackers had a positional advantage in {4}.	В {1}, {2} превзошел {3} хитростью, и у атакующих было преимущество в позиции в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and the attackers had a slight positional advantage in {4}.	В {1}, {2} превзошли {3} хитростью, и у нападавших было небольшое преимущество позиции в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and the attackers had a strong positional advantage in {4}.	В {1}, {2} превзошли {3} хитростью, и у нападавших было сильное преимущество позиции в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and the defenders had a positional advantage in {4}.	В {1}, {2} превзошел {3} хитростью, и у защитников было преимущество в позиции в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and the defenders had a slight positional advantage in {4}.	В {1}, {2} превзошли {3} хитростью, и защитники имели позиционное преимущество в {4}.
+manual	core	In {1}, {2} outmatched {3} with a cunning plan, and the defenders had a strong positional advantage in {4}.	В {1}, {2} превзошли {3} хитростью, и защитники имели сильное преимущество позиции в {4}.
+manual	core	In {1}, {2} put forth a sound plan, and neither side had a positional advantage in {3}.	В {1}, {2} представил звуковой план, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} put forth a sound plan, and the attackers had a positional advantage in {3}.	В {1}, {2} представил звуковой план, и у нападавших было позиционное преимущество в {3}.
+manual	core	In {1}, {2} put forth a sound plan, and the attackers had a slight positional advantage in {3}.	В {1}, {2} предложил звуковой план, и у атакующих было небольшое позиционное преимущество в {3}.
+manual	core	In {1}, {2} put forth a sound plan, and the attackers had a strong positional advantage in {3}.	В {1}, {2} предложил звуковой план, и у атакующих было сильное позиционное преимущество в {3}.
+manual	core	In {1}, {2} put forth a sound plan, and the defenders had a positional advantage in {3}.	В {1}, {2} представил звуковой план, и защитники имели преимущество в позиции в {3}.
+manual	core	In {1}, {2} put forth a sound plan, and the defenders had a slight positional advantage in {3}.	В {1}, {2} предложил звуковой план, и у защитников было небольшое позиционное преимущество в {3}.
+manual	core	In {1}, {2} put forth a sound plan, and the defenders had a strong positional advantage in {3}.	В {1}, {2} предложил звуковой план, и у защитников было сильное позиционное преимущество в {3}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and neither side had a positional advantage in {4}.	В {1}, тактическое планирование {2} было лучше, чем у {3}, и ни одна из сторон не имела преимущества в позиции в {4}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and the attackers had a positional advantage in {4}.	В {1}, {2} тактика была превосходна по сравнению с {3}, и у нападавших было позиционное преимущество в {4}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and the attackers had a slight positional advantage in {4}.	В {1}, {2} тактическое планирование было лучше {3}, и атакующие имели небольшое преимущество позиции в {4}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and the attackers had a strong positional advantage in {4}.	В {1}, {2} тактическое планирование было лучше {3}, и атакующие имели сильное преимущество позиции в {4}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and the defenders had a positional advantage in {4}.	В {1}, {2} тактика была превосходна по сравнению с {3}, и у защитников было преимущество в позиции в {4}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and the defenders had a slight positional advantage in {4}.	В {1}, {2} тактическое планирование было лучше {3}, и защитники имели позиционное преимущество в {4}.
+manual	core	In {1}, {2} tactical planning was superior to {3}, and the defenders had a strong positional advantage in {4}.	В {1}, тактическое планирование {2} было лучше, чем у {3}, и защитники имели сильное преимущество позиции в {4}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and neither side had a positional advantage in {3}.	В {1}, {2} раскрыл блестящий тактический план, и ни одна сторона не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and the attackers had a positional advantage in {3}.	В {1}, {2} развернул блестящий тактический план, и у атакующих было преимущество в позиции в {3}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and the attackers had a slight positional advantage in {3}.	В {1}, {2} развернули блестящий тактический план, и атакующие имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and the attackers had a strong positional advantage in {3}.	В {1}, {2} развернули блестящий тактический план, и атакующие имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and the defenders had a positional advantage in {3}.	В {1}, {2} развернул блестящий тактический план, и у защитников было преимущество в позиции в {3}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and the defenders had a slight positional advantage in {3}.	В {1}, {2} развернули блестящий тактический план, и защитники имели позиционное преимущество в {3}.
+manual	core	In {1}, {2} unrolled a brilliant tactical plan, and the defenders had a strong positional advantage in {3}.	В {1}, {2} развернули блестящий тактический план, и защитники имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} used good tactics, and neither side had a positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} used good tactics, and the attackers had a positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и у нападавших было позиционное преимущество в {3}.
+manual	core	In {1}, {2} used good tactics, and the attackers had a slight positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и атакующие имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} used good tactics, and the attackers had a strong positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и атакующие имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} used good tactics, and the defenders had a positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и у защитников было преимущество в позиции в {3}.
+manual	core	In {1}, {2} used good tactics, and the defenders had a slight positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и защитники имели позиционное преимущество в {3}.
+manual	core	In {1}, {2} used good tactics, and the defenders had a strong positional advantage in {3}.	В {1}, {2} использовал хорошие тактики, и защитники имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} used poor tactics, and neither side had a positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и ни одна из сторон не имела преимущества в позиции в {3}.
+manual	core	In {1}, {2} used poor tactics, and the attackers had a positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и у нападавших было позиционное преимущество в {3}.
+manual	core	In {1}, {2} used poor tactics, and the attackers had a slight positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и атакующие имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} used poor tactics, and the attackers had a strong positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и атакующие имели сильное преимущество позиции в {3}.
+manual	core	In {1}, {2} used poor tactics, and the defenders had a positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и у защитников было преимущество в позиции в {3}.
+manual	core	In {1}, {2} used poor tactics, and the defenders had a slight positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и защитники имели небольшое преимущество позиции в {3}.
+manual	core	In {1}, {2} used poor tactics, and the defenders had a strong positional advantage in {3}.	В {1}, {2} использовал плохие тактики, и защитники имели сильное преимущество позиции в {3}.
+e3eb80	core	never acts without prolonged deliberation, even to {1} own detriment and the harm of those around {2}	никогда не действует без долгих размышлений, даже если это причинит вред {1} самому и {2}
+e3eb80	suffix	, though {1} is conflicted by this part of {2}	, хотя {1} находится в конфликте из-за этой части {2}
+e44340	core	when drowsy	Когда сонный
+e44340	core	being drowsy	сонный
+e44340	core	when thirsty	при жажде
+e44340	core	being thirsty	Быть жаждущим
+e44340	core	when dehydrated	когда умираете от жажды
+e44340	core	being dehydrated	обезвоженный
+e44340	core	when hungry	Когда голодный
+e44340	core	being hungry	голодный
+e44340	core	when starving	Когда умирает с голоду
+e44340	core	being starving	Быть истощённым

@@ -1,0 +1,324 @@
+# русский перевод; источники: словарь автора, правки (corrections.tsv), модель. Строки без перевода пропущены.
+manual	core	Such elation I feel!	Я чувствую душевный подъём!
+manual	core	How embarrassing!	Как стыдно!
+manual	core	What shall I do?  This is a disaster!	Что мне делать? Это катастрофа!
+manual	core	I can't wait to get to it!	Я больше не могу ждать!
+manual	core	Everything is coming apart!	Всё разваливается на части!
+manual	core	I am very, very displeased.	Я очень, очень недоволен.
+manual	core	How naive I was...  this strikes me to the core.	Как я был наивен... Это событие потрясло меня до глубины души.
+manual	core	I feel such an intense dislike...	Я чувствую такую сильную неприязнь...
+manual	core	My disappointment is palpable!	Моё разочарование почти осязаемо.
+manual	core	How disgusting!	Это отвратительно!
+manual	core	How very delightful!	Как восхитительно!
+manual	core	I despair at this!	Я в отчаянии!
+manual	core	I am consumed by hatred.	Я сгораю от ненависти.
+manual	core	I am filled with such hope!	Я полон надежд!
+manual	core	The guilt is almost unbearable!	Это чувство вины просто невыносимо!
+manual	core	Such happiness!	Какое счастье!
+manual	core	It makes me so grouchy!	Это делает меня таким ворчливым!
+manual	core	Not that it's your business!  Harumph!	Это не твое дело! Агрхх!
+manual	core	How glum I am...	Тьма поглотила меня...
+manual	core	I am so grateful!	Я так благодарен!
+manual	core	Glee!	Ура!
+manual	core	The gloom blankets me...	Мрак окутывает мои мысли...
+manual	core	Such a fright!	Какой ужас!
+manual	core	How frustrating!	Какое разочарование!
+manual	core	I'm feeling so fond!	Мои чувствую такую нежность!
+manual	core	Such freedom I feel!	Такая свобода!
+manual	core	How exhilarating!	Это восхитительно!
+manual	core	You will know my ferocity!	Вы познаете мою жестокость!
+manual	core	How annoying!	Как это раздражает!
+manual	core	It's annoying.	Это раздражает.
+manual	core	I am so angry!	Я очень зол!
+manual	core	The anguish is overwhelming...	Эта мука невыносима...
+manual	core	I am so torn over this...	Это разрывает меня на части...
+manual	core	Ha ha!  So amusing!	Ха-ха! Забавно!
+manual	core	I feel so alienated...	Я чувствую отчуждение...
+manual	core	Wow!  That's amazing!	Как это удивительно!
+manual	core	This is so aggravating!	Какая досада!
+manual	core	The agony is too much!	Мучения слишком сильны!
+manual	core	How affectionate I am!	Я переполнен нежностью!
+manual	core	How agitating!	Это волнующе!
+manual	core	How admirable!	Замечательно!
+manual	core	Such adoration I feel!	Я это просто обожаю!
+manual	core	I must press on!	Я вынужден настаивать!
+manual	core	I am in complete accord with this!	Я абсолютно согласен с этим!
+manual	core	I am so content about this.	Я всем доволен.
+manual	core	I feel so dejected...	Я чувствую такое уныние...
+manual	core	I'm so incredibly confused...	Я ужасно смущён...
+manual	core	I can't describe the contempt I feel...	Я не могу описать презрение, которое чувствую...
+manual	core	This is so boring!	Это так скучно!
+manual	core	I care so much!	Я очень обеспокоен!
+manual	core	I'm awe-struck!	Я поражён страхом!
+manual	core	I'm terribly bitter about this...	Мне горько об этом думать...
+manual	core	Astonishing!	Изумительно!
+manual	core	I really need to get away from this.	Я хотел бы быть подальше от этого.
+manual	core	I could not care less.	Мне наплевать.
+manual	core	I am very aroused!	Я очень взволнован!
+manual	core	So annoying!	Это так раздражает!
+manual	core	I'm so anxious!	Я ужасно обеспокоен!
+manual	core	I'm annoyed.	Я раздражен.
+manual	core	That's annoying.	Всё это раздражает.
+manual	core	I feel so defeated...	Я чувствую себя поверженным...
+manual	core	I know it will come to pass!	Я знаю, это придёт и уйдёт!
+manual	core	Nothing shall stand in my way!	Ничто не должно стоять на моем пути!
+manual	core	What am I even doing here?	Что я вообще здесь делаю?
+manual	core	I'm so worried!	Я так переживаю!
+manual	core	I am filled with such wrath!	Я полон гнева!
+manual	core	Such unhappiness!	Какое несчастье!
+manual	core	The wonder!	Чудо!
+manual	core	It's so thrilling!	Это так волнительно!
+manual	core	I feel so uneasy!	Мне так неловко!
+manual	core	I feel such sympathy!	Я чувствую сильную симпатию!
+manual	core	The tenderness I feel!	Какая нежность!
+manual	core	I can't take it!	Я не могу принять этого!
+manual	core	I am so ashamed!	Мне так стыдно!
+manual	core	Why does it keep happening to me?  Why me?!	Почему это происходит со мной? Почему я?!
+manual	core	I live to serve...  my dear master...	Я живу, чтобы служить... Мой хозяин...
+manual	core	Begone fear!	Долой страх!
+manual	core	I cannot give in to sadness.	Я не должен поддаваться грусти.
+manual	core	I am about to lose it!	Я почти потерял это!
+manual	core	It is done.	Готово.
+manual	core	I am almost overcome by grief.	Я почти раздавлен горем.
+manual	core	This is great!	Отлично!
+manual	core	Most shocking!	Это шокирует!
+manual	core	This is truly horrifying.	Это воистину ужасающе.
+manual	core	That's suspicious!	Это подозрительно!
+manual	core	That's alarming!	Это тревожно!
+manual	core	Such gaiety!	Какая радость!
+manual	core	This is so exciting!	Это так здорово!
+manual	core	This cannot possibly end well...	Это не может закончиться хорошо...
+manual	core	I feel so good!	Я чувствую себя так хорошо!
+manual	core	I am wracked by doubts!	Меня разрывают на части сомнения!
+manual	core	Let's go!	Вперёд!
+manual	core	I am so nervous!	Я так нервничаю!
+manual	core	Such nostalgia!	Какая ностальгия!
+manual	core	Such misery!	Такое несчастье!
+manual	core	The mortification overwhelms me!	Отчаяние переполняет меня!
+manual	core	I'm so terribly lonely!	Мне так одиноко...
+manual	core	I'm overcome by lust!	Я охвачен вожделением!
+manual	core	Such jubilation I feel!	Я чувствую ликование!
+manual	core	I crawl with such unbearable loathing!	Я раздавлен своей невыносимой ненавистью!
+manual	core	Such a jolly time!	Какое радостное время!
+manual	core	How jovial I feel!	Как мне весело!
+manual	core	How irritating!	Это раздражает меня!
+manual	core	I feel so isolated!	Я чувствую себя одиноким!
+manual	core	Such an offense!	Это оскорбление!
+manual	core	How incredibly interesting!	Это невероятно интересно!
+manual	core	There is no hope!	Надежды нет!
+manual	core	The humiliation!	Это так унизительно!
+manual	core	I feel so restless!	Я очень обеспокоен!
+manual	core	I have been so wronged!	Я очень сильно обижен!
+manual	core	I repent!  I repent!	Я раскаиваюсь! Раскаиваюсь!
+manual	core	I am overcome by such resentment...	Я переполнен обидой...
+manual	core	I have so many regrets...	Так много вещей, о которых я сожалею...
+manual	core	I feel such remorse!	Я очень раскаиваюсь!
+manual	core	Such rejection!  I cannot stand it.	Это очень неприятно, я не могу этого вынести!
+manual	core	Such a relief!	Какое облегчение!
+manual	core	I am so proud!	Я так горд!
+manual	core	Such total rapture!	Я в полном восторге!
+manual	core	I burn with such passion!	Я горю страстью!
+manual	core	How pleasurable!	Как приятно!
+manual	core	I'm panicking!  I'm panicking!	Я в панике! В панике!
+manual	core	My patience is as the still waters.	Мое терпение подобно спокойным водам.
+manual	core	My optimism is unshakeable!	Мой оптимизм непоколебим!
+manual	core	This is such an outrage!	Это просто беспредел!
+manual	core	I feel such emptiness.	Я чувствую опустошённость.
+manual	core	I really enjoyed that!	Я просто наслаждаюсь этим!
+manual	core	This is so embarrassing...	Это смущает...
+manual	core	I'm very empathetic.	Я очень внимателен к чужим чувствам.
+manual	core	I'm very eager to get started.	Я очень хочу начать.
+manual	core	I'm so elated.	Я просто окрылён!
+manual	core	This is quite displeasing.	Это довольно неприятно.
+manual	core	I'm so distressed about this!	Я очень огорчен!
+manual	core	I really don't like this.	Мне это очень не нравится.
+manual	core	It has all gone wrong!	Всё пошло не так!
+manual	core	So disgusting...	Как омерзительно...
+manual	core	I've become so disillusioned.  What now?	Я так разочарован. Что теперь?
+manual	core	I feel such despair...	Я полном отчаянии...
+manual	core	I am very disappointed.	Я очень разочарован.
+manual	core	I'm feeling very dejected.	Я чувствую себя очень подавленным.
+manual	core	This is delightful!	Это восхитительно!
+manual	core	I am so happy.	Я так счастлив!
+manual	core	The hate burns within me.	Ненависть сжигает меня изнутри.
+manual	core	Harumph!	Пфф!
+manual	core	I feel so guilty.	Я чувствую себя очень виноватым.
+manual	core	I'm very grateful.	Я очень благодарен.
+manual	core	It makes me very grouchy.	Это делает меня очень ворчливым.
+manual	core	It makes me so gloomy.	Это делает меня таким мрачным
+manual	core	I feel so glum.	Я чувствую себя так мрачно.
+manual	core	This is very frustrating.	Это очень сложно.
+manual	core	I'm so gleeful.	Я очень рад.
+manual	core	I feel so free.	Я чувствую такую свободу.
+manual	core	That was so frightful.	Это было так страшно.
+manual	core	I'm feeling so ferocious!	Я чувствую себя так свирепо!
+manual	core	I'm very fond.	Мне это так нравится.
+manual	core	I'm quite exasperated.	Я очень раздражён.
+manual	core	That was very exhilarating!	Это было так волнительно!
+manual	core	That's amazing!	Это изумительно!
+manual	core	I have strong feelings of ambivalence.	У меня есть сильное чувство неопределённости.
+manual	core	The agony I feel...	Я так страдаю...
+manual	core	I feel alienated.	Я чувствую отчуждение.
+manual	core	This is driving me to agitation.	Это заставляет меня волноваться.
+manual	core	I'm very aggravated.	Я очень раздражён.
+manual	core	I adore this.	Я обожаю это.
+manual	core	I'm feeling affectionate.	Я чувствую нежность.
+manual	core	I accept this.	Я принимаю это.
+manual	core	I admire this.	Я восхищаюсь этим.
+manual	core	I will have my revenge.	Я отомщу.
+manual	core	I am not scared!	Я не боюсь!
+manual	core	This is love.	Это любовь.
+manual	core	How blissful I am.	Какое блаженство...
+manual	core	I am very satisfied.	Это приносит большое удовлетворение.
+manual	core	This is a joyous time.	Это радостное время.
+manual	core	Contemptible!	Презираю!
+manual	core	I'm very content.	Я очень доволен.
+manual	core	I really care.	Меня очень волнует это.
+manual	core	I'm so confused.	Я совсем запутался.
+manual	core	It makes me very bitter.	Мне очень горько от этого.
+manual	core	It's really boring.	Это ужасно скучно.
+manual	core	I'm very averse to this.	Я против этого.
+manual	core	Awe-inspiring...	Это внушает страх...
+manual	core	I'm aroused!	Я возбуждён!
+manual	core	It's quite astonishing.	Это довольно удивительно.
+manual	core	It makes me very anxious.	Это приносит мне столько тревоги.
+manual	core	It would be hard to care less.	Было бы сложно игнорировать это.
+manual	core	I feel so anguished...	Я так страдаю...
+manual	core	That's very annoying.	Это очень раздражает.
+manual	core	That's very amusing.	Это очень забавно.
+manual	core	I'm very angry.	Я рассержен.
+manual	core	What is the meaning of life...	В чём же смысл жизни...
+manual	core	I've been defeated.	Меня победили.
+manual	core	I am wrathful.	Я в гневе!
+manual	core	I shall accomplish much!	Я добьюсь многого!
+manual	core	I am filled with wonder.	Я наполнен восхищением.
+manual	core	I'm very worried.	Я очень волнуюсь.
+manual	core	I feel very uneasy.	Я чувствую себя очень неловко.
+manual	core	I'm very unhappy.	Я очень расстроен.
+manual	core	I feel such tenderness.	Я чувствую сильную нежность.
+manual	core	This is quite a thrill!	Это довольно острые ощущения!
+manual	core	I feel such shame.	Мне так стыдно.
+manual	core	I'm very sympathetic.	Я очень сочувствую.
+manual	core	I live to serve.	Я живу, чтобы служить.
+manual	core	This leaves me so shaken.	Это меня потрясает.
+manual	core	I feel so wronged.	Я чувствую обиду.
+manual	core	This is such a hardship for me!	Это очень сложно для меня!
+manual	core	It has come to pass.	Как пришло, так и уйдёт.
+manual	core	This doesn't scare me.	Это меня не пугает.
+manual	core	I feel like a victor.	Я чувствую себя победителем.
+manual	core	I'm a little angry.	Я немного зол.
+manual	core	This cannot horrify me.	Это не испугает меня.
+manual	core	I must let grief pass me by.	Пусть горе проходит мимо.
+manual	core	That was alarming.	Это было тревожно.
+manual	core	I will master myself.	Я держу себя в руках.
+manual	core	This is really exciting!	Это восхитительно!
+manual	core	How suspicious...	Это подозрительно...
+manual	core	I'm feeling great!	Я чувствую себя прекрасно!
+manual	core	The gaiety I'm feeling!	Как радостно!
+manual	core	I feel enthusiastic!	Я полон энтузиазма!
+manual	core	I really don't see this working out.	Я очень сомневаюсь, что это сработает.
+manual	core	Things are going to happen.	Что-то должно произойти.
+manual	core	I'm very doubtful.	Я полон сомнений.
+manual	core	I'm so mortified...	Я подавлен...
+manual	core	I'm very nervous.	Я очень сильно нервничаю.
+manual	core	I feel such lust.	Я чувствую столько страсти.
+manual	core	I'm so miserable.	Я так несчастен...
+manual	core	I feel so much loathing...	Я чувствую столько ненависти...
+manual	core	I'm very lonely.	Я очень одинок.
+manual	core	I'm very jovial.	Я очень веселый.
+manual	core	I feel much jubilation.	Я чувствую большое ликование.
+manual	core	I feel very isolated.	Я чувствую себя очень одиноким.
+manual	core	I'm feeling so jolly.	Я чувствую себя таким веселым.
+manual	core	It's very interesting.	Это очень интересно.
+manual	core	I'm very irritated by this.	Это очень раздражает.
+manual	core	This is so humiliating.	Это так унизительно...
+manual	core	I am very insulted.	Я сильно оскорблён.
+manual	core	I am very hopeful.	Я полон надежд.
+manual	core	I feel hopeless.	Я безнадёжен.
+manual	core	I'm very resentful.	Я очень обижен.
+manual	core	I'm really restless.	Я очень обеспокоен.
+manual	core	I'm truly remorseful.	Я поистине раскаялся.
+manual	core	I must repent.	Я должен покаяться.
+manual	core	I'm so relieved.	Мне намного легче.
+manual	core	I'm so regretful.	Я очень сожалею.
+manual	core	I am so spiritually moved!	Я чувствую душевный подъём!
+manual	core	I feel so rejected.	Я чувствую такую неприязнь.
+manual	core	I'm very pleased.	Я очень доволен.
+manual	core	I am very proud.	Я очень горд.
+manual	core	I'm very patient.	Я очень терпелив.
+manual	core	I feel such passion.	Я чувствую сильную страсть.
+manual	core	This is an outrage!	Это безобразие!
+manual	core	I'm really starting to panic.	Я начинаю паниковать.
+manual	core	I'm feeling very nostalgic.	Я чувствую сильную ностальгию.
+manual	core	I'm quite optimistic.	Я вполне оптимистичный.
+manual	core	I feel empty.	Я чувствую опустошённость.
+manual	core	I enjoyed that.	Я наслаждаюсь.
+manual	core	I'm embarrassed.	Я смущён.
+manual	core	I feel empathy.	Я сочувствую.
+manual	core	I'm eager to go.	Я готов идти.
+manual	core	I'm elated.	Я в восторге.
+manual	core	I am not pleased.	Я не доволен.
+manual	core	This is distressing.	Это огорчает.
+manual	core	I dislike this.	Мне это не нравится.
+manual	core	What has happened?	Что случилось?
+manual	core	That's disgusting.	Это отвратительно.
+manual	core	This makes me question it all.	Это заставляет меня сомневаться во всем.
+manual	core	I feel despair.	Я в отчаянии.
+manual	core	This is disappointing.	Это разочаровывает.
+manual	core	I'm dejected.	Я удручён.
+manual	core	I feel some delight.	Я чувствую некоторый восторг.
+manual	core	I'm happy.	Я счастлив.
+manual	core	I feel hate.	Я чувствую ненависть.
+manual	core	Harumph.	Пф.
+manual	core	I feel guilty.	Я чувствую вину.
+manual	core	I'm grateful.	Я благодарен.
+manual	core	I'm a little grouchy.	Я немного ворчлив.
+manual	core	I'm a little gloomy.	У меня мрачное настроение.
+manual	core	I'm glum.	Я в печали.
+manual	core	It's frustrating.	Я разочарован.
+manual	core	There's some glee here!	Здесь есть некая радость!
+manual	core	I'm free.	Я свободен.
+manual	core	That was frightening.	Это было страшно.
+manual	core	I burn with ferocity.	Я сгораю от жестокости.
+manual	core	I feel fond.	Я чувствую нежность.
+manual	core	That was exasperating.	Это было просто невыносимо.
+manual	core	That's exhilarating.	Это возбуждает.
+manual	core	I feel somewhat alienated.	Я чувствую нескоторую отчуждённость.
+manual	core	That is amazing.	Это изумительно.
+manual	core	This is aggravating.	Это досадно.
+manual	core	This is agonizing.	Это мучительно.
+manual	core	That might be affection I feel.	Возможно, это и есть та привязанность, которую я испытываю.
+manual	core	This is agitating.	Это волнует.
+manual	core	I find this somewhat admirable.	Я нахожу это довольно восхитительным.
+manual	core	I can adore this.	Я могу обожать это.
+manual	core	I feel no terror.	Я не чувствую страха.
+manual	core	I can accept this.	Я могу принять это.
+manual	core	This could be bliss.	Похоже, это блаженство.
+manual	core	This might require an answer.	Это может потребовать ответа.
+manual	core	This is nice.	Это хорошо.
+manual	core	Is this love?	Это любовь?
+manual	core	I feel somewhat sad.	Мне немного грустно.
+manual	core	That was satisfying.	Это приносит удовлетворение.
+manual	core	I feel only contempt.	Я чувствую только презрение.
+manual	core	I'm content.	Я доволен.
+manual	core	I care.	Мне не все равно.
+manual	core	This is confusing.	Это сбивает с толку.
+manual	core	It makes me bitter.	Я чувствую горечь.
+manual	core	It's boring.	Это скучно.
+manual	core	I'd like to get away from it.	Я хотел бы держаться подальше от этого.
+manual	core	It fills one with awe.	Это внушает трепет.
+manual	core	Arousing...	Возбуждающе...
+manual	core	It's astonishing, really.	Это изумительно.
+manual	core	I'm anxious.	Я обеспокоен.
+manual	core	Who cares?	Кого это волнует?
+manual	core	That makes me angry.	Это меня злит.
+manual	core	I'm anguished.	Я страдаю.
+manual	core	I'm ambivalent.	Я в сомнении.
+manual	core	Amusing.	Забавно.
+manual	core	I'm beat.	Я измотан.
+manual	core	It could happen!	Такое случается!
+manual	core	The wrath rises within me...	Гнев растет внутри меня...
+manual	core	I am ready for this.	Я готов к этому.
+manual	core	It's wondrous.	Это чудесно.
+manual	core	It's worrisome.	Это беспокоит.
+manual	core	I'm uneasy.	Тревожно.
