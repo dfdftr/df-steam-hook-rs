@@ -4,6 +4,7 @@ use std::io::prelude::*;
 
 use crate::constants::PATH_DICTIONARY;
 use crate::encoding::Encoding;
+use crate::template::Templates;
 use crate::utils;
 
 /// Дополнительные словари. Все *.csv из этой папки читаются по алфавиту (01-..., 02-...).
@@ -16,6 +17,7 @@ pub static DICTIONARY: Dictionary = Dictionary::new(PATH_DICTIONARY);
 #[allow(dead_code)]
 pub struct Dictionary {
   map: HashMap<Vec<u8>, Vec<u8>>,
+  templates: Templates,
   path: &'static str,
 }
 
@@ -34,24 +36,62 @@ impl Dictionary {
       }
     };
     Self::load_extra(&mut map);
-    Self { map, path }
+    let templates = Templates::load();
+    Self { map, templates, path }
   }
 
   pub fn get(&self, key: &[u8]) -> Option<&Vec<u8>> {
     self.map.get(key)
   }
 
-  /// Same as `get`, but writes strings that are not in the dictionary to the log (see misslog.rs).
-  pub fn lookup(&self, func: &'static str, key: &[u8]) -> Option<&Vec<u8>> {
-    let found = self.map.get(key);
-    if found.is_none() {
-      crate::misslog::miss(func, key);
+  /// Same as `get`, but first tries the templates with {1} {2} (see template.rs) and
+  /// writes strings that are not found anywhere to the log (see misslog.rs).
+  /// Returns the translation with the trailing 0, like the values of the map.
+  pub fn lookup(&self, func: &'static str, key: &[u8]) -> Option<Vec<u8>> {
+    if let Some(found) = self.map.get(key) {
+      return Some(found.clone());
     }
-    found
+    if let Some(mut translated) = self.templates.translate_cached(key, &|slot| self.resolve(slot, 1)) {
+      translated.push(0);
+      return Some(translated);
+    }
+    crate::misslog::miss(func, key);
+    None
+  }
+
+  /// Translation of a piece that the game put into {N}: exact match (also without "the"/"a"/"an"),
+  /// then a template. Returns the text without the trailing 0.
+  fn resolve(&self, slot: &[u8], depth: u8) -> Option<Vec<u8>> {
+    const MAX_DEPTH: u8 = 3;
+    let strip_nul = |v: &Vec<u8>| -> Vec<u8> {
+      let mut v = v.clone();
+      if v.last() == Some(&0) {
+        v.pop();
+      }
+      v
+    };
+    if let Some(found) = self.map.get(slot) {
+      return Some(strip_nul(found));
+    }
+    for article in [&b"the "[..], &b"The "[..], &b"a "[..], &b"A "[..], &b"an "[..], &b"An "[..]] {
+      if let Some(rest) = slot.strip_prefix(article) {
+        if let Some(found) = self.map.get(rest) {
+          return Some(strip_nul(found));
+        }
+      }
+    }
+    if depth < MAX_DEPTH {
+      return self.templates.translate(slot, &|inner| self.resolve(inner, depth + 1));
+    }
+    None
   }
 
   pub fn size(&self) -> usize {
     self.map.len()
+  }
+
+  pub fn templates_size(&self) -> usize {
+    self.templates.len()
   }
 
   pub fn _data(&self) -> &HashMap<Vec<u8>, Vec<u8>> {
@@ -62,6 +102,7 @@ impl Dictionary {
     let mut map = Self::load(self.path)?;
     Self::load_extra(&mut map);
     self.map = map;
+    self.templates = Templates::load();
     Ok(())
   }
 
@@ -106,7 +147,7 @@ impl Dictionary {
 
   /// Like `utf8_to_game`, but for extra dictionaries: a line with a character that is not in the
   /// encoding is dropped instead of getting '?' (the missing character is returned in Err).
-  fn line_to_game(text: &str, encoding: &Encoding) -> std::result::Result<Vec<u8>, char> {
+  pub(crate) fn line_to_game(text: &str, encoding: &Encoding) -> std::result::Result<Vec<u8>, char> {
     let mut out: Vec<u8> = Vec::with_capacity(text.len());
     for ch in text.chars() {
       if ch.is_ascii() {
