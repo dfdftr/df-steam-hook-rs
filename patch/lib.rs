@@ -11,6 +11,7 @@ mod dictionary;
 mod encoding;
 mod hooks;
 mod misslog;
+mod template;
 mod utils;
 mod watchdog;
 
@@ -40,7 +41,7 @@ extern "C" fn attach() {
   info!("pe checksum: 0x{:x}", CONFIG.offset_metadata.checksum);
   info!("offsets version: {}", CONFIG.offset_metadata.version);
   info!("hook version: {}", CONFIG.hook_version);
-  info!("dictionary \"{}\", items {}", PATH_DICTIONARY, DICTIONARY.size());
+  info!("dictionary \"{}\", items {}, templates {}", PATH_DICTIONARY, DICTIONARY.size(), DICTIONARY.templates_size());
   if CONFIG.offset_metadata.name != "not found" {
     match unsafe { hooks::attach_all() } {
       Ok(_) => debug!("hooks attached"),
@@ -73,4 +74,4 @@ extern "C" fn detach() {
 #[no_mangle]
 extern "C" fn super_secret_dfint_sign() -> u8 {
   69
-}
+} 
