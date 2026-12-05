@@ -33,6 +33,12 @@ jobs:
           cp ./target/release/dfint_hook.dll ./dist/dfhooks_dfint.dll
           # готовые словари и настройки: dictionary.csv, templates.csv, extra/, config.toml, encoding.toml, offsets.toml ...
           cp -r dist-data/. dist/dfint-data/
+          # шрифт игры должен лежать в data/art/ рядом с Dwarf Fortress.exe, а не внутри dfint-data
+          if [ -d dist-data/data ]; then
+            mkdir -p dist/data
+            cp -r dist-data/data/. dist/data/
+            rm -rf dist/dfint-data/data
+          fi
 
       - name: Upload artifact (win)
         uses: actions/upload-artifact@v7
