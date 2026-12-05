@@ -10,10 +10,15 @@ use std::collections::HashSet;
 use std::hash::{Hash, Hasher};
 use std::sync::Mutex;
 
-const MAX_UNIQUE: usize = 200_000;
-const MAX_SHOWN: usize = 1500;
+// maximum number of unique strings written to the log (protects the log size)
+const MAX_UNIQUE: usize = 20_000;
+// strings longer than this are cut in the log
+const MAX_SHOWN: usize = 300;
 // set to false if the game hangs or stutters badly while the log is being written
-const WITH_CALLERS: bool = true;
+const WITH_CALLERS: bool = false;
+// log misses only from these hooks (they draw text on the screen);
+// add "std_string_ctor", "string_copy_n", etc. here if some interface strings are missing
+const ONLY_HOOKS: &[&str] = &["addst", "addst_top", "addst_flag"];
 
 static SEEN: Mutex<Option<HashSet<u64>>> = Mutex::new(None);
 
@@ -82,6 +87,9 @@ pub fn miss(func: &'static str, value: &[u8]) {
   if !log::log_enabled!(log::Level::Debug) {
     return;
   }
+  if !ONLY_HOOKS.contains(&func) {
+    return;
+  }
   // skip empty strings and strings without a single latin letter (numbers, symbols)
   if value.is_empty() || !value.iter().any(|b| b.is_ascii_alphabetic()) {
     return;
@@ -91,5 +99,12 @@ pub fn miss(func: &'static str, value: &[u8]) {
   }
   let shown = &value[..value.len().min(MAX_SHOWN)];
   let text = String::from_utf8_lossy(shown);
-  log::debug!("MISS {} len={} sp=[{}] from=[{}] {:?}", func, value.len(), spaces(value), if WITH_CALLERS { callers() } else { String::new() }, text);
+  log::debug!(
+    "MISS {} len={} sp=[{}] from=[{}] {:?}",
+    func,
+    value.len(),
+    spaces(value),
+    if WITH_CALLERS { callers() } else { String::new() },
+    text
+  );
 }
