@@ -18,11 +18,7 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Apply log patch
+      - name: Apply patch
         shell: bash
         run: cp patch/misslog.rs patch/template.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
 
@@ -32,15 +28,14 @@ jobs:
 
       - name: Collect files
         shell: bash
-        env:
-          PYTHONUTF8: '1'
         run: |
-          mkdir -p dist/dfint-data/extra
+          mkdir -p dist/dfint-data
           cp ./target/release/dfint_hook.dll ./dist/dfhooks_dfint.dll
-          python tools/build_extra.py translations dist/dfint-data/extra
+          # готовые словари и настройки: dictionary.csv, templates.csv, extra/, config.toml, encoding.toml, offsets.toml ...
+          cp -r dist-data/. dist/dfint-data/
 
       - name: Upload artifact (win)
         uses: actions/upload-artifact@v7
         with:
           name: dfhooks_dfint
-          path: ./dist 
+          path: ./dist
