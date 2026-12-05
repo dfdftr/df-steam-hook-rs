@@ -18,6 +18,10 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Apply log patch
         shell: bash
         run: cp patch/misslog.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
@@ -26,12 +30,17 @@ jobs:
         shell: bash
         run: HOOK_VERSION=${{ github.sha }} cargo build --release
 
-      - name: Rename dll for the game
+      - name: Collect files
         shell: bash
-        run: cp ./target/release/dfint_hook.dll ./target/release/dfhooks_dfint.dll
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          mkdir -p dist/dfint-data/extra
+          cp ./target/release/dfint_hook.dll ./dist/dfhooks_dfint.dll
+          python tools/build_extra.py translations dist/dfint-data/extra
 
       - name: Upload artifact (win)
         uses: actions/upload-artifact@v7
         with:
           name: dfhooks_dfint
-          path: ./target/release/dfhooks_dfint.dll
+          path: ./dist 
