@@ -1,0 +1,3402 @@
+# русский перевод; источники: словарь автора, правки (corrections.tsv), модель. Строки без перевода пропущены.
+bodies	тела
+lower bodies	нижние части тела
+upper bodies	верхние части тела
+left feet	левые ступни
+right feet	правые ступни
+left front feet	левые передние ступни
+right front feet	правые передние ступни
+left rear feet	левые задние ступни
+right rear feet	правые задние ступни
+left fangs	левые клыки
+right fangs	правые клыки
+left eye teeth	верхние левые клыки
+right eye teeth	верхние правые клыки
+left hooves	левые копыта
+right hooves	правые копыта
+thoraxes	груди
+left second feet	вторые левые ступни
+left third feet	третьи левые ступни
+right second feet	вторые правые ступни
+right third feet	третьи правые ступни
+left first feet	первые левые ступни
+right first feet	первые правые ступни
+left forefeet	ступни левых передних конечностей
+right forefeet	ступни правых передних конечностей
+pancreases	поджелудочные железы
+proboscises	хоботы
+left front hooves	левые передние копыта
+left rear hooves	левые копыта
+right front hooves	правые передние копыта
+right rear hooves	правые копыта
+left fifth feet	левые пятые ступни
+right fifth feet	правые пятые ступни
+cephalothoraxes	головогруди
+left fourth feet	четвертые левые ступни
+right fourth feet	четвертые правые ступни
+lower front teeth	нижние передние зубы
+lower left back teeth	нижние левые коренные зубы
+lower right back teeth	нижние правые коренные зубы
+upper front teeth	верхние передние зубы
+upper left back teeth	верхние левые коренные зубы
+upper right back teeth	верхние правые коренные зубы
+Screw Press	Винтовой пресс
+Soap Maker's Workshop	Мастерская мыловара
+amber	янтарь
+apple green	яблочный зелёный
+aqua	цвета морской волны
+aquamarine	аквамарин
+ash gray	пепельно-серого цвета
+auburn	золотисто-каштанового цвета
+azure	голубого цвета
+beige	бежевого цвета
+black	чёрного цвета
+blue	синего цвета
+blue-gray	серо-голубой
+bright green	ярко-зелёный
+brown	коричневого цвета
+buff	тёмно-жёлтого цвета
+burnt sienna	цвета жжёной сиены
+burnt umber	цвета жжёной умбры
+carmine	карминного цвета
+cerulean	лазурного цвета
+charcoal	древесный уголь
+chartreuse	бледно-зелёного цвета
+chocolate	шоколадного цвета
+cinnamon	цвета корицы
+clear	чистый
+cobalt	кобальтового цвета
+cornflower	васильковый
+cream	кремового цвета
+crimson	малинового цвета
+crocus purple	крокусово-фиолетовый
+dark azure	тёмно-лазурный
+dark blue	тёмно-синего цвета
+dark brown	тёмно-коричневого цвета
+dark chestnut	тёмно-каштанового цвета
+dark green	тёмно-зелёного цвета
+dark indigo	тёмно-индигового цвета
+dark olive	тёмно-оливкового цвета
+dark peach	тёмно-персикового цвета
+dark pink	тёмно-розового цвета
+dark scarlet	тёмно-алого цвета
+dark tan	тёмного смуглого цвета
+dark violet	тёмно-фиолетового цвета
+deep sea blue	глубокий морской синий
+ecru	серовато-бежевого цвета
+emerald	изумруд
+eucalyptus	эвкаклипт
+fern green	папоротниково-зелёного цвета
+flax	льняного цвета
+foxglove	наперстянковый
+fuchsia	цвета фуксии
+glacier blue	ледниковый синий
+goldenrod	цвета красного золота
+golden yellow	золотисто-жёлтого цвета
+grass green	травянистый зелёный
+gray	серый
+green	зелёного цвета
+green-yellow	зелёновато-жёлтого цвета
+heliotrope	светло-лилового цвета
+indigo	индигового цвета
+jade	нефритового цвета
+lavender	лавандового цвета
+lavender blush	лавандово-розоватого цвета
+leaf green	лиственно-зелёный
+lemon	лимонного цвета
+light blue	светло-синего цвета
+light brown	светло-коричневого цвета
+lilac	сиреневого цвета
+maroon	тёмно-бордового цвета
+mauve	розовато-лилового цвета
+mauve taupe	серо-коричневого цвета с розовато-лиловым оттенком
+midnight blue	полуночно-синего цвета
+mint green	мятно-зелёного цвета
+moss green	мшисто-зелёного цвета
+ochre	охрового цвета
+orchid pink	орхидейно-розовый
+pale blue	бледно-голубого цвета
+pale brown	бледно-коричневого цвета
+pale chestnut	бледно-каштанового цвета
+pale pink	бледно-розового цвета
+periwinkle	фиолетово-голубого цвета
+pine green	хвойно-зелёного цвета
+pink	розового цвета
+puce	красновато-коричневого цвета
+pumpkin	тыквенного цвета
+purple	пурпурного цвета
+raspberry pink	малиновый
+raw umber	цвета умбры
+red	красного цвета
+red-purple	красно-пурпурный цвет
+river blue	речной синий
+rose	розового цвета
+russet	желтовато-коричневого цвета
+rust	цвета ржавчины
+saffron	шафранового цвета
+sapphire	сапфир
+scarlet	алого цвета
+sea foam	морская пена
+sea green	синевато-зелёного цвета
+sepia	цвета сепии
+sky blue	небесно-голубого цвета
+slate gray	синевато-серого цвета
+spring green	салатового цвета
+tan	смуглого цвета
+dark taupe	тёмного серо-коричневого цвета
+taupe gray	серого цвета с серо-коричневым оттенком
+taupe	серо-коричневого цвета
+pale taupe	бледного серо-коричневого цвета
+purple taupe	серо-коричневого цвета с пурпурным оттенком
+rose taupe	серо-коричневого цвета с розоватым оттенком
+sandy taupe	серо-коричневого цвета с песочным оттенком
+teal	зеленовато-голубого цвета
+turquoise	бирюза
+ultramarine	ультрамарин
+vermilion	пунцового цвета
+vibrant green	ярко-зелёный
+violet	фиолетового цвета
+white	белого цвета
+woodland green	лесной зелёный
+yellow	жёлтого цвета
+yellow-green	жёлто-зелёного цвета
+zesty green	сочный зелёный
+cardinal	ярко-красного цвета
+amethyst	аметист
+bronze	бронзовый
+ivory	цвета слоновой кости
+brass	латунь
+copper	медь
+gold	золото
+pearl	жемчуг
+silver	серебро
+chestnut	каштан
+eggplant	баклажан
+lime	лайм
+mahogany	красное дерево
+olive	оливка
+orange	апельсин
+peach	персик
+plum	слива
+aardvark	трубкозуб
+aardvark cub	детёныш трубкозуба
+adder	гадюки
+adder venom	яда гадюки
+alligator	аллигатор
+alligator hatchling	детёныш аллигатора
+alligator snapping turtle	грифовая черепаха
+alpaca	альпака
+alpaca cheese	сыр альпака
+alpaca cheese powder	тёртый альпачий сыр
+alpaca's milk	молоко альпака
+baby alpaca	детёныш альпака
+melted alpaca cheese	расплавленный сыр альпака
+amphibian man	мужчина-амфибия
+amphibian woman	женщина-амфибия
+anaconda	анаконда
+anole	анолис
+ant	муравей
+drone ant	муравей-самец
+queen ant	королева муравьёв
+soldier ant	муравей-солдат
+worker ant	рабочий муравей
+antman	человек-муравей
+armadillo	броненосец
+armadillo boar	самец броненосца
+armadillo pup	детёныш броненосца
+armadillo sow	самка броненосца
+axolotl	аксолотль
+aye-aye	ай-ай
+badger	барсук
+badger boar	барсук
+badger cub	барсучонок
+badger sow	барсучиха
+bark scorpion	древесный скорпион
+bark scorpion venom	яд древесного скорпиона
+bat	летучая мышь
+giant bat pup	гигантский летучий мышонок
+beak dog	клювоглавая собака
+beak dog pup	клювоглавый щенок
+black bear	чёрный медведь
+black bear cub	чёрный медвежонок
+grizzly bear	гризли
+grizzly bear cub	медвежонок гризли
+polar bear	белый медведь
+polar bear cub	белый медвежонок
+sloth bear	медведь-губач
+sloth bear cub	медвежонок-губач
+beaver	бобр
+beaver kit	бобрёнок
+beetle	жук
+albatross	альбатрос
+albatross hatchling	птенец альбатроса
+blue jay	голубая сойка
+blue jay hatchling	птенец голубой сойки
+bushtit	длиннохвостая синица
+bushtit hatchling	птенец длиннохвостой синицы
+buzzard	гриф-индейка
+buzzard hatchling	птенец грифа-индейки
+cardinal hatchling	птенец кардинала
+cassowary	казуар
+cassowary chick	птенец казуара
+chick	цыплёнок
+chicken	курица
+hen	курица
+rooster	петух
+cockatiel	корелла
+cockatiel hatchling	птенец кореллы
+crow	ворона
+crow hatchling	воронёнок
+drake	селезень
+duck	утка
+duckling	утёнок
+eagle	орёл
+eaglet	орленок
+emu	эму
+emu chick	страусёнок эму
+peregrine falcon	самка сапсана
+peregrine falcon chick	птенец сапсана
+tiercel peregrine	самец сапсана
+gander	гусак
+goose	гусыня
+gosling	гусёнок
+grackle	гракл
+grackle hatchling	птенец гракла
+guineacock	цесарёк
+guineafowl	цесарка
+guineahen	цесарка
+keet	цесарёнок
+hornbill	птица-носорог
+hornbill chick	птенец птицы-носорога
+kakapo	какапо
+kakapo chick	птенец какапо
+kea	кеа
+kea chick	птенец кеа
+kestrel	пустельга
+kestrel chick	птенец пустельги
+kiwi	киви
+kiwi chick	птенец киви
+kiwi cock	самец киви
+kiwi hen	самка киви
+loon	гагара
+loon chick	птенец гагары
+lorikeet	лори
+lorikeet hatchling	птенец лори
+masked lovebird	масковый неразлучник
+masked lovebird hatchling	птенец маскового неразлучника
+peach-faced lovebird	розовощёкий неразлучник
+peach-faced lovebird hatchling	птенец розовощёкого неразлучника
+magpie	сорока
+magpie hatchling	птенец сороки
+oriole	иволга
+oriole hatchling	птенец иволги
+osprey	скопа
+osprey chick	птенец скопы
+ostrich	страус
+ostrich chick	птенец страуса
+ostrich cock	самец страуса
+ostrich hen	самка страуса
+barn owl	сипуха
+barn owl chick	птенец сипухи
+great horned owl	рогатый филин
+great horned owl chick	птенец рогатого филина
+snowy owl	полярная сова
+snowy owl chick	полярный совёнок
+parakeet	длиннохвостый попугай
+parakeet hatchling	птенец длиннохвостого попугая
+grey parrot	серый попугай
+grey parrot chick	птенец серого попугая
+blue peachick	птенец синего павлина
+blue peacock	синий павлин
+blue peafowl	синий павлин
+blue peahen	синяя пава
+penguin	пингвин
+penguin chick	птенец пингвина
+emperor penguin	императорский пингвин
+emperor penguin chick	птенец императорского пингвина
+little penguin	карликовый пингвин
+little penguin chick	птенец карликового пингвина
+puffin	тупик
+puffin chick	птенец тупика
+raven	ворон
+raven hatchling	воронёнок
+roc	птица рух
+roc hatchling	птенец птицы рух
+red-winged blackbird	краснокрылый чёрный дрозд
+red-winged blackbird hatchling	птенец краснокрылого черного дрозда
+white stork	белый аист
+white stork hatchling	белый аистёнок
+cave swallow	пещерная ласточка
+cave swallow hatchling	птенец пещерной ласточки
+cob swan	самец лебедя
+cygnet	птенец лебедя
+pen swan	самка лебедя
+swan	лебедь
+poult	индюшонок
+turkey	индейка
+turkey gobbler	индюк
+turkey hen	индейка
+vulture	гриф
+vulture hatchling	птенец грифа
+wren	крапивник
+wren hatchling	птенец крапивника
+black mamba	чёрной мамбы
+black mamba venom	яд чёрной мамбы
+foul blendec	хазра
+blind cave bear	слепой пещерный медведь
+blind cave bear cub	слепой пещерный медвежонок
+blind cave ogre	слепой пещерный огр
+blizzard man	буранник
+corrupted blood	порченая кровь
+bluejay man	человек-голубая сойка
+bluejay woman	женщина-голубая сойка
+bobcat	рыжая рысь
+bobcat kitten	рыжий рысёнок
+bonobo	бонобо
+bugbat	крылатая жукомышь
+bugbat pup	детёныш крылатой жукомыши
+bumblebee	шмель
+bumblebee drone	шмель-трутень
+bumblebee honey	шмелиный мёд
+bumblebee mead	шмелиная медовуха
+bumblebee queen	матка шмелей
+bumblebee royal jelly	шмелиное маточное молочко
+bumblebee venom	шмелиный яд
+bumblebee wax	шмелиный воск
+bumblebee wax cake	выжатый шмелиный воск
+bumblebee worker	шмель-рабочий
+melted bumblebee wax	расплавленный шмелиный воск
+bushmaster	бушмейстера
+bushmaster venom	яд бушмейстера
+monarch butterfly	бабочка монарх
+anomalocaris	аномалокарис
+haikouichthys	хайкоуихтис
+haikouichthys fry	малёк хайкоуихтиса
+hallucigenia	галлюцигения
+opabinia	опабиния
+juvenile trilobite	молодой трилобит
+trilobite	трилобит
+wiwaxia	виваксия
+melted one-humped camel cheese	расплавленный сыр одногорбого верблюда
+one-humped camel	одногорбый верблюд
+one-humped camel calf	одногорбый верблюжонок
+one-humped camel cheese	сыр одногорбого верблюда
+one-humped camel cheese powder	тёртый сыр одногорбого верблюда
+one-humped camel's milk	молоко одногорбого верблюда
+melted two-humped camel cheese	расплавленный сыр двугорбого верблюда
+two-humped camel	двугорбый верблюд
+two-humped camel calf	двугорбый верблюжонок
+two-humped camel cheese	сыра двугорбого верблюда
+two-humped camel cheese powder	тёртый сыр двугорбого верблюда
+two-humped camel's milk	молоко двугорбого верблюда
+capuchin	капуцин
+capybara	капибара
+capybara pup	детёныш капибары
+cap hopper	грибной прыгун
+arthropleura	артроплевра
+meganeura	меганевра
+oestocephalus	эстоцефал
+tullimonstrum	таллимонстр
+cat	кот
+feline	кошачий
+kitten	котёнок
+cave blob	пещерный волдырник
+cave blob fluid	секрет пещерного волдырника
+fluid	текучий
+cave draconic	пещерного дракона
+cave dragon	пещерный дракон
+cave floater	пещерный плавун
+cave floater gas	газ пещерного плавуна
+cave floater juice	сока пещерного плавуна
+interior gas	внутренний газ
+pod	кокон
+cavy	морская свинка
+cavy boar	морской хряк
+cavy pup	детёныш морской свинки
+cavy sow	самка морской свинки
+andrewsarchus	эндрюсарх
+andrewsarchus pup	детёныш эндрюсарха
+deinotherium	дейнотерий
+deinotherium calf	детёныш дейнотерия
+dodo	додо
+dodo cock	самец додо
+dodo hatchling	птенец додо
+dodo hen	самка додо
+entelodon	энтелодон
+entelodon piglet	детёныш энтелодона
+glyptodon	глиптодонт
+glyptodon boar	самец глиптодонта
+glyptodon pup	детёныш глиптодонта
+glyptodon sow	самка глиптодонта
+kelenken	келенкен
+kelenken cock	самец келенкена
+kelenken hatchling	птенец келенкена
+kelenken hen	самка келенкена
+pygmy mammoth	карликовый мамонт
+pygmy mammoth calf	детёныш карликового мамонта
+woolly mammoth	шерстистый мамонт
+woolly mammoth calf	детёныш шерстистого мамонта
+megacerops	мегацеропс
+megacerops calf	детёныш мегацеропса
+megalania	мегалания
+megalania hatchling	детёныш мегалании
+megalodon	мегалодон
+megalodon pup	детёныш мегалодона
+megatherium	мегатерий
+megatherium cub	детёныш мегатерия
+melted miohippus cheese	расплавленный сыр миогиппуса
+miohippus	миогиппус
+miohippus cheese	сыр миогиппуса
+miohippus cheese powder	тёртый сыр миогиппуса
+miohippus foal	детёныш миогиппуса
+miohippus's milk	молоко миогиппуса
+moa	моа
+moa cock	самец моа
+moa hatchling	птенец моа
+moa hen	самка моа
+paraceratherium	парацератерий
+paraceratherium calf	детёныш парацератерия
+platybelodon	платибелодон
+platybelodon calf	детёныш платибелодона
+woolly rhinoceros	шерстистый носорог
+woolly rhinoceros calf	детёныш шерстистого носорога
+smilodon	смилодон
+smilodon cub	детёныш смилодона
+thylacine	тилацин
+thylacine pup	детёныш тилацина
+titanoboa	титанобоа
+titanoboa hatchling	детёныш титанобоа
+centaur	кентавр
+centauress	кентаврида
+chameleon	хамелеон
+cheetah	гепард
+cheetah cub	детёныш гепарда
+chimera	химера
+chimeric	химеры
+chimpanzee	шимпанзе
+chinchilla	шиншилла
+chinchilla kit	детёныш шиншиллы
+chipmunk	бурундук
+baby coati	детёныш коати
+coati	носуха
+bronze colossus	бронзовый колосс
+copperhead snake	медноголового щитомордника
+copperhead snake venom	яд медноголового щитомордника
+cougar	пума
+cougar cub	детёныш пумы
+bovine	коровий
+bull	бык
+bull calf	телёнок
+cow	корова
+cow calf	телёнок
+cow cheese	коровий сыр
+cow cheese powder	тёртый коровий сыр
+cow's milk	коровье молоко
+melted cow cheese	расплавленный коровий сыр
+vellum	пергамент
+coyote	койот
+coyote pup	щенок койота
+crab	краб
+creeping eye	ползучий глаз
+creepy crawler	жуткий ползун
+amargasaurus	амаргазавр
+amargasaurus hatchling	детёныш амаргазавра
+ammonite	аммонит
+ammonite hatchling	детёныш аммонита
+ankylosaurus	анкилозавр
+ankylosaurus hatchling	детёныш анкилозавра
+archelon	архелон
+archelon hatchling	детёныш архелона
+buitreraptor	буитрераптор
+buitreraptor hatchling	детёныш буитрераптора
+carnotaurus	карнотавр
+carnotaurus hatchling	детёныш карнотавра
+colepiocephale	колепиоцефал
+colepiocephale hatchling	детёныш колепиоцефала
+deinonychus	дейноних
+deinonychus hatchling	детёныш дейнониха
+hypsilophodon	гипсилофодон
+hypsilophodon hatchling	детёныш гипсилофодона
+iguanodon	игуанодон
+iguanodon hatchling	детёныш игуанодона
+kosmoceratops	космоцератопс
+kosmoceratops hatchling	детёныш космоцератопса
+linhenykus	линхэникус
+linhenykus hatchling	детёныш линхэникуса
+microceratus	микроцератус
+microceratus hatchling	детёныш микроцератуса
+mononykus	мононикус
+mononykus hatchling	детёныш мононикуса
+mosasaurus	мозазавр
+mosasaurus hatchling	детёныш мозазавра
+nodosaurus	нодозавр
+nodosaurus hatchling	детёныш нодозавра
+nothronychus	нотронихус
+nothronychus hatchling	детёныш нотронихуса
+oviraptor	овираптор
+oviraptor hatchling	детёныш овираптора
+pachycephalosaurus	пахицефалозавр
+pachycephalosaurus hatchling	детёныш пахицефалозавра
+parasaurolophus	паразауролоф
+parasaurolophus hatchling	детёныш паразауролофа
+quetzalcoatlus	кецалькоатль
+quetzalcoatlus hatchling	детёныш кецалькоатля
+sinopterus	синоптерус
+sinopterus hatchling	детёныш синоптеруса
+spinosaurus aegyptiacus	спинозавр египетский
+spinosaurus aegyptiacus hatchling	детёныш спинозавра египетского
+spinosaurus mirabilis	спинозавр удивительный
+spinosaurus mirabilis hatchling	детёныш спинозавра удивительного
+suzhousaurus	сучжоузавр
+suzhousaurus hatchling	детёныш сучжоузавра
+therizinosaurus	теризинозавр
+therizinosaurus hatchling	детёныш теризинозавра
+triceratops	трицератопс
+triceratops hatchling	детёныш трицератопса
+tsintaosaurus	цинтаозавр
+tsintaosaurus hatchling	детёныш цинтаозавра
+tyrannosaurus	тираннозавр
+tyrannosaurus hatchling	детёныш тираннозавра
+utahraptor	ютараптор
+utahraptor hatchling	детёныш ютараптора
+velociraptor	велоцираптор
+velociraptor hatchling	детёныш велоцираптора
+cave crocodile	пещерный крокодил
+cave crocodile hatchling	пещерный крокодильчик
+saltwater crocodile	морской крокодил
+saltwater crocodile hatchling	морской крокодильчик
+crundle	крандл
+cuttlefish	каракатица
+cuttlefish ink	чернила каракатицы
+cyclopes	циклопы
+cyclops	циклоп
+damselfly	равнокрылая стрекоза
+deer	олень
+deer fawn	оленёнок
+desert tortoise	пустынная черепаха
+desert tortoise hatchling	пустынный черепашонок
+drepanopterus	дрепаноптерус
+juvenile drepanopterus	молодой дрепаноптерус
+dunkleosteus	дунклеостей
+dunkleosteus fry	малёк дунклеостея
+hibbertopterus peachi	хиббертоптерус Пича
+juvenile hibbertopterus peachi	молодой хиббертоптерус Пича
+hibbertopterus scouleri	хиббертоптерус Скоулера
+juvenile hibbertopterus scouleri	молодой хиббертоптерус Скоулера
+mimetaster	миметастер
+mimetaster hatchling	детёныш миметастера
+tiktaalik	тиктаалик
+tiktaalik pup	детёныш тиктаалика
+dingo	собака динго
+dingo pup	щенок динго
+canine	собачий
+dog	собака
+puppy	щенок
+asinine	ослиный
+donkey	осел
+donkey cheese	ослиный сыр
+donkey cheese powder	тёртый ослиный сыр
+donkey foal	ослёнок
+donkey's milk	ослиное молоко
+melted donkey cheese	расплавленный ослиный сыр
+draconic	дракона
+dragon	дракон
+dragon hatchling	детёныш дракона
+dragonfly	стрекоза
+draltha	дралфа
+drunian	друнианец
+dwarf	дварф
+dwarven	дварфийский
+dwarven baby	дварфийский младенец
+dwarven child	дварфийский ребёнок
+dwarven children	дварфийские дети
+echidna	ехидна
+puggle	детёныш ехидны
+fire man	огневик
+condensed iron man gas	сжиженный газ железного человека
+gas	газ
+iron man gas	газ железного человека
+crust	корка
+mud	ил
+elephant	слон
+elephant calf	слонёнок
+elephant seal	морской слон
+elephant seal pup	детёныш морского слона
+elf	эльф
+elven	эльфийский
+elk	лось
+elk fawn	оленёнок вапити
+elk bird	вапитица
+elk bird hatchling	птенец вапитицы
+wagon	повозка
+ettin	эттин
+fairy	фея
+firefly	светлячок
+anchovy	анчоус
+great barracuda	большая барракуда
+great barracuda fry	малёк большой барракуды
+bluefish	луфарь
+bluefish fry	малёк луфаря
+black bullhead	чёрный сомик
+brown bullhead	коричневый сомик
+yellow bullhead	жёлтый сомик
+carp	карп
+carp fry	малёк карпа
+cave fish	пещерная рыба
+char	голец
+clownfish	рыба-клоун
+cod	треска
+cod fry	малёк трески
+coelacanth	целакант
+coelacanth fry	малёк целаканта
+conger eel	угорь-конгер
+conger eel fry	малёк угря-конгера
+flounder	камбала
+longnose gar	длиннорылый панцирник
+longnose gar fry	малёк длиннорылого панцирника
+glasseye	каталуфа
+giant grouper	гигантский групер
+grouper fry	малёк групера
+guppy	гуппи
+hagfish	миксина
+hake	хек
+halibut	палтус
+halibut fry	малёк палтуса
+herring	сельдь
+banded knifefish	пятнистая рыба-нож
+brook lamprey	ручейная минога
+larval sea lamprey	личинка морской миноги
+sea lamprey	морская минога
+clown loach	боция-клоун
+lungfish	рогозуб
+mackerel	макрель
+marlin	марлин
+marlin fry	малёк марлина
+milkfish	ханос
+milkfish fry	малёк ханоса
+sailfin molly	пецилия
+opah	опах
+opah fry	малёк опаха
+perch	окунь
+pike fry	щурёнок
+white-spotted puffer	колючий аротрон
+spotted ratfish	гидролаг
+bat ray	орляк
+manta ray	скат манта
+manta ray pup	детёныш ската манты
+thornback ray	морская лисица
+salmon	нерка
+seahorse	морской конёк
+shad	алоза
+common skate	гладкий скат
+common skate pup	малёк гладкого ската
+sole	морской язык
+stingray	скат-хвостокол
+stingray pup	малёк ската-хвостокола
+sturgeon	осётр
+sturgeon fry	малёк осетра
+ocean sunfish	луна-рыба
+ocean sunfish fry	малёк луна-рыбы
+swordfish	рыба-меч
+swordfish fry	малёк рыбы-меч
+tigerfish	тигровая рыба
+tigerfish fry	малёк тигровой рыбы
+rainbow trout	радужная форель
+steelhead trout	микижа
+bluefin fry	малёк голубого тунца
+bluefin tuna	голубой тунец
+flesh	плоть
+flesh ball	шар плоти
+floating guts	плавающие кишки
+fly	муха
+acorn fly	желудёвая муха
+fox	лиса
+fox pup	лисёнок
+fox squirrel	чёрная белка
+gazelle	газель
+gazelle fawn	детёныш газели
+leopard gecko	леопардовый геккон
+giantess	великанша
+giant tortoise	гигантская черепаха
+giant tortoise hatchling	гигантский черепашонок
+giant bluejay	гигантская голубая сойка
+giant bluejay hatchling	птенец гигантской голубой сойки
+giant chipmunk pup	детёныш гигантского бурундука
+baby giant coati	детёныш гигантского коати
+giant eagle chick	гигантский орлёнок
+giant earthworm	гигантский земляной червь
+giant echidna puggle	детёныш гигантской ехидны
+giant lizard hatchling	детёныш гигантской ящерицы
+baby giant opossum	детёныш гигантского опоссума
+giant otter	гигантская выдра
+giant otter pup	детёныш гигантской выдры
+baby giant pangolin	детёныш гигантского панголина
+giant roach	гигантская плотва
+giant snapping turtle	гигантская кусающая черепаха
+giant gray squirrel pup	детёныш гигантской серой белки
+giant red squirrel pup	детёныш гигантской рыжей белки
+giant walrus pup	детёныш гигантского моржа
+bilou	черношапочный гиббон
+black-crested gibbon	чернохохлатый гиббон
+black-handed gibbon	чернорукий гиббон
+gray gibbon	серый гиббон
+pileated gibbon	хохлатый гиббон
+siamang	сиаманг
+silvery gibbon	серебристый гиббон
+white-browed gibbon	белобровый гиббон
+white-handed gibbon	белорукий гиббон
+gigantic squid	гигантский кальмар
+gigantic tortoise	исполинская черепаха
+gigantic tortoise hatchling	исполинский черепашонок
+gila monster	ядозуб
+gila monster hatchling	детёныш ядозуба
+gila monster venom	яд ядозуба
+giraffe	жираф
+giraffe calf	жеребёнок жирафа
+blood gnat	комар-кровосос
+dark gnome	тёмный гном
+mountain gnome	горный гном
+billy goat	козёл
+goat	коза
+goat cheese	козий сыр
+goat cheese powder	тёртый козий сыр
+goat kid	козлёнок
+goat's milk	козье молоко
+hircine	козлиный
+melted goat cheese	расплавленный козий сыр
+nanny goat	коза
+mountain goat	горный козёл
+mountain goat kid	горный козлёнок
+goblin	гоблин
+gorilla	горилла
+gorlak	горлак
+grasshopper	кузнечик
+gray langur	серый лангур
+green devourer	зелёный пожиратель
+green tree frog	зелёная древесная лягушка
+gremlin	гремлин
+griffon	грифон
+grimeling	пачкальщик
+groundhog	сурок
+groundhog pup	детёныш сурка
+hamster	хомяк
+buck hare	заяц
+doe hare	зайчиха
+hare	заяц
+leveret	зайчонок
+harpy	гарпия
+harp seal	тюлень
+harp seal pup	белёк
+hedgehog	ёж
+helmet snake	шлемовая змея
+helmet snake venom	яд шлемовой змеи
+hippo	бегемот
+hippo calf	детёныш бегемота
+honey badger	барсук-медоед
+honey badger cub	барсучонок-медоед
+honey bee	пчела
+honey bee drone	трутень
+honey bee honey	пчелиный мёд
+honey bee queen	пчелиная матка
+honey bee royal jelly	пчелиное маточное молочко
+honey bee venom	пчелиный яд
+honey bee wax	пчелиный воск
+honey bee wax cake	выжатый пчелиный воск
+honey bee worker	рабочая пчела
+mead	медовуха
+melted honey bee wax	расплавленный пчелиный воск
+equine	лошадиный
+horse	лошадь
+horse cheese	лошадиный сыр
+horse cheese powder	тёртый лошадиный сыр
+horse foal	жеребёнок
+horse's milk	лошадиное молоко
+melted horse cheese	расплавленный лошадиный сыр
+horseshoe crab	мечехвост
+human	человек
+hungry head	голодная голова
+hydra	гидра
+hyena	гиена
+hyena cub	щенок гиены
+ibex	горный козёл
+ibex kid	горный козлёнок
+iguana	игуана
+iguana hatchling	детёныш игуаны
+impala	импала
+impala fawn	детёныш импалы
+fire imp	огненный бес
+jabberer	стрекотун
+jabberer hatchling	птенец стрекотуна
+jackal	шакал
+jackal pup	щенок шакала
+jaguar	ягуар
+jaguar cub	котёнок ягуара
+sea nettle jellyfish	морская крапива
+afrovenator	афровенатор
+afrovenator hatchling	детёныш афровенатора
+allosaurus	аллозавр
+allosaurus hatchling	детёныш аллозавра
+archaeopteryx	археоптерикс
+archaeopteryx hatchling	птенец археоптерикса
+brachiosaurus	брахиозавр
+brachiosaurus hatchling	детёныш брахиозавра
+brontosaurus	бронтозавр
+brontosaurus hatchling	детёныш бронтозавра
+ceratosaurus	цератозавр
+ceratosaurus hatchling	детёныш цератозавра
+dilophosaurus	дилофозавр
+dilophosaurus hatchling	детёныш дилофозавра
+diplodocus	диплодок
+diplodocus hatchling	детёныш диплодока
+europasaurus	европазавр
+europasaurus hatchling	детёныш европазавра
+ichthyosaurus	ихтиозавр
+ichthyosaurus pup	детёныш ихтиозавра
+jeholopterus	жэхолоптерус
+jeholopterus hatchling	детёныш жэхолоптеруса
+kentrosaurus	кентрозавр
+kentrosaurus hatchling	детёныш кентрозавра
+juvenile ostenocaris	молодой остенокарис
+ostenocaris	остенокарис
+plesiosaurus	плезиозавр
+plesiosaurus hatchling	детёныш плезиозавра
+pterodactylus	птеродактиль
+pterodactylus hatchling	детёныш птеродактиля
+rhamphorhynchus	рамфоринх
+rhamphorhynchus hatchling	детёныш рамфоринха
+stegosaurus	стегозавр
+stegosaurus hatchling	детёныш стегозавра
+torvosaurus	торвозавр
+torvosaurus hatchling	детёныш торвозавра
+kangaroo	кенгуру
+kangaroo buck	самец кенгуру
+kangaroo cheese	сыр кенгуру
+kangaroo cheese powder	тёртый сыр кенгуру
+kangaroo doe	самка кенгуру
+kangaroo joey	кенгурёнок
+kangaroo's milk	молоко кенгуру
+melted kangaroo cheese	расплавленный сыр кенгуру
+kingsnake	королевская змея
+king cobra	королевской кобры
+king cobra venom	яд королевской кобры
+koala	коала
+koala joey	детёныш коалы
+kobold	кобольд
+leech	пиявка
+leopard	леопард
+leopard cub	котёнок леопарда
+leopard seal	морской леопард
+leopard seal pup	детёныш морского леопарда
+lion	лев
+lion cub	львёнок
+lion tamarin	львиный тамарин
+lizard	ящерица
+two-legged rhino lizard	двулапая носорогоящерка
+baby llama	детёныш ламы
+llama	лама
+llama cheese	ламий сыр
+llama cheese powder	тёртый ламий сыр
+llama's milk	молоко ламы
+melted llama cheese	расплавленный ламий сыр
+cave lobster	пещерный омар
+louse	вошь
+lynx	рысь
+lynx cub	рысёнок
+rhesus macaque	макака-резус
+dwarven cheese	сыр из молока урчащей личинки
+dwarven cheese powder	тёртый сыр из молока урчащей личинки
+dwarven milk	молоко урчащей личинки
+melted dwarven cheese	расплавленный сыр из молока урчащей личинки
+purring maggot	урчащая личинка
+magma crab	магма-краб
+mandrill	мандрил
+manera	менера
+mantis	богомол
+hoary marmot	седой сурок
+hoary marmot pup	детёныш седого сурка
+mermaid	русалка
+merman	водяной
+merpeople	водяные
+merperson	водяной
+mink	норка
+mink kit	щенок норки
+minotaur	минотавр
+mog juice	сок кочкопрыга
+moghopper	кочкопрыг
+molemarian	кротавр
+molemarian puppy	детёныш кротавра
+naked mole dog	голый кротопёс
+naked mole puppy	щенок голого кротопса
+giant mole	гигантский крот
+giant mole pup	гигантский кротёнок
+mongoose	мангуст
+mongoose pup	детёныш мангуста
+monitor lizard	варан
+monitor lizard hatchling	детёныш варана
+moon snail	лунная улитка
+bull moose	лось
+cow moose	лосиха
+moose	лось
+moose calf	лосёнок
+giant moose bull	гигантский лось
+giant moose cow	гигантская лосиха
+mosquito	комар
+moth	мотылёк
+mule	мул
+mule foal	детёныш мула
+muskox	овцебык
+muskox calf	телёнок овцебыка
+muskoxen	овцебыки
+mussel	мидия
+narwhal	нарвал
+narwhal calf	детёныш нарвала
+nautilus	наутилус
+nightwing	ночекрыл
+ocelot	оцелот
+ocelot kitten	котёнок оцелота
+octopus	осьминог
+octopus ink	чернила осьминога
+ogre	огр
+olm	протей
+baby opossum	детёныш опоссума
+opossum	опоссум
+orangutan	орангутан
+orca	косатка
+orca calf	детёныш косатки
+aegirocassis	эгирокассис
+juvenile aegirocassis	молодой эгирокассис
+otter man	человек-выдра
+otter woman	женщина-выдра
+oyster	устрица
+panda	панда
+panda cub	детёныш панды
+gigantic panda	гигантская панда
+gigantic panda cub	детёныш гигантской панды
+baby pangolin	детёныш панголина
+pangolin	ящер
+anteosaurus	антеозавр
+anteosaurus hatchling	детёныш антеозавра
+diadectes	диадект
+diadectes hatchling	детёныш диадекта
+dimetrodon	диметродон
+dimetrodon hatchling	детёныш диметродона
+diplocaulus	диплокаулус
+diplocaulus hatchling	детёныш диплокаулуса
+eryops	эриопс
+eryops hatchling	детёныш эриопса
+helicoprion	геликоприон
+helicoprion hatchling	детёныш геликоприона
+lystrosaurus	листрозавр
+lystrosaurus hatchling	детёныш листрозавра
+boar	кабан
+melted pig cheese	расплавленный свиной сыр
+pig	свинья
+pig cheese	свиной сыр
+pig cheese powder	тёртый свиной сыр
+pig's milk	свиное молоко
+piglet	поросёнок
+porcine	свиной
+sow	свинья
+pixie	пикси
+baby platypus	детёныш утконоса
+platypus	утконос
+platypus venom	яд утконоса
+baby giant platypus	детёныш гигантского утконоса
+melted plump helmet man tissue	расплавленная ткань человека-толстошлемника
+plump helmet man tissue	ткани грибочеловека
+pond grabber	омутник
+pond turtle	прудовая черепаха
+porcupine	дикобраз
+porcupine pup	детёныш дикобраза
+python	питон
+buck rabbit	кроль
+bunny	крольчонок
+doe rabbit	крольчиха
+rabbit	кролик
+raccoon	енот
+raccoon pup	щенок енота
+rat	крыса
+rattlesnake	гремучей змеи
+rattlesnake venom	яд гремучей змеи
+demon rat	демоническая крыса
+giant rat pup	гигантский крысёнок
+large rat	большая крыса
+large rat pup	большой крысёнок
+reacher	утопщик
+red panda	красная панда
+red panda boar	самец красной панды
+red panda cub	детёныш красной панды
+red panda sow	самка красной панды
+melted reindeer cheese	расплавленный сыр северного оленя
+reindeer	северный олень
+reindeer bull	северный олень
+reindeer calf	северный оленёнок
+reindeer cheese	сыр северного оленя
+reindeer cheese powder	тёртый сыр северного оленя
+reindeer cow	важенка
+reindeer's milk	молоко северного оленя
+antler	ветвистый рог
+reptile man	мужчина-рептилия
+reptile woman	женщина-рептилия
+rhinoceros	носорог
+rhinoceros calf	детёныш носорога
+river otter	речная выдра
+river otter pup	детёныш речной выдры
+large roach	большой таракан
+roach man	человек таракан
+roach woman	женщина-таракан
+rodent man	мужчина-грызун
+rodent woman	женщина-грызун
+rutherer	хвостач
+sasquatch	сасквоч
+satyr	сатир
+sea otter	морская выдра
+sea otter pup	детёныш морской выдры
+sea monster	морское чудовище
+sea monster hatchling	детёныш морского чудовища
+sea serpent	морской змей
+sea serpent hatchling	морской змеёныш
+serpent man	мужчина-змей
+serpent man venom	яд человека-змеи
+serpent woman	женщина-змея
+angelshark	морской ангел
+angelshark pup	морской ангелок
+basking shark	гигантская акула
+basking shark pup	гигантский акулёнок
+blue shark	голубая акула
+blue shark pup	голубой акулёнок
+bull shark	бычья акула
+bull shark pup	бычий акулёнок
+frill shark	плащеносная акула
+frill shark pup	плащеносный акулёнок
+great white shark	белая акула
+great white shark pup	белый акулёнок
+hammerhead shark	акула-молот
+hammerhead shark pup	акулёнок-молот
+longfin mako shark	длинноплавниковая акула мако
+longfin mako shark pup	длинноплавниковый акулёнок мако
+shortfin mako shark	короткоплавниковая акула мако
+shortfin mako shark pup	короткоплавниковый акулёнок мако
+nurse shark	акула-нянька
+nurse shark pup	акулёнок-нянька
+blacktip reef shark	чернопёрая рифовая акула
+blacktip reef shark pup	чернопёрый рифовый акулёнок
+whitetip reef shark	белопёрая рифовая акула
+whitetip reef shark pup	белопёрый рифовый акулёнок
+spiny dogfish	колючая акула
+spiny dogfish pup	колючий акулёнок
+tiger shark	тигровая акула
+tiger shark pup	тигровый акулёнок
+whale shark	китовая акула
+whale shark pup	китовый акулёнок
+spotted wobbegong	акула воббегонг
+spotted wobbegong pup	акулёнок воббегонг
+ewe	овца
+lamb	ягнёнок
+melted sheep cheese	расплавленный овечий сыр
+ovine	овечий
+ram	баран
+sheep	овца
+sheep cheese	овечьий сыр
+sheep cheese powder	тёртый овечий сыр
+sheep's milk	овечье молоко
+jaekelopterus	йекелоптерус
+juvenile jaekelopterus	молодой йекелоптерус
+skink	сцинк
+skunk	скунс
+skunk kit	детёныш скунса
+sloth	ленивец
+sloth cub	детёныш ленивца
+slug	слизень
+snail	улитка
+fire snake	огнезмейка
+liquid fire	жидкий огонь
+common snapping turtle	кусающая черепаха
+snapping turtle man	человек-кусающая черепаха
+snapping turtle woman	женщина-кусающая черепаха
+sparrow	воробей
+sparrow hatchling	воробьёнок
+sperm whale	кашалот
+sperm whale calf	детёныш кашалота
+brown recluse spider	коричневого паука-отшельника
+brown recluse spider venom	яд коричневого паука-отшельника
+cave spider	пещерный паук
+cave spider venom	яд пещерного паука
+jumping spider	паук-скакун
+spider monkey	паукообразная обезьяна
+phantom spider	фантомный паук
+phantom spider venom	яд фантомного паука
+squid	кальмар
+squid ink	чернила кальмара
+flying squirrel	белка-летяга
+gray squirrel	серая белка
+red squirrel	рыжая белка
+stoat	горностай
+stoat jack	самка горностая
+stoat jill	самец горностая
+stoat kit	детёныш горностая
+strangler	душитель
+melted tapir cheese	расплавленный сыр тапира
+tapir	тапир
+tapir calf	детёныш тапира
+tapir cheese	сыр тапира
+tapir cheese powder	тёртый сыр тапира
+tapir's milk	молоко тапира
+king termite	король термитов
+queen termite	королева термитов
+soldier termite	термит-солдат
+termite	термит
+worker termite	рабочий термит
+thrips	трипс
+tick	клещ
+tiger	тигр
+tiger cub	тигрёнок
+toad	жаба
+giant cave toad	гигантская пещерная жаба
+drepanosaurus	дрепанозавр
+drepanosaurus hatchling	детёныш дрепанозавра
+eoraptor	эораптор
+eoraptor hatchling	детёныш эораптора
+gerrothorax	герроторакс
+gerrothorax hatchling	детёныш герроторакса
+procompsognathus	прокомпсогнат
+procompsognathus hatchling	детёныш прокомпсогната
+psephoderma	псефодерма
+psephoderma hatchling	детёныш псефодермы
+sharovipteryx	шаровиптерикс
+sharovipteryx hatchling	детёныш шаровиптерикса
+troglodyte	троглодит
+troll	тролль
+unicorn	единорог
+unicorn foal	жеребёнок единорога
+voracious cave crawler	прожорливая пещерная гусеница
+walrus	морж
+walrus calf	детёныш моржа
+fluff	пух
+fluffy wambler	пушистый вамблер
+pudge	жирок
+warthog	бородавочник
+warthog piglet	поросенок бородавочника
+melted water buffalo cheese	расплавленный буйволиный сыр
+water buffalo	буйвол
+water buffalo bull	буйвол
+water buffalo calf	телёнок буйвола
+water buffalo cheese	буйволиный сыр
+water buffalo cheese powder	тёртый буйволиный сыр
+water buffalo cow	буйволица
+water buffalo's milk	буйволиное молоко
+weasel	ласка
+weasel kit	детёныш ласки
+wild boar	дикий кабан
+wild boar piglet	дикий поросёнок
+wild boar sow	дикая свинья
+wolf	волк
+wolf pup	волчонок
+ice wolf	белый волк
+ice wolf pup	белый волчонок
+wolverine	росомаха
+wolverine kit	детёныш росомахи
+wombat	вомбат
+wombat joey	детёныш вомбата
+worm	червь
+knuckle worm	суставчатый червь
+melted yak cheese	расплавленный ячий сыр
+yak	як
+yak bull	як
+yak calf	телёнок яка
+yak cheese	ячий сыр
+yak cheese powder	тёртый ячий сыр
+yak cow	самка яка
+yak's milk	ячье молоко
+yeti	йети
+pike	пика
+giant	гигантский
+blood	кровь
+gabbro	габбро
+iron	железо
+magma	магма
+wood	дерево
+wooden	деревянный
+claw	рвёте
+skin	кожа
+spine	колючий
+sponge	губка
+fur	мех
+wool	шерсть
+arrow	стрела
+blowdart	дротик
+bolt	болт
+breastplate	нагрудник
+cape	накидка
+cloak	плащ
+coat	пальто
+dress	одежда
+armor	броня
+mail shirt	кольчуга
+robe	роба
+shirt	рубаха
+toga	тога
+tunic	туника
+vest	жилет
+biscuits	печенье
+roast	жаркое
+stew	рагу
+gauntlet	рукавица
+glove	перчатка
+mitten	варежка
+cap	шапка
+helm	рулевой
+hood	капюшон
+mask	маска
+headscarf	головной платок
+turban	тюрбан
+face veil	лицевая вуаль
+head veil	головная вуаль
+braies	брэ
+greaves	поножи
+leggings	рейтузы
+loincloth	набедренная повязка
+trousers	брюки
+skirt	длинная юбка
+long	длинный
+short	невысокий
+thong	ремень
+buckler	баклер
+shield	щит
+high boot	сапог
+low boot	ботинок
+chausse	чулок
+sandal	сандалия
+shoe	башмак
+sock	носок
+ballista arrow	стрела баллисты
+altar	алтарь
+bookcase	книжный шкаф
+book binding	переплёт
+bowl	чаша
+cauldron	котёл
+dice	игральные кости
+die	игральная кость
+display case	витрина
+carving fork	разделочная вилка
+helve	черенок
+hive	улей
+honeycomb	соты
+jug	кувшин
+boning knife	разделочный нож
+carving knife	нож для мяса
+meat cleaver	тесак мясника
+slicing knife	нож для нарезки
+ladle	ковш
+pot	горшок
+large	большой
+minecart	вагонетка
+mortar	ступка
+nest box	гнездо
+pedestal	пьедестал
+pestle	пестик
+pouch	сумка
+quire	тетрадь
+scroll	свиток
+scroll rollers	валики для свитков
+stepladder	стремянка
+axe	топор
+wheelbarrow	тачка
+toy axe	игрушечный топорик
+toy boat	игрушечный кораблик
+toy hammer	игрушечный молоток
+mini-forge	мини-кузница
+puzzlebox	головоломка
+corkscrew	винт
+enormous	огромный
+axe blade	лезвие топора
+disc	диск
+large, serrated	большой, зазубренный
+menacing	угрожающий
+spike	кол
+ball	шар
+spiked	шипованный
+battle axe	боевой топор
+great axe	двуручный топор
+training axe	тренировочный топор
+blowgun	духовое ружье
+bow	лук
+crossbow	арбалет
+dagger	кинжал
+flail	цеп
+halberd	алебарда
+war hammer	боевой молот
+mace	булава
+maul	кувалда
+morningstar	моргенштерн
+pick	кирка
+great pick	большая кирка
+scimitar	сабля
+scourge	плеть
+spear	копьё
+training spear	тренировочное копьё
+two-handed sword	двуручный меч
+long sword	длинный меч
+short sword	короткий меч
+training sword	тренировочный меч
+whip	кнут
+adamantine	адамантин
+molten adamantine	расплавленный адамантин
+alabaster	алебастр
+aluminum	алюминий
+molten aluminum	расплавленный алюминий
+alunite	алунит
+andesite	андезит
+anhydrite	ангидрит
+ash glaze	пепельная глазурь
+basalt	базальт
+bauxite	боксит
+billon	биллон
+molten billon	расплавленноый биллон
+bismuth	висмут
+molten bismuth	расплавленный висмут
+bismuthinite	висмутин
+bismuth bronze	висмутовая бронза
+molten bismuth bronze	расплавленная висмутовая бронза
+black bronze	чёрная бронза
+molten black bronze	расплавленная чёрная бронза
+borax	бура
+molten brass	расплавленная латунь
+brimstone	сера
+molten bronze	расплавленная бронза
+calcareous ooze	известковые отложения
+calcite	кальцит
+cassiterite	касситерит
+earthenware	керамика
+porcelain	фарфор
+stoneware	каменные изделия
+chalk	мел
+chert	кремень
+chromite	хромит
+cinnabar	киноварь
+clay	глина
+claystone	каменная глина
+clay loam	глинистый суглинок
+bituminous coal	каменный уголь
+cobaltite	кобальтит
+conglomerate	конгломерат
+molten copper	расплавленная медь
+cryolite	криолит
+dacite	дацит
+diorite	диорит
+dolomite	доломит
+electrum	электрум
+molten electrum	расплавленный электрум
+fire clay	огнеупорная глина
+galena	галенит
+garnierite	гарниерит
+gneiss	гнейс
+gold dust	золотая пыль
+molten gold	расплавленное золото
+granite	гранит
+graphite	графит
+gypsum	гипс
+hematite	красный железняк
+hornblende	роговая обманка
+horn silver	роговое серебро
+ilmenite	ильменит
+molten iron	расплавленное железо
+jet	гагат
+kaolinite	каолинит
+kimberlite	кимберлит
+lead	свинец
+molten lead	расплавленный свинец
+lignite	бурый уголь
+limestone	известняк
+limonite	бурый железняк
+loam	суглинок
+loamy sand	глинистый песок
+magnetite	магнетит
+malachite	малахит
+marble	мрамор
+marcasite	марказит
+mica	слюда
+microcline	микроклин
+milk of lime	известковое молоко
+mudstone	аргиллит
+molten native aluminum	расплавленный самородный алюминий
+native aluminum	самородный алюминий
+molten native copper	расплавленная самородная медь
+native copper	самородная медь
+molten native gold	расплавленное самородное золото
+native gold	самородное золото
+native gold dust	золотая самородная пыль
+molten native platinum	расплавленная самородная платина
+native platinum	самородная платина
+molten native silver	расплавленное самородное серебро
+native silver	самородное серебро
+molten nickel	расплавленный никель
+nickel	никель
+molten nickel silver	расплавленный нейзильбер
+nickel silver	нейзильбер
+obsidian	обсидиан
+olivine	оливин
+orpiment	аурипигмент
+orthoclase	ортоклаз
+peat	торф
+pelagic clay	пелагическая глина
+periclase	периклаз
+petrified wood	окаменелая древесина
+fine pewter	чистый пьютер
+molten fine pewter	расплавленный чистый пьютер
+lay pewter	мирской пьютер
+molten lay pewter	расплавленный мирской пьютер
+molten trifle pewter	расплавленный простой пьютер
+trifle pewter	простой пьютер
+phyllite	филит
+molten pig iron	расплавленный чугун
+pig iron	чугун
+pitchblende	уранинит
+gypsum plaster	гипс
+molten platinum	расплавленная платина
+platinum	платина
+puddingstone	пудинговый конгломерат
+pyrolusite	пиролюзит
+quartzite	кварцит
+quicklime	негашённая известь
+molten raw adamantine	расплавленный необработанный адамантин
+raw adamantine	необработанный адамантин
+realgar	реальгар
+rhyolite	риолит
+rock salt	каменная соль
+molten rose gold	расплавленное розовое золото
+rose gold	розовое золото
+rutile	рутил
+saltpeter	селитра
+sandstone	песчаник
+sandy clay	песчаная глина
+sandy clay loam	песчаный глинистый суглинок
+sandy loam	песчаный суглинок
+black sand	чёрный песок
+red sand	красный песок
+sand	песок
+white sand	белый песок
+yellow sand	жёлтый песок
+satinspar	шелковистый шпат
+schist	аспидный сланец
+selenite	селенит
+serpentine	серпентин
+shale	сланец
+siliceous ooze	кремнезёмные отложения
+silt	ил
+siltstone	алевролит
+silty clay	илистая глина
+silty clay loam	илистый глинистый суглинок
+silt loam	илистый суглинок
+molten silver	расплавленное серебро
+slade	слейд
+slate	грифельный сланец
+sphalerite	сфалерит
+molten steel	расплавленная сталь
+steel	сталь
+molten sterling silver	расплавленный стерлинг
+sterling silver	стерлинг
+stibnite	стибнит
+sylvite	сильвин
+talc	тальк
+tetrahedrite	тетраэдрит
+molten tin	расплавленное олово
+tin	олово
+tin glaze	оловянная глазурь
+molten zinc	расплавленный цинк
+zinc	цинк
+bone meal	костная мука
+brain	мозг
+bud	бутон
+cartilaginous	хрящевой
+cheese	сыр
+cheesy	сырный
+melted cheese	расплавленный сыр
+melted cheesy	расплавленный сыр
+eggshell	яичная скорлупа
+eggshell powder	молотая яичная скорлупа
+egg white	яичный белок
+egg yolk	яичный желток
+fatty	жир
+grease	смазка
+greasy	жирный
+flower	цветочный
+goo	слизь
+ichor	ихор
+ink	краска
+leaf	листья
+leather	кожа
+metal	металлический
+molten metal	расплавленный металл
+milky	молочный
+mushroom	грибной
+parchment	пергамент
+alcohol	алкоголь
+extract	экстракта
+vegetable oil	растительное масло
+plant powder	растительная мука
+pus	гнойный
+seed	семя
+silk	шёлк
+sinew	сухожилия
+melted soap	расплавленное мыло
+soap	мыло
+soil	почва
+spit	слюна
+spongy	пористый
+stone	камень
+plant	растение
+none	нет
+sweat	потовой
+melted tallow	расплавленный смалец
+tallow	смалец
+tears	слёзы
+fiber	волокна
+melted wax	расплавленный воск
+wax	воск
+bone	кость
+brain tissue	мозговая ткань
+cartilage	хрящ
+cheek whisker	вибриссы на щеке
+chin whisker	вибрисса на подбородке
+chitin	хитин
+eyebrow	бровь
+eyelash	ресница
+eye tissue	глазная ткань
+fat	жирный
+feather	перьевой
+flames	пламя
+gizzard tissue	ткани мышечного желудка
+gut	кишки
+hair	волосы
+heart tissue	сердечная ткань
+hoof	копыта
+kidney tissue	почечная ткань
+liver tissue	ткань печени
+lung tissue	лёгочная ткань
+moustache	усы
+muscle	мышечный
+nail	ногти
+nervous tissue	нервная ткань
+pancreatic tissue	ткани поджелудочной железы
+scale	чешуйчатый
+shell	панцирь
+sideburns	бакенбарды
+spleen tissue	ткани селезёнки
+stomach tissue	желудочная ткань
+talon	большой коготь
+tooth	зуб
+n/a	Н/Д
+slime	слизь
+fruit	плоды
+milk	молоко
+horn	рог
+abaca flower	цветок абака
+abaca leaf	лист абака
+abaca seed	семя абака
+abaca tree	дерево абака
+acacia	акация
+acacia bark dye	краска из коры акации
+acacia flower	цветок акации
+acacia leaf	лист акации
+acacia seed	семя акации
+acacia seed pod	стручок акации
+alder	ольха
+alder bark dye	краска из коры ольхи
+alder cone	шишка ольхи
+alder cone dye	краска из шишек ольхи
+alder leaf	лист ольхи
+alder pollen catkin	пыльцевая серёжка ольхи
+alder seed catkin	семенная серёжка ольхи
+alfalfa	люцерна
+alfalfa flower cluster	соцветие люцерны
+alfalfa leaf	лист люцерны
+alfalfa seed	семя люцерны
+almond	миндаль
+almond flower	цветок миндального дерева
+almond leaf	лист миндального дерева
+almond shell dye	краска из скорлупы миндаля
+almond tree	миндальное дерево
+almond wood	миндальное дерево
+apple	яблоко
+apple bark dye	краска из коры яблони
+apple cider	яблочный сидр
+apple flower	цветок яблони
+apple leaf	лист яблони
+apple leaf dye	краска из листьев яблони
+apple seed	семя яблони
+apple tree	яблоня
+apple wood	древесина яблони
+apricot	абрикос
+apricot bark dye	краска из коры абрикоса
+apricot flower	цветок абрикоса
+apricot leaf	лист абрикосового дерева
+apricot pit	косточка абрикоса
+apricot tree	абрикосовое дерево
+apricot wine	абрикосовое вино
+apricot wood	абрикосовое дерево
+artichoke	артишок
+artichoke flower	цветок артишока
+artichoke heart	сердцевина артишока
+artichoke leaf	лист артишока
+artichoke seed	семя артишока
+artichoke wine	артишоковое вино
+ash	зола
+ash bark dye	краска из коры ясеня
+ash flower	цветок ясеня
+ash leaf	лист ясеня
+ash samara	крылатка ясеня
+ashen	ясень
+asparagus	спаржа
+asparagus berry	ягода спаржи
+asparagus flower	цветок спаржи
+asparagus leaf	лист спаржи
+asparagus seed	семя спаржи
+avocado	плод авокадо
+avocado flower	цветок авокадо
+avocado leaf	лист авокадо
+avocado pit	косточка авокадо
+avocado skin dye	краска из кожуры авокадо
+avocado tree	дерево авокадо
+avocado wood	древесина авокадо
+baby toes succulent	фенестрария
+baby toes succulent bud	бутон фенестрарии
+baby toes succulent flower	цветок фенестрарии
+bambara groundnut	бамбарский земляной орех
+bambara groundnut flower	цветок бамбарского земляного ореха
+bambara groundnut leaf	лист бамбарского земляного ореха
+bambara groundnut plant	бамбарский земляной орех
+bambara groundnut pod	стручок бамбарского земляного ореха
+banana	банан
+banana beer	банановое пиво
+banana flower	цветок банана
+banana leaf	лист банана
+banana leaf dye	краска из листьев банана
+banana peel dye	краска из кожуры банана
+banana seed	семя банана
+banana tree	банановое дерево
+barley	ячмень
+barley flour	ячменная мука
+barley leaf	лист ячменя
+barley seed	семя ячменя
+barley wine	ячменное вино
+bayberry	восковница
+bayberry dye	краска из ягод восковницы
+bayberry leaf	лист восковницы
+bayberry leaf dye	краска из листьев восковницы
+bayberry pollen catkin	пыльцевая серёжка восковницы
+bayberry seed	семя восковницы
+bayberry seed catkin	серёжка восковницы с семенами
+bayberry tree	восковница
+bayberry wine	вино из плодов восковницы
+bayberry wood	древесина восковницы
+beet flower spike	цветонос свеклы
+beet leaf	ботва свеклы
+beet plant	свекла
+beet seed	семя свеклы
+beetroot wine	свекольный самогон
+fisher berry	рыбацкая ягода
+fisher berry seed	семя рыбацкой ягоды
+fisher berry wine	вино из рыбацкой ягоды
+prickle berry	колючая ягода
+prickle berry seed	семя колючей ягоды
+prickle berry wine	вино из колючих ягод
+strawberry	клубника
+strawberry plant	клубника
+strawberry seed	семя клубники
+strawberry wine	клубничный ликёр
+sun berry	солнечная ягода
+sun berry seed	семя солнечной ягоды
+sunshine	солнечный свет
+bilberry	черника
+bilberry bush	куст черники
+bilberry dye	краска из черники
+bilberry flower	цветок черники
+bilberry leaf	лист черники
+bilberry seed	семя черники
+bilberry wine	черничный ликёр
+birch	древесина берёзы
+birch bark dye	краска из коры берёзы
+birch leaf	лист березы
+birch pollen catkin	берёзовая серёжка с пыльцой
+birch seed catkin	берёзовая серёжка с семенами
+birchen	берёза
+bitter melon	горькая дыня
+bitter melon flower	цветок горькой дыни
+bitter melon leaf	лист горькой дыни
+bitter melon seed	семя горькой дыни
+bitter melon vine	побег горькой дыни
+bitter orange	померанец
+bitter orange flower	цветок померанца
+bitter orange leaf	лист померанца
+bitter orange seed	семя померанца
+bitter orange tree	дерево померанца
+bitter orange wood	древесина померанца
+bitter vetch	горький горошек
+bitter vetch flower	цветок горького горошка
+bitter vetch leaf	лист горького горошка
+bitter vetch pod	стручок горького горошка
+bitter vetch seed	семя горького горошка
+blackberry	ежевика
+blackberry bush	куст ежевики
+blackberry dye	краска из ежевики
+blackberry flower	цветок ежевики
+blackberry leaf	лист ежевики
+blackberry seed	семя ежевики
+blackberry wine	ежевичное вино
+black-cap	черношляпник
+blood amaranth	темный амарант
+blood amaranth beer	пиво из амаранта темного
+blood amaranth flour	мука из амаранта темного
+blood amaranth inflorescence	соцветие амаранта тёмного
+blood amaranth leaf	лист амаранта темного
+blood amaranth seed	семя амаранта темного
+blood thorn	кровошипник
+blueberry	голубика
+blueberry bush	куст голубики
+blueberry dye	краска из голубики
+blueberry flower	цветок голубики
+blueberry leaf	лист голубики
+blueberry seed	семя голубики
+blueberry wine	вино из голубики
+broad bean	боб
+broad bean flower	цветок бобов
+broad bean leaf	лист бобов
+broad bean plant	бобы
+broad bean pod	стручок бобов
+bubble bulb	пузырьковые луковицы
+buckwheat	гречиха
+buckwheat beer	гречневое пиво
+buckwheat flour	гречневая мука
+buckwheat flower	цветок гречихи
+buckwheat leaf	лист гречихи
+buckwheat seed	семя гречихи
+gnomeblight	гномья отрава
+kobold bulb	кобольдова луковица
+melted rock nut soap	расплавленное каменноореховое масло
+quarry bush	овражника
+quarry bush leaf	лист овражника
+rock nut	каменный орех
+rock nut oil	каменноореховое масло
+rock nut paste	каменноореховая паста
+rock nut press cake	каменноореховый жмых
+rock nut soap	каменноореховое масло
+cabbage	капуста
+cabbage flower spike	цветонос капусты
+cabbage leaf	лист капусты
+cabbage leaf dye	краска из листьев капусты
+cabbage seed	семя капусты
+cacao bean	какао боб
+cacao flower	цветок какао
+cacao leaf	лист какао
+cacao pod	стручок какао
+cacao tree	какао дерево
+cacao wood	какао дерево
+candlenut	лумбанг
+candlenut flower	цветок лумбанга
+candlenut leaf	лист лумбанга
+caper	каперс
+caper berry	каперсовая ягода
+caper bush	каперсник
+caper flower	цветок каперсника
+caper leaf	лист каперсника
+caper seed	каперсовое семя
+carambola	карамбола
+carambola flower	цветок карамболы
+carambola leaf	лист карамболы
+carambola seed	семя карамболы
+carambola tree	дерево карамболы
+carambola wine	вино из карамболы
+carambola wood	древесина карамболы
+cashew	орех кешью
+cashew apple	плод кешью
+cashew flower	цветок кешью
+cashew leaf	лист кешью
+cashew tree	дерево кешью
+cashew wood	древесина кешью
+cassava	маниока
+cassava beer	маниоковое пиво
+cassava flower	цветок маниоки
+cassava leaf	лист маниоки
+cassava seed	семя маниоки
+cattail	рогоз
+cedar	кедр
+cedar pollen cone	кедровая пыльцевая шишка
+cedar scale-leaf	хвоя кедра
+cedar seed cone	кедровая шишка
+celery	сельдерей
+celery leaf	лист сельдерея
+celery seed	семя сельдерея
+celery umbel	зонтичное соцветие сельдерея
+cherry	вишня
+cherry bark dye	краска из коры вишни
+cherry flower	цветок вишни
+cherry leaf	лист вишни
+cherry leaf dye	краска из листьев вишни
+cherry pit	косточка вишни
+cherry tree	вишня
+cherry wine	вишнёвая наливка
+cherry wood	древесина вишни
+chestnut bark dye	краска из коры каштана
+chestnut burr	колючка каштана
+chestnut hull dye	краска из скорлупы каштана
+chestnut leaf	лист каштана
+chestnut leaf dye	краска из листьев каштана
+chestnut pollen catkin	пыльцевая серёжка каштана
+chestnut seed catkin	семенная коробочка каштана
+chickpea	нут
+chickpea flower	цветок нута
+chickpea leaf	лист нута
+chickpea plant	нут
+chickpea pod	стручок нута
+chicory	цикорий
+chicory flower	цветок цикория
+chicory leaf	лист цикория
+chicory seed	семя цикория
+citron	плод цитрона
+citron flower	цветок цитрона
+citron leaf	лист цитрона
+citron seed	семя цитрона
+citron tree	дерево цитрона
+citron wood	древесина цитрона
+cloudberry	морошка
+cloudberry bud	бутон морошки
+cloudberry flower	цветок морошки
+coffee bean	кофейный боб
+coffee bean dye	краска из зёрен кофе
+coffee cherry	кофейная ягода
+coffee flower cluster	соцветие кофейного дерева
+coffee leaf	лист кофейного дерева
+coffee tree	кофейное дерево
+coffee wood	кофейное дерево
+common reed	тростник
+cotton	хлопок
+cotton flower	цветок хлопка
+cotton leaf	лист хлопчатника
+cotton paper	хлопковая бумага
+cotton plant	хлопчатник
+cotton seed	хлопковое семя
+cotton seed paste	хлопковая паста
+cotton seed press cake	хлопковый жмых
+cotton slurry	хлопковая бумажная масса
+cottonseed oil	хлопковое масло
+cottonseed oil soap	мыло из хлопкового масла
+melted cottonseed oil soap	жидкое мыло из хлопкового масла
+cottongrass bud	бутон пушицы
+cottongrass tuft	цветок пушицы
+cowpea	коровий горох
+cowpea flower	цветок коровьего гороха
+cowpea leaf	лист коровьего гороха
+cowpea plant	коровий горох
+cowpea pod	стручок коровьего гороха
+cranberry	клюква
+cranberry dye	краска из клюквы
+cranberry flower	цветок клюквы
+cranberry leaf	лист клюквы
+cranberry seed	семя клюквы
+cranberry vine	клюква
+cranberry wine	наливка из клюквы
+cucumber	огурец
+cucumber flower	цветок огурца
+cucumber leaf	огуречный лист
+cucumber seed	семя огурца
+cucumber vine	огуречный
+custard-apple	плод сахарного яблока
+custard-apple cider	сидр из плодов сахарного яблока
+custard-apple flower	цветок сахарного яблока
+custard-apple leaf	лист сахарного яблока
+custard-apple seed	семя сахарного яблока
+custard-apple tree	дерево сахарного яблока
+custard-apple wood	древесина сахарного яблока
+date	финик
+date palm	финиковая пальма
+date palm flower stalk	соцветие финиковой пальмы
+date palm frond blade	лист финиковой пальмы
+date palm seed	семя финиковой пальмы
+date palm wood	древесина финиковой пальмы
+date wine	финиковое вино
+desert lime	пустынный лайм
+desert lime flower	цветок пустынного лайма
+desert lime leaf	лист пустынного лайма
+desert lime seed	семя пустынного лайма
+desert lime tree	пустынный лайм
+desert lime wood	древесина пустынного лайма
+durian	плод дуриана
+durian flower	цветок дуриана
+durian leaf	лист дуриана
+durian seed	семя дуриана
+durian tree	дерево дуриана
+durian wine	дуриановая бормотуха
+durian wood	древесина дуриана
+eggplant dye	баклажановая краска
+eggplant flower	цветок баклажана
+eggplant leaf	лист баклажана
+eggplant seed	семя баклажана
+elephant-head amaranth	амарант слоноголовый
+elephant-head amaranth inflorescence	соцветие амаранта слоноголового
+elephant-head amaranth leaf	лист амаранта слоноголового
+elephant-head amaranth seed	семя амаранта слоноголового
+staring eyeball	пристальные глазки
+feather tree	перьевое дерево
+feather tree down	пух перьевого дерева
+feather tree egg	яйцо перьевого дерева
+feather wood	перьевое дерево
+finger lime	пальчиковый лайм
+finger lime flower	цветок пальчикового лайма
+finger lime leaf	лист пальчикового лайма
+finger lime seed	семя пальчикового лайма
+finger lime tree	пальчиковый лайм
+finger lime wood	древесина пальчикового лайма
+finger millet	дагусса
+finger millet beer	дагуссовое пиво
+finger millet flour	дагуссовая мука
+finger millet leaf	лист дагуссы
+finger millet plant	дагусса
+flax flour	льняная мука
+flax flower	цветок льна
+flax leaf	листик льна
+flax plant	лён
+flax seed	семя льна
+flax seed paste	льняная паста
+flax seed press cake	льняной жмых
+linen	лён
+linen paper	льняная бумага
+linen slurry	льняная бумажная масса
+linseed oil	льняное масло
+linseed oil soap	мыло из льняного масла
+melted linseed oil soap	жидкое мыло из льняного масла
+floor fungus	напольный грибок
+fonio	фонио
+fonio beer	пиво из фонио
+fonio flour	мука из фонио
+fonio leaf	лист фонио
+fonio plant	фонио
+foxtail millet	семя могара
+foxtail millet beer	могаровое пиво
+foxtail millet flour	могаровая мука
+foxtail millet leaf	лист могара
+foxtail millet plant	могар
+fungiwood	древогриб
+garden cress	кресс-салат
+garden cress leaf	лист кресс-салата
+garden cress raceme	соцветие кресс-салата
+garden cress seed	семя кресс-салата
+garlic bulb	луковица чеснока
+garlic flower	цветок чеснока
+garlic leaf	лист чеснока
+garlic plant	чеснок
+garlic seed	семя чеснока
+ginkgo leaf	лист гинкго
+ginkgo leaf dye	краска из листьев гинкго
+ginkgo pollen catkin	пыльцевая серёжка гинкго
+ginkgo seed	семя гинкго
+ginkgo tree	дерево гинкго
+ginkgo wood	древесина гинкго
+glumprong	глампронг
+goblin-cap	гоблошляпник
+grape	гроздь винограда
+grape dye	краска из винограда
+grape inflorescence	виноградное соцветие
+grape leaf	виноградный лист
+grape seed	виноградная косточка
+grape vine	виноградная лоза
+Longland beer	длинноземное пиво
+Longland flour	длинноземная мука
+Longland grass	длинноземная трава
+Longland grass seed	семя длинноземной травы
+dwarven ale	дварфийский эль
+pig tail	свинохвост
+pig tail paper	бумага из свинохвоста
+pig tail seed	семя свинохвоста
+pig tail slurry	бумажная масса из свинохвоста
+cave wheat	пещерная пшеница
+cave wheat seed	зерно пещерной пшеницы
+dwarven beer	дварфийское пиво
+dwarven wheat flour	дварфийская пшеничная мука
+guava	плод гуайявы
+guava bark dye	краска из коры гуавы
+guava flower	цветок гуайявы
+guava leaf	лист гуайявы
+guava leaf dye	краска из листьев гуавы
+guava seed	семя гуайявы
+guava tree	дерево гуайявы
+guava wine	гуайявовая наливка
+guava wood	древесина гуайявы
+hard wheat	твердая пшеница
+hard wheat beer	пиво из твердой пшеницы
+hard wheat flour	мука из твердой пшеницы
+hard wheat leaf	лист твердой пшеницы
+hard wheat seed	семя твердой пшеницы
+hazel bark dye	краска из коры лещины
+hazel leaf	лист орешника
+hazel leaf dye	краска из листьев лещины
+hazel nut	лесной орех
+hazel pollen catkin	пыльцевая серёжка орешника
+hazel tree	орешник
+hazel wood	древесина орешника
+hemp	конопля
+hemp flour	конопляная мука
+hemp leaf	лист конопли
+hemp paper	конопляная бумага
+hemp plant	конопля
+hemp seed	семя конопли
+hemp seed paste	конопляная паста
+hemp seed press cake	конопляный жмых
+hemp slurry	конопляная бумажная масса
+hempseed oil	конопляное масло
+hempseed oil soap	мыло из конопляного масла
+melted hempseed oil soap	расплавленное мыло из конопляного масла
+golden salve	золотая мазь
+valley herb	долинная трава
+highwood	вышедрево
+highwood flower	цветок вышедрева
+highwood leaf	лист вышедрева
+horned melon	рогатая дыня
+horned melon flower	цветок рогатой дыни
+horned melon leaf	лист рогатой дыни
+horned melon seed	семя рогатой дыни
+horned melon vine	побег рогатой дыни
+jute	джут
+jute flower	джутовый цветок
+jute leaf	джутовый лист
+jute paper	джутовая бумага
+jute plant	джут
+jute seed	джутовое семя
+jute slurry	джутовая бумажная масса
+kaniwa	канигуа
+kaniwa beer	канигуанское пиво
+kaniwa flour	канигуанская мука
+kaniwa flower	цветок канигуа
+kaniwa leaf	лист канигуа
+kaniwa seed	семя канигуа
+kapok	хлопковое дерево
+kapok flower	цветок хлопкового дерева
+kapok fruit	плод хлопкового дерева
+kapok leaf	лист хлопкового дерева
+kenaf	гибискус
+kenaf flower	цветок гибискуса
+kenaf leaf	лист гибискуса
+kenaf paper	бумага из гибискуса
+kenaf plant	гибискус
+kenaf seed	семя гибискуса
+kenaf seed oil	гибискусовое масло
+kenaf seed oil soap	гибискусовое мыло
+kenaf seed paste	паста из семян гибискуса
+kenaf seed press cake	жмых гибискуса
+kenaf slurry	бумажная масса из гибискуса
+melted kenaf seed oil soap	расплавленное гибискусовое мыло
+kumquat	кумкват
+kumquat flower	цветок кумквата
+kumquat leaf	лист кумквата
+kumquat seed	семя кумквата
+kumquat tree	кумкват
+kumquat wood	древесина кумквата
+larch	лиственница
+larch bark dye	краска из коры лиственницы
+larch needle	иголка лиственницы
+larch pollen cone	пыльцевая шишка лиственницы
+larch seed cone	шишка лиственницы
+leek	лук-порей
+leek flower	цветок лука-порея
+leek leaf	лист лука-порея
+leek seed	семя лука-порея
+lentil	чечевица
+lentil flower	цветок чечевицы
+lentil leaf	лист чечевицы
+lentil plant	чечевица
+lentil pod	стручок чечевицы
+lesser yam flower	цветок малого батата
+lesser yam leaf	лист малого батата
+lesser yam plant	малый батат
+lesser yam seed	семя малого батата
+lettuce	салат
+lettuce flower stalk	цветоножка салата
+lettuce leaf	лист салата
+lettuce seed	семя салата
+lime flower	цветок лайма
+lime leaf	лист лаймового дерева
+lime seed	семя лайма
+lime tree	дерево лайма
+lime wood	лаймовое дерево
+long yam flower	цветок большого батата
+long yam leaf	лист большого батата
+long yam plant	большой батат
+long yam seed	семя большого батата
+lychee	плод личи
+lychee flower	цветок дерева личи
+lychee leaf	лист дерева личи
+lychee seed	семя дерева личи
+lychee tree	дерево личи
+lychee wine	вино из плодов личи
+lychee wood	древесина личи
+macadamia leaf	лист макадамия
+macadamia nut	орех макадамия
+macadamia raceme	соцветие дерева макадамия
+macadamia tree	дерево ореха макадамия
+macadamia wood	древесина ореха макадамия
+mahogany bark dye	краска из коры красного дерева
+mahogany flower	цветок красного дерева
+mahogany fruit	плод красного дерева
+mahogany leaf	лист красного дерева
+maize	кукуруза
+maize beer	кукурузное пиво
+maize flour	кукурузная мука
+maize leaf	лист кукурузы
+maize plant	кукуруза
+mango	манго
+mango flower	цветок манго
+mango leaf	лист манго
+mango pit	косточка манго
+mango tree	манговое дерево
+mango wine	манговое вино
+mango wood	манговое дерево
+mangrove	мангр
+mangrove bark dye	краска из коры мангра
+mangrove flower	мангровый цветок
+mangrove fruit	мангровый фрукт
+mangrove leaf	мангровый лист
+mangrove leaf dye	краска из листьев мангра
+maple	клён
+maple bark dye	краска из коры клёна
+maple flower cluster	соцветие клёна
+maple leaf	кленовый лист
+maple samara	крылатка клёна
+marsh thistle	бодяк болотный
+marsh thistle bud	бутон бодяка болотного
+marsh thistle flower	цветок бодяка болотного
+meadowsweet bud	бутон таволги
+meadowsweet flower	цветок таволги
+mountain avens bud	бутон цветка дриады восьмилепестной
+mountain avens flower	цветок дриады восьмилепестной
+mung bean	боб мунг
+mung bean flower	цветок бобов мунг
+mung bean leaf	лист бобов мунг
+mung bean plant	бобы мунг
+mung bean pod	стручок бобов мунг
+dimple cup	ямная чашечка
+dimple cup spawn	спора ямной чашечки
+dimple dye	ямный краситель
+dwarven wine	дварфийское вино
+plump helmet	толстошлемник
+plump helmet spawn	спора толстошлемника
+muskmelon	дыня
+muskmelon flower	цветок дыни
+muskmelon leaf	лист дыни
+muskmelon seed	семя дыни
+muskmelon vine	побег дыни
+nether-cap	нижнешляпник
+acorn	жёлудь
+oak	древесина дуба
+oak bark dye	краска из коры дуба
+oak flower cluster	соцветье дуба
+oak leaf	дубовый лист
+oaken	дубовый
+oat	овёс
+oat flour	овсяная мука
+oat leaf	лист овса
+oat seed	семя овса
+melted olive oil soap	расплавленное оливковое мыло
+olive bark dye	краска из коры оливы
+olive fruit	оливок
+olive leaf	лист оливкового дерева
+olive leaf dye	краска из листьев оливы
+olive oil	оливковое масло
+olive oil soap	оливковое мыло
+olive pit	косточка оливкового дерева
+olive pomace	оливковый жмых
+olive raceme	соцветие оливкового дерева
+olive tree	оливковое дерево
+olive wood	оливковое дерево
+onion	луковица
+onion leaf	луковое перо
+onion plant	репчатый лук
+onion seed	семя лука
+onion skin dye	краска из луковой шелухи
+onion umbel	зонтичное соцветие лука
+orange flower	цветок апельсина
+orange leaf	лист апельсина
+orange seed	семя апельсина
+orange tree	апельсиновое дерево
+orange wood	древесина апельсина
+coconut	кокосовый орех
+coconut palm	кокосовая пальма
+coconut palm frond blade	ветвь кокосовой пальмы
+coconut palm spathe	скорлупа кокосового ореха
+papaya	плод папайи
+papaya flower	цветок папайи
+papaya leaf	лист папайи
+papaya seed	семя папайи
+papaya tree	дерево папайи
+papaya wine	эль из папайи
+papaya wood	древесина папайи
+papyrus	папирус
+papyrus flower cluster	соцветие бумажного тростника
+papyrus leaf	стебель бумажного тростника
+papyrus sedge	бумажный тростник
+papyrus seed	семя бумажного тростника
+paradise nut	райский орех
+paradise nut fruit	плодовая коробочка райского дерева
+paradise nut leaf	лист райского дерева
+paradise nut raceme	гроздь райских орехов
+paradise nut tree	райское дерево
+paradise nut wood	райское дерево
+parsnip leaf	лист пастернака
+parsnip plant	пастернак луговой
+parsnip seed	семя пастернака лугового
+parsnip umbel	зонтик пастернака лугового
+parsnip wine	пастернаковое вино
+passion fruit	маракуйя
+passion fruit flower	цветок маракуйи
+passion fruit leaf	лист маракуйи
+passion fruit seed	семя маракуйи
+passion fruit vine	побег маракуйи
+passion fruit wine	вино из маракуйи
+pea	горошина
+pea flower	цветок гороха
+pea leaf	гороховый лист
+pea plant	стебли гороха
+pea pod	гороховый стручок
+peach bark dye	краска из коры персика
+peach cider	персиковый сидр
+peach flower	цветок персика
+peach leaf	лист персика
+peach pit	косточка персика
+peach tree	персиковое дерево
+peach wood	древесина персика
+peanut	арахис
+peanut flower	цветок арахиса
+peanut leaf	лист арахиса
+peanut plant	арахис
+peanut pod	стручок арахиса
+peanut shell dye	краска из скорлупы арахиса
+pear	груша
+pear bark dye	краска из коры груши
+pear flower	цветок груши
+pear leaf	лист груши
+pear leaf dye	краска из листьев груши
+pear seed	семя груши
+pear tree	груша
+pear wood	древесина груши
+perry	грушевый сидр
+pearl millet	просо
+pearl millet beer	просовое пиво
+pearl millet flour	просовая мука
+pearl millet leaf	лист проса
+pearl millet plant	просо
+pebble plant	литопс
+pebble plant bud	бутон литопса
+pebble plant flower	цветок литопса
+pecan	пекан
+pecan leaf	лист пекана
+pecan pollen catkin	пыльцевая серёжка пекана
+pecan tree	дерево пекан
+pecan wood	древесина ореха пекан
+pendant amaranth	хвостатый амарант
+pendant amaranth beer	пиво из хвостатого амаранта
+pendant amaranth flour	мука из амаранта хвостатого
+pendant amaranth inflorescence	соцветие амаранта хвостатого
+pendant amaranth leaf	лист амаранта хвостатого
+pendant amaranth seed	семя амаранта хвостатого
+pepper	перец
+pepper flower	цветок перца
+pepper leaf	лист перца
+pepper plant	перец
+pepper seed	семя перца
+persimmon	хурма
+persimmon dye	краска из хурмы
+persimmon flower	цветок хурмы
+persimmon leaf	лист хурмы
+persimmon seed	семя хурмы
+persimmon tree	дерево хурмы
+persimmon wine	вино из хурмы
+persimmon wood	древесина хурмы
+pine	сосна
+pine bark dye	краска из коры сосны
+pine needle	сосновая иголка
+pine pollen cone	сосновая пыльцевая шишка
+pine seed cone	сосновая шишка
+pineapple	ананас
+pineapple flower	цветок ананаса
+pineapple leaf	лист ананаса
+pineapple leaf dye	краска из листьев ананаса
+pineapple plant	ананас
+pineapple seed	семя ананаса
+pineapple wine	ананасовое вино
+plum bark dye	краска из коры сливы
+plum flower	цветок сливы
+plum leaf	лист сливы
+plum pit	сливовая косточка
+plum tree	сливовое дерево
+plum wine	сливовое вино
+plum wood	древесина сливы
+dwarven rum	дварфийский ром
+dwarven sugar	дварфийский сахар
+dwarven syrup	дварфийский сироп
+sweet pod	сладкий стручок
+sweet pod seed	семя сладкого стручка
+pomegranate	гранат
+pomegranate bark dye	краска из коры граната
+pomegranate flower	цветок граната
+pomegranate leaf	лист гранатового дерева
+pomegranate leaf dye	краска из листьев граната
+pomegranate rind dye	краска из кожуры граната
+pomegranate seed	семя граната
+pomegranate tree	гранатовое дерево
+pomegranate wine	гранатовое вино
+pomegranate wood	гранатовое дерево
+pomelo	помело
+pomelo flower	цветок помело
+pomelo leaf	лист помело
+pomelo seed	семя помело
+pomelo tree	дерево помело
+pomelo wood	древесина помело
+potato flower	цветок картофеля
+potato leaf	лист картофеля
+potato plant	картофель
+potato seed	семя картофеля
+potato skin dye	краска из кожуры картофеля
+potato wine	картофельный самогон
+purple amaranth	пурпурный амарант
+purple amaranth beer	пиво из амаранта пурпурного
+purple amaranth flour	мука из амаранта пурпурного
+purple amaranth inflorescence	соцветие амаранта пурпурного
+purple amaranth leaf	лист амаранта пурпурного
+purple amaranth seed	семя амаранта пурпурного
+purple yam flower	цветок пурпурного батата
+purple yam leaf	лист пурпурного батата
+purple yam plant	пурпурный батат
+purple yam seed	семя пурпурного батата
+quinoa	лебеда
+quinoa beer	пиво из лебеды
+quinoa flour	мука из лебеды
+quinoa flower	цветок лебеды
+quinoa leaf	лист лебеды
+quinoa seed	семя лебеды
+radish dye	краска из редиса
+radish leaf	лист редиса
+radish plant	редис
+radish raceme	соцветие редиса
+radish seed	семя редиса
+radish wine	редисовое вино
+rambutan	ягода рамбутана
+rambutan flower	соцветие рамбутана
+rambutan leaf	лист рамбутана
+rambutan seed	семя рамбутана
+rambutan tree	дерево рамбутана
+rambutan wine	рамбутановая брага
+rambutan wood	древесина рамбутана
+ramie	рами
+ramie leaf	лист рами
+ramie paper	бумага из рами
+ramie plant	рами
+ramie seed	семя рами
+ramie slurry	бумажная масса из рами
+raspberry	малина
+raspberry bush	куст малины
+raspberry dye	краска из малины
+raspberry flower	цветок малины
+raspberry leaf	лист малины
+raspberry seed	семя малины
+raspberry wine	малиновое вино
+red bean	красная фасоль
+red bean flower	цветок красной фасоли
+red bean leaf	лист красной фасоли
+red bean pod	стручок красной фасоли
+red bean vine	побег красной фасоли
+red spinach	красный шпинат
+red spinach inflorescence	соцветие красного шпината
+red spinach leaf	лист красного шпината
+red spinach leaf dye	краска из листьев красного шпината
+red spinach seed	семя красного шпината
+river spirits	речной спирт
+rope reed	верёвочный тростник
+rope reed paper	бумага из верёвочного тросника
+rope reed seed	семя верёвочного тростника
+rope reed slurry	бумажная масса из верёвочного тросника
+rhubarb	ревень
+rhubarb inflorescence	соцветие ревеня
+rhubarb leaf	лист ревеня
+rhubarb leaf dye	краска из листьев ревеня
+rhubarb seed	семя ревеня
+rice	рис
+rice beer	рисовая водка
+rice flour	рисовая мука
+rice husk dye	краска из рисовой шелухи
+rice leaf	лист риса
+rice plant	рис
+hide root	корень скрытника
+hide root seed	семя корня скрытника
+redroot dye	краснокоренной краситель
+muck root	навозный корень
+muck root seed	семя навозного корня
+swamp whiskey	болотный виски
+round lime	круглый лайм
+round lime flower	цветок круглого лайма
+round lime leaf	лист круглого лайма
+round lime seed	семя круглого лайма
+round lime tree	круглый лайм
+round lime wood	древесина круглого лайма
+rubber leaf	лист гевеи
+rubber tree	гевея
+rubber wood	гевея
+rush	циперус
+rush bud	бутон циперуса
+rush flower	цветок циперуса
+rye	рожь
+rye beer	ржаное пиво
+rye flour	ржаная мука
+rye leaf	лист ржи
+rye seed	семя ржи
+saguaro	цереус
+saguaro flower	цветок цереуса
+saguaro fruit	фрукт цереуса
+saguaro rib	ребро цереуса
+saguaro rib wood	древесина ребра цереуса
+sand pear	яблочная груша
+sand pear cider	сидр из яблочной груши
+sand pear flower	цветок яблочной груши
+sand pear leaf	лист яблочной груши
+sand pear seed	семя яблочной груши
+sand pear tree	яблочная груша
+sand pear wood	древесина яблочной груши
+single-grain wheat	пшеница однозернянка
+single-grain wheat beer	пиво из пшеницы однозернянки
+single-grain wheat flour	мука из пшеницы однозернянки
+single-grain wheat leaf	лист пшеницы однозернянки
+single-grain wheat seed	семя пшеницы однозернянки
+gutter cruor	канавный тромб
+sliver barb	щепковая колючка
+sliver barb seed	семя щепковой колючки
+sliver dye	щепковый краситель
+soft wheat	мягкая пшеница
+soft wheat beer	пиво из мягкой пшеницы
+soft wheat flour	мука из мягкой пшеницы
+soft wheat leaf	лист мягкой пшеницы
+soft wheat seed	семя мягкой пшеницы
+sorghum	сорго
+sorghum beer	сорговое пиво
+sorghum flour	сорговая мука
+sorghum flower cluster	соцветие сорго
+sorghum leaf	лист сорго
+sorghum leaf dye	краска из листьев сорго
+sorghum seed	зерно сорго
+soybean	соевый боб
+soybean flower	цветок сои
+soybean leaf	лист сои
+soybean plant	соя
+soybean pod	стручок сои
+spelt	полба
+spelt beer	полбенное пиво
+spelt flour	полбенная мука
+spelt leaf	лист полбы
+spelt seed	семя полбы
+spinach	шпинат
+spinach flower	цветок шпината
+spinach leaf	лист шпината
+spinach leaf dye	краска из листьев шпината
+spinach seed	семя шпината
+spore tree	споровое дерево
+squash	тыква
+squash flower	цветок тыквы
+squash leaf	лист тыквы
+squash seed	семя тыквы
+squash vine	побег тыквы
+string bean	фасоль
+string bean flower	цветок фасоли
+string bean leaf	лист фасоли
+string bean plant	фасоль
+string bean pod	стручок фасоли
+sweet potato flower	цветок сладкого картофеля
+sweet potato leaf	лист сладкого картофеля
+sweet potato plant	сладкий картофель
+sweet potato seed	семя сладкого картофеля
+sweet potato skin dye	краска из кожуры батата
+sweet potato wine	вино из сладкого картофеля
+taro	таро
+taro flower	цветок таро
+taro leaf	лист таро
+taro seed	семя таро
+tea flower	цветок чайного дерева
+tea leaf	чайный лист
+tea leaf dye	краска из листьев чая
+tea seed	семечко чайного дерева
+tea tree	чайное дерево
+tea tree capsule	коробочка чайного дерева
+tea wood	древесина чайного дерева
+teff	семя метлички
+teff beer	метличное пиво
+teff flour	метличная мука
+teff leaf	лист метлички
+teff plant	метличка
+tomatillo	физалис
+tomatillo flower	цветок физалиса
+tomatillo leaf	лист физалиса
+tomatillo plant	физалис
+tomatillo seed	семя физалиса
+tomatillo wine	вино из физалиса
+tomato	помидор
+tomato flower	цветок помидора
+tomato leaf	лист помидора
+tomato plant	томат
+tomato seed	семя помидора
+tomato skin dye	краска из кожуры помидоров
+tomato wine	томатное вино
+tower-cap	башнегриб
+bloated tuber	вздутый клубень
+bloated tuber seed	семя вздутого клубня
+tuber beer	клубневое пиво
+tunnel tube	туннельная трубка
+turnip flower	цветок турнепса
+turnip leaf	лист турнепса
+turnip plant	турнепс
+turnip seed	семя турнепса
+turnip skin dye	краска из кожуры репы
+turnip wine	турнепсовое вино
+two-grain wheat	пшеница двузернянка
+two-grain wheat beer	пиво из пшеницы двузернянки
+two-grain wheat flour	мука из пшеницы двузернянки
+two-grain wheat leaf	лист пшеницы двузернянки
+two-grain wheat seed	семя пшеницы двузернянки
+urad bean	урд
+urad bean flower	цветок урда
+urad bean leaf	лист урда
+urad bean plant	урда
+urad bean pod	стручок урда
+whip vine	флагеллария
+whip vine flour	мука из флагелларии
+whip vine seed	семя флагелларии
+whip wine	самогон из флагелларии
+walnut	грецкий орех
+walnut flower cluster	соцветие грецкого ореха
+walnut leaf	лист грецкого ореха
+walnut pollen catkin	серёжка грецкого ореха
+walnut tree	дерево грецкого ореха
+walnut wood	древесина ореха
+watermelon	арбуз
+watermelon dye	краска из арбуза
+watermelon flower	цветок арбуза
+watermelon leaf	лист арбуза
+watermelon seed	семя арбуза
+watermelon vine	побег арбуза
+blade weed	остролистник
+blade weed seed	семя остролистника
+emerald dye	изумрудный краситель
+rat weed	крысиный сорняк
+rat weed seed	семя крысиного сорняка
+sewer brew	сточное варево
+white millet	пшено
+white millet beer	пшённое пиво
+white millet flour	пшённая мука
+white millet leaf	лист пшена
+white millet plant	пшено
+white yam flower	цветок белого батата
+white yam leaf	лист белого батата
+white yam plant	белый батат
+white yam seed	семя белого батата
+carrot dye	краска из моркови
+carrot leaf	морковная ботва
+carrot seed	морковное семечко
+carrot umbel	соцветие моркови
+carrot wine	морковный шнапс
+wild carrot plant	дикая морковь
+willow	ивовый
+willow bark dye	краска из коры ивы
+willow fruit	плод ивы
+willow leaf	ивовый лист
+willow leaf dye	краска из листьев ивы
+willow pollen catkin	серёжка с пыльцой ивы
+willow seed catkin	сережка с семенами ивы
+winter melon	восковая тыква
+winter melon flower	цветок восковой тыквы
+winter melon leaf	лист восковой тыквы
+winter melon seed	семя восковой тыквы
+winter melon vine	побег восковой тыквы
+wormy tendril	червеусики
+wine	вино
+acolyte	служитель
+baron	барон
+baroness	баронесса
+bookkeeper	счетовод
+broker	брокер
+captain	капитан
+captain of the guard	капитан стражи
+captains of the guard	капитаны стражи
+champion	чемпион
+chief medical dwarf	главврач
+count	граф
+countess	графиня
+diplomat	дипломат
+druid	друид
+duchess	герцогиня
+duke	герцог
+dungeon master	хозяин подземелья
+expedition leader	лидер экспедиции
+administrator	администратор
+general	генерал
+princess	принцесса
+hammerer	молотобоец
+lieutenant	поручик
+manager	менеджер
+mayor	мэр
+messenger	вестник
+militia captain	капитан ополчения
+militia commander	командир ополчения
+king	король
+monarch	монарх
+queen	королева
+outpost liaison	представитель поселения
+ranger captain	капитан егерей
+sheriff	шериф
+snout	рыло
+warning hisses	предупреждающее шипение
+vicious bites	жестокий укус
+resemblance to a miniature llama	сходство с миниатюрной ламой
+dewlaps	кожные складки на шее
+propensity to dig	пристрастие к копанию
+thick, bony armor plates	толстую костяную броню
+gills	жабры
+interesting fingers	интересные пальцы
+striped faces	полосатые морды
+underground communities	подземные городища
+stinging tail	жалящий хвост
+pincers	клешни
+haunting cries	тревожные крики
+chatters and clicks	стрекот и щелчки
+hunched backs	сгорбившиеся спины
+large beaks	большие клювы
+large floppy ears	большие вислые уши
+dams	плотины
+tree-felling habits	привычку валить деревья
+protective shells	защитный панцирь
+large wings	большие крылья
+coloration	окраску
+twittering groups	щебечущие стаи
+striking red face	удивительные красные головы
+casques	шлемы
+clucking	кудахтанье
+scratching	рытьё лапами
+intelligence	сообразительность
+quacks	кряканье
+high soaring	умение парить на высоте
+inquisitive nature	пытливую натуру
+size	размер
+ability to dive through the air	способность нырять сквозь воздух
+formation flying	полёт клином
+raucous calls	хриплые крики
+great bills	крупный клюв
+booming calls	зычные крики
+flightlessness	неспособность летать
+longevity	долголетие
+curiosity	любопытство
+hunting prowess	охотничье мастерство
+long beaks	длинные клювы
+great size	огромный размер
+haunting call	тревожный крик
+bright coloration	яркую расцветку
+playful personalities	игривые повадки
+loving nature	страстную натуру
+fondness of shiny objects	любовь к блестящим предметам
+fishing ability	умение ловить рыбу
+long necks	длинные шеи
+giant eggs	большие яйца
+piercing yellow eyes	пронзительные жёлтые глаза
+ear tufts	кисточки на ушах
+yellow eyes	жёлтые глаза
+ability to speak	способность говорить
+social nature	общительную натуру
+enormous fan tails	огромные веерные хвосты
+waddling gait	переваливающуюся походку
+way of flying through the water	способность летать в воде
+large size	большой размер
+enormous size	огромный размер
+small size	небольшой размер
+colorful beaks	цветные клювы
+awe-inspiring size	внушающий благоговение размер
+dedication to their young	забота о птенцах
+long bills	длинные узкие клювы
+long legs	длинные ноги
+gobble	кулдыканье
+snood	бородку
+wattle	бородки
+patience	терпение
+intricate songs	заливистое пение
+aggression	агрессию
+deadly bite	смертельный укус
+goat heads	козлиные головы
+goat legs	козлиные копыта
+rotten eye sockets	разлагающиеся глазницы
+drooping ears	вислые уши
+echoing howls	гулкий вой
+glowing red eyes	горящие красные глаза
+icicle teeth	зубы-сосульки
+pointy ears	острые уши
+translucent skin	полупрозрачную кожу
+gruesomeness	отвратительный внешний вид
+short tails	короткие хвосты
+freakish insect heads	уродливые насекомьи головы
+woolly appearance	мохнатый облик
+frontal appendages	передние конечности
+extra eyes	лишние глаза
+lobopods	лобоподы
+grasping proboscis	хватательный хоботок
+hump	горб
+enormous rodentness	огромные передние зубы
+graceful swimming	грациозное плаванье
+resonant barking	звучный лай
+beyond enormous rodentness	запредельно большие для грызуна размеры
+swinging antics	акробатические выходки
+disturbing size	пугающий размер
+slithering	скользящие движения
+jawed proboscis	Челюстной хоботок
+aloofness	своенравность
+bright orange color	ярко-оранжевый цвет
+impressive teeth	впечатляющие зубы
+large eyes	большие глаза
+graceful drifting	грациозный дрейф
+adorable call	прелестный визг
+three toes	три пальца на ногах
+backward-curving tusks	загнутые назад бивни
+terrifying beaks	устрашающие клювы
+hairy heads	волосатые головы
+forked horns	раздвоенные рога
+long tongues	длинные языки
+small trunk	маленький хобот
+shovel-like lower tusks	лопатообразные нижние бивни
+gigantic eye teeth	гигантские клыки
+spots	пятна
+eyes	глаза
+terrifying features	ужасающий внешний вид
+antics	выходки
+height	высоту
+attractive scale patterns	красивые узоры на коже
+haunting moos	протяжное мычание
+howling	вой
+sideways walk	хождение боком
+unnerving stare	деморализующий взгляд
+freakish wriggling	уродливые изгибы
+tail club	булаву на хвосте
+armored carapace	бронированный панцирь
+eye horns	рога над глазами
+thumb spikes	шипы на больших пальцах
+single claws	одиночные когти
+flippers	ласты
+beaks	клювы
+parenting	заботу о потомстве
+dome	выпуклый череп
+crest	гребень
+wingspan	размах крыльев
+wings	крылья
+sail	парус
+three horns	три рога
+jaws	челюсти
+tiny arms	крошечные передние лапы
+scything claws	серповидные когти
+nervous energy	крепость нервов
+distinctive pupils	характерные зрачки
+ability to change color	способность менять цвет
+single eye	единственный глаз
+grace	грацию
+broad heads	широкие головы
+tilted walk	наклонную походку
+affinity for land	тягу к суше
+loyalty	верность
+terrible majesty	ужасающее величие
+faceted eyes	фасеточные глаза
+lustrous manes	лоснящиеся гривы
+manes	гривы
+egg-laying	откладывание яиц
+licks of fire	языки пламени
+rockiness	монументальность
+stern appearance	суровый облик
+flowing movement	текучесть
+peculiar smell	специфический запах
+aggressive sparring	агрессивные бои
+amazing trunks	удивительные хоботы
+calves' spirited antics	смешные выходки детёнышей
+flappy ears	большие хлопающие уши
+great weight	огромный вес
+self-awareness	самоосознание
+social behavior	социальное поведение
+tool use	умение пользоваться предметами в качестве инструментов
+trumpeting	трубный голос
+uprooting of trees	способность выдёргивать деревья с корнем
+large floppy noses	большой свисающий нос
+elegant horns	элегантные рога
+arguing heads	ссорящиеся головы
+babylike giggles	ребяческое хихиканье
+lacy wings	узорчатые крылья
+enchanting glow	восхитительное свечение
+distinct snout	характерный нос
+protruding mouths	выступающие рты
+fins	плавники
+long bodies	длинные тела
+strange eyes	странные глаза
+long noses	длинные носы
+lips	губы
+ability to tie themselves in knots	умение завязываться в узел
+notched fins	зазубренные плавники
+massive schools	огромные косяки
+rippling fin	волнистый плавник
+suckers	присоски
+gulping	глотание
+silvery bodies	серебристые тела
+wide dorsal fins	широкие спинные плавники
+distinct markings	характерную расцветку
+ability to inflate	способность раздуваться
+shape	форма
+majesty	величие
+back spines	шипы на спине
+unusual shape	необычную форму
+flat bodies	плоские тела
+tail spines	хвостовые шипы
+bony scutes	костяные щитки
+strange fins	странные плавники
+sharp snout	острый нос
+spirit	дух
+finlets	плавнички
+calming roundness	успокаивающую округлость
+warmth	теплоту
+freakish appearance	уродливый внешний вид
+ability to annoy	надоедливость
+deafening buzz	оглушительное жужжание
+cunning	хитрость
+somewhat great size	довольно большой размер
+awesome presence	внушающее трепет присутствие
+big fluffy faces	большие пушистые морды
+large stripes, of course	большие полосы, конечно
+beautiful songs	красивые песни
+white head rings	белые круги на голове
+loud calls	громкие крики
+ability to swing through the trees	способность прыгать по деревьям, раскачиваясь на ветвях
+mask-like facial coloration	маскоподобную лицевую окраску
+pulsating lumpy bodies	пульсирующие бугристые тела
+thirst for blood	жажду крови
+ability to hold liquor	пристрастие к выпивке
+eating habits	привычки в еде
+surefootedness	непоколебимость
+beards	бороды
+long horns	длинные рога
+helpful guidance	любезное указание направления
+impressive tusks	впечатляющие клыки
+stimulating conversation	стимулирующее общение
+chirping	стрекотание
+great leaps	длинные прыжки
+vocalizations	песни
+distinct mating call	характерные брачные песни
+slithering nature	скользкую натуру
+weedy bodies	травяные тела
+puffy cheeks	большие щёки
+fluffy tails	пушистые хвосты
+long ears	длинные уши
+fearsome talons	пугающие когти
+feathery wings	покрытые перьями крылья
+adorable pups	восхитительных детёнышей
+many spines	множество иголок
+impressive heads	впечатляющие головы
+fearlessness	бесстрашие
+ability to organize	организованность
+busy nature	деятельную натуру
+buzzing	жужжание
+strength	сила
+ability to hide in sand	способность прятаться в песок
+stature	стан
+seven heads	семь голов
+coordinated hunting	слаженную охоту
+distinctive laugh	лай, похожий на хохот
+head bobs	гребень на голове
+mighty leaps	мощные прыжки
+frightening beaks	ужасающие клювы
+resourceful nature	находчивость
+graceful movement	изящные движения
+head crests	гребни на голове
+elongated snout	вытянутую морду
+round heads	круглые головы
+menacing spikes	грозные шипы
+scuttling	быстрое семенение
+graceful flight	изящный полёт
+ferocious jaws	свирепые челюсти
+back plates	спинные пластины
+tail spikes	шипы на хвосте
+ferocious bite	свирепый укус
+short arms	короткие верхние лапки
+habit of eating other snakes	питание другими змеями
+charming hood	капюшон
+adorable appearance	очаровательный внешний вид
+feeding habits	питание кровью
+spotted coats	пятнистый мех
+fierce nature	свирепую натуру
+roars	рык
+jutting teeth	выступающие зубы
+ability to infest	способность быстро распространяться
+comforting whirs	успокаивающее урчание
+chittering	щёлканье
+colorful faces	красочные морды
+grasping legs	хватательные конечности
+predatory nature	хищную натуру
+whistles	свистит
+round tummies	округлые животики
+wrinkly skin	морщинистую кожу
+noses	носы
+agility	ловкость
+striking coloration	поразительную окраску
+broad antlers	широкие ветвистые рога
+ability to feast on blood	способность сосать кровь
+high-pitched buzz	тонкий писк
+stubborness	упрямство
+many tentacles	множество щупалец
+ability to suck blood	способность пить кровь
+bat wings	кожистые крылья
+fangs	клыки
+jackal heads	шакальи головы
+long tails	длинные хвосты
+needle-like horns	игловидные рога
+tightly-stretched skin	туго натянутую кожу
+coat patterns	узор на шкуре
+many arms	множество щупалец
+low howls	низкий вой
+ability to play dead	способность претворяться мёртвым
+colorful hair	красочную шерсть
+long arms	длинные руки
+great jumps	длинные прыжки
+bold head sclerites	выразительные головные склериты
+big fluffy heads and bellies	большие пушистые головы и животы
+lazy nature	ленивую натуру
+gigantic fluffy heads and bellies	гигантские пушистые головы и животы
+overlapping scales	перекрывающуюся чешую
+stout bodies	коренастые тела
+wedge-shaped heads	клиновидные головы
+tooth whorl	зубную спираль
+two teeth	два зуба
+sense of smell	обоняние
+snorts	хрюканье
+intricate aerial dances	замысловатые воздушные танцы
+shifting colors	изменение цвета
+flat tails	плоские хвосты
+large bills	большие клювы
+venomous spurs	ядовитые шпоры
+bizarre appearance	странный внешний вид
+similarity with food	схожесть с едой
+quills	иглы
+ears	уши
+ability to burrow	способность рыть норки
+mischief	озорство
+friendliness	дружелюбие
+warning rattle	предупреждающий треск
+diabolical hunger for the food of others	дьявольский голод к чужой еде
+insidious nature	коварную натуру
+sinister nature	зловещую натуру
+large striped tails	большие полосатые хвосты
+large herds	большие стада
+fluffy faces	пушистые морды
+playfulness	игривость
+ability to disgust	способность внушать отвращение
+enormous tails	огромные хвосты
+reclusive nature	затворническую натуру
+woolly legs	покрытые шерстью ноги
+simple tool use	умение использовать простые подручные средства
+horrifying freakish appearance	шокирующий и уродливый облик
+impressive tails	впечатляющие хвосты
+ability to conceal themselves	способность прятаться
+giant open mouths	гигантские разинутые рты
+aggressive nature	агрессивную натуру
+frilled gill slits	плащи на жаберных щелях
+needle teeth	зубы-иглы
+ability to make one afraid to go into the water	способность заставлять бояться заходить в воду
+oddly-shaped heads	головы странной формы
+speed	скорость
+tenacity	стойкость
+distinctive dorsal fin	характерные спинные плавники
+dorsal spines	спинные шипы
+stripes	полоски
+gentle nature	кроткую натуру
+tendency to flock	стадное чувство
+colorful tongues	цветные языки
+distinctive striping	характерные полосы
+foul smell	ужасный запах
+slow movement	медлительность
+slime trails	следы слизи
+powerful bites	сильный укус
+dust baths	пылевые ванны
+lovely songs	весёлое чирикание
+vengeful nature	мстительную натуру
+venomous bite	ядовитый укус
+mystery	таинственность
+ability to leap	способность прыгать
+striking appearance	поразительный внешний вид
+long limbs	длинные конечности
+prehensile tails	цепкие хвосты
+creepiness	жуткость
+translucence	полупрозрачность
+squishy texture	мягкую текстуру
+ability to spray ink	способность выпускать струю чернил
+gliding	планирующий полёт
+tails	хвосты
+ability to take down large prey	способность охотиться на крупную дичь
+graceful leaps	грациозные прыжки
+resounding hoots	звучное улюлюканье
+three eyes	три глаза
+toothy maw	зубастые пасти
+floppy noses	длинные носы
+ability to devour wood	способность грызть дерево
+industrious nature	трудолюбивую натуру
+prolific breeding	плодовитость
+ability to expand	способность раздуваться
+stripes, of course	полосы, конечно
+beauty	красота
+giant second foredigit claws	гигантские когти на вторых пальцах передних лап
+flatness	плоскость
+lively nature	живой нрав
+double carapace	двойной панцирь
+grunts	хрюканье
+scary mouths	пугающие пасти
+tusks	клыки
+whiskers	усы
+stumble bumbling	неповоротливость
+warm heart	доброе сердце
+short tempers	вспыльчивый характер
+water wallowing	возлежания в воде
+short legs	короткие лапки
+ferocious charges	злобный нрав
+piercing howls	пронзительный вой
+waddle	хождение вперевалку
+wriggling	извивание
+crackles and pops	потрескивания и щелчки
+knobs and angles	сочленения и углы
+shaggy hair	лохматую шерсть
+white fur	белый мех
+thorns	шипы
+catkins	серёжки
+sprouts	ростки
+yummy hearts	вкусные сердцевинки
+flying keys	семена-вертолётики
+delicious shoots	вкусные побеги
+edible nuts	съедобные орехи
+waxy berries	покрытые воском ягоды
+edible roots	съедобные корни
+precise thorns	острые колючки
+vivid red color	ярко-красный цвет
+inner light	внутренний свет
+silver bark	серебристую кору
+taste	вкус
+gloomy appeal	мрачную красоту
+sickening appearance	тошнотворный вид
+shrouded history	туманное прошлое
+gray leaves	серые листья
+buds and berries	бутоны и ягоды
+fruit and nuts	плоды и орехи
+roots	корни
+blossoms	цветение
+smelly catkins	пахучие соцветия
+spiny pods	колючие орехи
+yummy cherries	вкусные ягоды
+fragrant fruit	ароматный плод
+leaf coloration	окраска листа
+feathery leaves	перистые листья
+fine grain	мелкую фактуру
+cloves	дольки
+living shadows	живые тени
+stunning color	ослепительную окраску
+sweeping stalks	широкие стебли
+twisting stalks	скрученые стебли
+stalks	стебли
+soothing fragrance	успокаивающий аромат
+tiny leaves	крохотные листья
+magnificence	великолепие
+fibrous stems	волокнистые стебли
+buttresses	подпирающие корни
+lens-shaped seeds	линзообразные семена
+tubers	клубни
+nuts	орехи
+loose inflorescences	распущенные соцветия
+popped kernels	лопающиеся зерна
+sweet-smelling flowers	сладкий запах цветов
+soothing color	успокаивающий цвет
+rounded tops	округлые верхушки
+coldness to the touch	прохладную поверхность
+autumn coloration	осеннюю расцветку
+oil-giving fruit	наполненные маслом ягоды
+bulbs	луковицы
+nut-filled pots	горшки заполненные орехами
+striking color	яркий цвет
+cones	конусы
+needles	хвою
+round shape	округлая форма
+edible tubers	съедобные клубни
+useful stems	полезные стебли
+precise lines	строгие линии
+grain	зерно
+fuzzy projections	нечёткие очертания
+twisting shape	скрученная форма
+branch shedding	опадающие ветки
+amazing arms	удивительные ветви
+beer	пиво
+wicked thorns	опасные колючки
+raining spores	высыпающиеся споры
+stout shape	тучная форма
+curving trunk	изогнутые стволы
+length	длину
+stiff, triangular leaves	жёсткие треугольные листья
+hanging leaves	висячие листья
+fluffy catkins	пушистые серёжки
+sad appearance	печальный вид
+make acacia bark dye	делать краску из коры акации
+make adamantine wafers	делать адамантиновые пластины
+make alder bark dye	делать краску из коры ольхи
+make alder cone dye	делать краску из шишек ольхи
+make almond shell dye	делать краску из скорлупы миндаля
+make apple bark dye	делать краску из коры яблони
+make apple leaf dye	делать краску из листьев яблони
+make apricot bark dye	делать краску из коры абрикоса
+make ash bark dye	делать краску из коры ясеня
+assemble stone axe	собирать каменный топор
+make avocado skin dye	делать краску из кожуры авокадо
+make banana leaf dye	делать краску из листьев банана
+make banana peel dye	делать краску из банановой кожуры
+make bayberry dye	делать краску из ягод восковницы
+make bayberry leaf dye	делать краску из листьев восковницы
+make bilberry dye	делать краску из черники
+make billon bars (use ore)	делать слитки биллона (из руды)
+make billon bars (use bars)	делать слитки биллона (из слитков)
+bind book	переплести книгу
+make birch bark dye	делать краску из коры берёзы
+make bismuth bronze bars	делать слитки висмутовой бронзы
+make coke from bituminous coal	делать кокс из каменного угля
+make blackberry dye	делать краску из ежевики
+make black bronze bars	делать слитки чёрной бронзы
+make blueberry dye	делать краску из голубики
+make brass bars (use ore)	делать латунные слитки (из руды)
+make brass bars (use bars)	делать латунные слитки (из слитков)
+brew drink from plant	Варить напиток из растений
+brew drink from fruit	Варить напиток из фруктов
+make bronze bars (use ore)	делать бронзовые слитки (из руды)
+make bronze bars (use bars)	делать бронзовые слитки (из слитков)
+make cabbage leaf dye	делать краску из листьев капусты
+carve bone amulet	вырезать костяной амулет
+carve bone bracelet	вырезать костяной браслет
+carve bone crown	вырезать костяную корону
+carve bone earring	вырезать костяную серьгу
+carve bone figurine	вырезать костяную статуэтку
+carve bone cabochon	вырезать кабошон из кости
+carve bone ring	вырезать костяное кольцо
+carve bone scepter	вырезать костяной скипетр
+carve wooden helve from branch	вырезать деревянный черенок из ветки
+make cherry bark dye	делать краску из коры вишни
+make cherry leaf dye	делать краску из листьев вишни
+make chestnut bark dye	делать краску из коры каштана
+make chestnut hull dye	делать краску из скорлупы каштана
+make chestnut leaf dye	делать краску из листьев каштана
+make coffee bean dye	делать краску из зёрен кофе
+make cranberry dye	делать краску из клюквы
+make eggplant dye	делать краску из баклажана
+make electrum bars (use ore)	делать слитки электрума (из руды)
+make electrum bars (use bars)	делать слитки электрума (из слитков)
+make ginkgo leaf dye	делать краску из листьев гинкго
+glaze clay/stone craft	глазировать глиняные/каменные изделия
+glaze clay/stone jug	глазировать глиняный/каменный кувшин
+glaze large clay/stone pot	глазировать большой глиняный/каменный горшок
+glaze clay/stone statue	глазировать глиняную/каменную статую
+make grape dye	делать краску из винограда
+make guava bark dye	делать краску из коры гуавы
+make guava leaf dye	делать краску из листьев гуавы
+make hazel bark dye	делать краску из коры лещины
+make hazel leaf dye	делать краску из листьев лещины
+make larch bark dye	делать краску из коры лиственницы
+make coke from lignite	делать кокс из бурого угля
+make mahogany bark dye	делать краску из коры красного дерева
+make wooden barrel	изготовить деревянную бочку
+make wooden bed	изготовить деревянную кровать
+make wooden bin	изготовить деревянный ящик
+make wooden bookcase	изготовить деревянную книжную полку
+make wooden bucket	изготовить деревянное ведро
+make wooden buckler	изготовить деревянный баклер
+make wooden cabinet	изготовить деревянный шкаф
+make wooden casket	изготовить деревянный гроб
+make wooden chair	изготовить деревянный стул
+make wooden chest	изготовить деревянный сундук
+make wooden crutch	изготовить деревянный костыль
+make display case	изготовить витрину
+make wooden door	изготовить деревянную дверь
+make wooden grate	изготовить деревянную решётку
+make wooden hatch cover	изготовить деревянную крышку люка
+make wooden pedestal	изготовить деревянный пьедестал
+make wooden shield	изготовить деревянный щит
+make wooden splint	изготовить деревянную шину
+make wooden stepladder	изготовить деревянную стремянку
+make wooden table	изготовить деревянный стол
+make wooden training axe	изготовить деревянный тренировочный топор
+make wooden training short sword	изготовить деревянный тренировочный короткий меч
+make wooden training spear	изготовить деревянное тренировочное копьё
+make clay bricks	изготовить глиняные кирпичи
+make clay crafts	изготовить глиняные изделия
+make clay hive	изготовить глиняный улей
+make clay jug	изготовить глиняный кувшин
+make clay statue	ваять глиняную статую
+make large clay pot	изготовить большой глиняный горшок
+make mead	варить медовуху
+make milk of lime	изготовить известковое молоко
+make parchment	изготовить пергамент
+make pearlash	изготовить перлаш
+make plaster powder	изготовить гипсовый порошок
+make quicklime	изготовить негашённую известь
+make quire	прошить тетрадь
+make scroll	изготовить свиток
+make sharp rock	изготовить острый камень
+make sheet from plant	изготовить бумагу из растения
+mash plant into slurry	перерабатывать растение в бумажную массу
+make soap from oil	варить мыло из масла
+make soap from tallow	варить мыло из смальца
+make wax crafts	изготовить изделия из воска
+make mangrove bark dye	делать краску из коры мангра
+make mangrove leaf dye	делать краску из листьев мангра
+make maple bark dye	делать краску из коры клёна
+mill seeds/nuts to paste	молоть семена/орехи в пасту
+make nickel silver bars	делать слитки нейзильбера
+make oak bark dye	делать краску из коры дуба
+make olive bark dye	делать краску из коры оливы
+make olive leaf dye	делать краску из листьев оливы
+make onion skin dye	делать краску из кожуры лука
+make peach bark dye	делать краску из коры персика
+make peanut shell dye	делать краску из скорлупы арахиса
+make pear bark dye	делать краску из коры груши
+make pear leaf dye	делать краску из листьев груши
+make persimmon dye	делать краску из хурмы
+make fine pewter bars (use ore)	делать слитки хорошего пьютера (из руды)
+make fine pewter bars (use bars)	делать слитки хорошего пьютера (из слитков)
+make lay pewter bars (use bars)	делать слитки мирского пьютера (из слитков)
+make trifle pewter bars (use ore)	делать слитки простого пьютера (из руды)
+make trifle pewter bars (use bars)	делать слитки простого пьютера (из слитков)
+make pig iron bars	делать слитки чугуна
+make pineapple leaf dye	делать краску из листьев ананаса
+make pine bark dye	делать краску из коры сосны
+make plum bark dye	делать краску из коры сливы
+make pomegranate bark dye	делать краску из коры граната
+make pomegranate leaf dye	делать краску из листьев граната
+make pomegranate rind dye	делать краску из кожуры граната
+make potato skin dye	делать краску из кожуры картофеля
+press honey from honeycomb	Отжимать мёд из сот
+press liquid from paste	Отжимать жидкость из пасты
+press liquid from fruit	выжать сок из фрукта
+press plant slurry into paper sheet	прессовать бумажную массу в листы бумаги
+process plant to bag	переработать в мешок
+make radish dye	делать краску из редиса
+make raspberry dye	делать краску из малины
+make red spinach leaf dye	делать краску из листьев красного шпината
+render fat	топить жир
+make rhubarb leaf dye	делать краску из листьев ревеня
+make rice husk dye	делать краску из шелухи риса
+make rose gold bars	делать слитки розового золота
+make sorghum leaf dye	делать краску из листьев сорго
+make spinach leaf dye	делать краску из листьев шпината
+make steel bars	делать стальные слитки
+make sterling silver bars	делать слитки стерлингова серебра
+make sweet potato skin dye	делать краску из кожуры батата
+tan a hide	дубить шкуру
+make tea leaf dye	делать краску из листьев чая
+make tomato skin dye	делать краску из кожицы помидоров
+make turnip skin dye	делать краску из кожицы репы
+make watermelon dye	делать краску из арбуза
+make carrot dye	делать краску из моркови
+make willow bark dye	делать краску из коры ивы
+make willow leaf dye	делать краску из листьев ивы
+baguette cut	огранки багет
+briolette cut	бриолетовый
+circle	круг
+cloud	облако
+narrow	узкий
+thick	толстый
+crescent	полумесяц
+broad	широких
+cross	крест
+tall	высокий
+thin	тонкий
+cushion	сглаженный
+cushion cut	сглаженной огранки
+diamond	ромб
+emerald cut	изумрудной огранки
+gizzard stone	желудочный камень
+four-sided long	восьмигранный длинный
+four-sided prism	четырехгранная призма
+six-sided long	шестигранный длинный
+six-sided prism	шестигранная призма
+eight-sided long	восьмигранный длинный
+eight-sided prism	восьмигранная призма
+marquise cut	огранки маркиза
+full	полный
+half	половина
+hidden	скрытый
+moon	луна
+mountain	гора
+octagon cut	восьмиугольной огранки
+oval	овальный
+cabochon	кабошон
+oval cut	овальной огранки
+pear cut	грушевидной огранки
+cube	куб
+cubic	кубический
+dodecahedra	додекаэдры
+dodecahedral	додекаэдральный
+dodecahedron	додекаэдр
+icosahedra	икосаэдры
+icosahedral	икосаэдральный
+icosahedron	икосаэдр
+octahedra	октаэдры
+octahedral	октаэдральный
+octahedron	октаэдр
+tetrahedra	тетраэдры
+tetrahedral	тетраэдральный
+tetrahedron	тетраэдр
+point cut	точечной огранки
+gem	самоцвет
+radiant cut	лучевой огранки
+rectangular	прямоугольный
+rose cut	огранённый розой
+round brilliant cut	круглой бриллиантовой огранки
+round	круглый
+single cut	одинарной огранки
+pebble	галька
+smooth	гладкий
+square	квадрат
+square brilliant cut	прямоугольной бриллиантовой огранки
+square cut	квадратной огранки
+five-pointed	пятиконечная
+four-pointed	четырёхконечная
+many-pointed	многоконечная
+star	звезда
+three-pointed	трёхконечная
+blazing	пылающее
+shining	сияющее
+sun	солнце
+table cut	плоскогранный
+tapered baguette cut	огранки конический багет
+trillion cut	огранки триллион
+wave	волна
+arrow bamboo	бамбук
+bentgrass	полевица
+blue sedge	осока синяя
+carpetgrass	аксонопус сжатый
+cave moss	пещерный мох
+cottongrass	пушица
+dallisgrass	паспалум расширенный
+dog's tooth grass	колосняк собачий
+downy grass	пуховая трава
+dropseed grass	мюленбергия
+fescue grass	овсяница
+field sedge	осока полевая
+golden bamboo	золотистый бамбук
+grama	грамова трава
+hair grass	луговник
+hedge bamboo	многосложный бамбук
+knotgrass	горец птичий
+meadow-grass	мятлик луговой
+meadowsweet	таволга
+mountain avens	куропаточья трава
+needle grass	ковыль
+purple moor grass	молиния голубая
+reedgrass	вейник
+ryegrass	плевел
+satintail	императа цилиндрическая
+sawgrass	меч-трава
+underlichen	лишайник
+velvet grass	бухарник шерстистый
+white mountain heather	белый высокогорный вереск
+zoysia	цойсия

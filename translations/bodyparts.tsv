@@ -1,0 +1,620 @@
+# русский перевод; источники: словарь автора, правки (corrections.tsv), модель. Строки без перевода пропущены.
+abdomen	брюшко
+Abdomen	Брюшко
+beak	клюв
+Beak	Клюв
+bill	клюв
+Bill	Клюв
+casque	шлем
+Casque	Шлем
+center eye	средний глаз
+Center eye	Средний глаз
+center eyelid	среднее веко
+Center eyelid	Среднее веко
+center tail	средний хвост
+Center tail	Средний хвост
+cephalothorax	головогрудь
+Cephalothorax	Головогрудь
+dorsal fin	спинной плавник
+Dorsal fin	Спинной плавник
+eighth arm	восьмая конечность
+Eighth arm	Восьмая конечность
+eye	глаз
+Eye	Глаз
+eyelid	веко
+Eyelid	Веко
+fifth arm	пятая конечность
+Fifth arm	Пятая конечность
+fifth eye	пятый глаз
+Fifth eye	Пятый глаз
+fifth finger	пятый палец
+Fifth finger	Пятый палец
+fifth head	пятая голова
+Fifth head	Пятая голова
+fifth left finger	пятый палец левой руки
+Fifth left finger	Пятый палец левой руки
+fifth left front toe	пятый палец левой передней ноги
+Fifth left front toe	Пятый палец левой передней ноги
+fifth left rear toe	пятый палец левой задней ноги
+Fifth left rear toe	Пятый палец левой задней ноги
+fifth left toe	пятый палец левой ноги
+Fifth left toe	Пятый палец левой ноги
+fifth neck	пятая шея
+Fifth neck	Пятая шея
+fifth right finger	пятый палец правой руки
+Fifth right finger	Пятый палец правой руки
+fifth right front toe	пятый палец правой передней ноги
+Fifth right front toe	Пятый палец правой передней ноги
+fifth right rear toe	пятый палец правой задней ноги
+Fifth right rear toe	Пятый палец правой задней ноги
+fifth right toe	пятый палец правой ноги
+Fifth right toe	Пятый палец правой ноги
+fifth toe	пятый палец ноги
+Fifth toe	Пятый палец ноги
+finger	палец
+Finger	Палец
+first arm	первая конечность
+First arm	Первая конечность
+first eye	первый глаз
+First eye	Первый глаз
+first finger	первый палец
+First finger	Первый палец
+first head	первая голова
+First head	Первая голова
+first horn	первый рог
+First horn	Первый рог
+first left finger	первый палец левой руки
+First left finger	Первый палец левой руки
+first left front toe	первый палец левой передней ноги
+First left front toe	Первый палец левой передней ноги
+first left hand	первая левая ладонь
+First left hand	Первая левая ладонь
+first left lower arm	первое левое предплечье
+First left lower arm	Первое левое предплечье
+first left rear toe	первый палец левой задней ноги
+First left rear toe	Первый палец левой задней ноги
+first left toe	первый палец левой ноги
+First left toe	Первый палец левой ноги
+first left upper arm	первое левое плечо
+First left upper arm	Первое левое плечо
+first neck	первая шея
+First neck	Первая шея
+first right finger	первый палец правой руки
+First right finger	Первый палец правой руки
+first right front toe	первый палец правой передней ноги
+First right front toe	Первый палец правой передней ноги
+first right hand	первая правая ладонь
+First right hand	Первая правая ладонь
+first right lower arm	первое правое предплечье
+First right lower arm	Первое правое предплечье
+first right rear toe	первый палец правой задней ноги
+First right rear toe	Первый палец правой задней ноги
+first right toe	первый палец правой ноги
+First right toe	Первый палец правой ноги
+first right upper arm	первое правое плечо
+First right upper arm	Первое правое плечо
+first toe	первый палец ноги
+First toe	Первый палец ноги
+forked tongue	раздвоенный язык
+Forked tongue	Раздвоенный язык
+fourth arm	четвёртая конечность
+Fourth arm	Четвёртая конечность
+fourth eye	четвёртый глаз
+Fourth eye	Четвёртый глаз
+fourth finger	четвёртый палец
+Fourth finger	Четвёртый палец
+fourth head	четвёртая голова
+Fourth head	Четвёртая голова
+fourth horn	четвёртый рог
+Fourth horn	Четвёртый рог
+fourth left finger	четвёртый палец левой руки
+Fourth left finger	Четвёртый палец левой руки
+fourth left front toe	четвёртый палец левой передней ноги
+Fourth left front toe	Четвёртый палец левой передней ноги
+fourth left rear toe	четвёртый палец левой задней ноги
+Fourth left rear toe	Четвёртый палец левой задней ноги
+fourth left toe	четвёртый палец левой ноги
+Fourth left toe	Четвёртый палец левой ноги
+fourth neck	четвёртая шея
+Fourth neck	Четвёртая шея
+fourth right finger	четвёртый палец правой руки
+Fourth right finger	Четвёртый палец правой руки
+fourth right front toe	четвёртый палец правой передней ноги
+Fourth right front toe	Четвёртый палец правой передней ноги
+fourth right rear toe	четвёртый палец правой задней ноги
+Fourth right rear toe	Четвёртый палец правой задней ноги
+fourth right toe	четвёртый палец правой ноги
+Fourth right toe	Четвёртый палец правой ноги
+fourth toe	четвёртый палец ноги
+Fourth toe	Четвёртый палец ноги
+front	перед
+Front	Перед
+front horn	передний рог
+Front horn	Передний рог
+front hump	передний горб
+Front hump	Передний горб
+gizzard	потроха
+Gizzard	Потроха
+head sclerite	головной склерит
+Head sclerite	Головной склерит
+heart	сердце
+Heart	Сердце
+left ankle	левая лодыжка
+Left ankle	Левая лодыжка
+left antenna	левая антенна
+Left antenna	Левая антенна
+left antler	левый ветвистый рог
+Left antler	Левый ветвистый рог
+left arm	левая рука
+Left arm	Левая рука
+left cheek	левая щека
+Left cheek	Левая щека
+left claw	левый коготь
+Left claw	Левый коготь
+left ear	левое ухо
+Left ear	Левое ухо
+left elbow	левый локоть
+Left elbow	Левый локоть
+left eye	левый глаз
+Left eye	Левый глаз
+left eye tooth	верхний левый клык
+Left eye tooth	Верхний левый клык
+left eyelid	левое веко
+Left eyelid	Левое веко
+left eyestalk	левый стеблеглаз
+Left eyestalk	Левый стеблеглаз
+left false rib	левое ложное ребро
+Left false rib	Левое ложное ребро
+left fang	левый клык
+Left fang	Левый клык
+left fifth foot	пятая левая ступня
+Left fifth foot	Пятая левая ступня
+left fifth leg	пятая левая нога
+Left fifth leg	Пятая левая нога
+left fin	левый плавник
+Left fin	Левый плавник
+left first foot	первая левая ступня
+Left first foot	Первая левая ступня
+left first leg	первая левая нога
+Left first leg	Первая левая нога
+left flipper	левый плавник
+Left flipper	Левый плавник
+left floating rib	левое свободное ребро
+Left floating rib	Левое свободное ребро
+left foot	левая ступня
+Left foot	Левая ступня
+left forefoot	ступня левой передней конечности
+Left forefoot	Ступня левой передней конечности
+left fourth foot	четвертая левая ступня
+Left fourth foot	Четвертая левая ступня
+left fourth leg	четвёртая левая нога
+Left fourth leg	Четвёртая левая нога
+left front fin	левый передний плавник
+Left front fin	Левый передний плавник
+left front flipper	левый передний плавник
+Left front flipper	Левый передний плавник
+left front foot	левая передняя ступня
+Left front foot	Левая передняя ступня
+left front hoof	переднее левое копыто
+Left front hoof	Переднее левое копыто
+left front leg	левая передняя нога
+Left front leg	Левая передняя нога
+left front wheel	переднее левое колесо
+Left front wheel	Переднее левое колесо
+left frontal appendage	левый передний придаток
+Left frontal appendage	Левый передний придаток
+left frontal endite	левый передний эндит
+Left frontal endite	Левый передний эндит
+left hand	левая ладонь
+Left hand	Левая ладонь
+left head	левая голова
+Left head	Левая голова
+left hip	левое бедро
+Left hip	Левое бедро
+left hoof	левое копыто
+Left hoof	Левое копыто
+left horn	левый рог
+Left horn	Левый рог
+left kidney	левая почка
+Left kidney	Левая почка
+left knee	левое колено
+Left knee	Левое колено
+left leg	левая нога
+Left leg	Левая нога
+left lower arm	левое предплечье
+Left lower arm	Левое предплечье
+left lower claw	нижний левый коготь
+Left lower claw	Нижний левый коготь
+left lower foreleg	голень левой передней конечности
+Left lower foreleg	Голень левой передней конечности
+left lower horn	левый нижний рог
+Left lower horn	Левый нижний рог
+left lower incisor	нижний левый резец
+Left lower incisor	Нижний левый резец
+left lower leg	левая голень
+Left lower leg	Левая голень
+left lower tentacle	нижнее левое щупальце
+Left lower tentacle	Нижнее левое щупальце
+left lung	левое лёгкое
+Left lung	Левое лёгкое
+left mandible	левое жвало
+Left mandible	Левое жвало
+left middle claw	средний левый коготь
+Left middle claw	Средний левый коготь
+left middle tentacle	среднее левое щупальце
+Left middle tentacle	Среднее левое щупальце
+left neck	левая шея
+Left neck	Левая шея
+left pincer	левая клешня
+Left pincer	Левая клешня
+left rear fin	левый задний плавник
+Left rear fin	Левый задний плавник
+left rear flipper	левый задний плавник
+Left rear flipper	Левый задний плавник
+left rear foot	левая задняя ступня
+Left rear foot	Левая задняя ступня
+left rear hoof	левое копыто
+Left rear hoof	Левое копыто
+left rear leg	левая задняя нога
+Left rear leg	Левая задняя нога
+left rear wheel	заднее левое колесо
+Left rear wheel	Заднее левое колесо
+left second foot	вторая левая ступня
+Left second foot	Вторая левая ступня
+left second leg	вторая левая нога
+Left second leg	Вторая левая нога
+left shoulder spine	левый плечевой шип
+Left shoulder spine	Левый плечевой шип
+left tail	левый хвост
+Left tail	Левый хвост
+left tentacle	левое щупальце
+Left tentacle	Левое щупальце
+left tentacle club	булава левого щупальца
+Left tentacle club	Булава левого щупальца
+left third foot	третья левая ступня
+Left third foot	Третья левая ступня
+left third leg	третья левая нога
+Left third leg	Третья левая нога
+left tooth	левый зуб
+Left tooth	Левый зуб
+left true rib	левое истинное ребро
+Left true rib	Левое истинное ребро
+left tusk	левый бивень
+Left tusk	Левый бивень
+left upper arm	левое плечо
+Left upper arm	Левое плечо
+left upper claw	верхний левый коготь
+Left upper claw	Верхний левый коготь
+left upper foreleg	бедро левой передней конечности
+Left upper foreleg	Бедро левой передней конечности
+left upper horn	левый верхний рог
+Left upper horn	Левый верхний рог
+left upper incisor	верхний левый резец
+Left upper incisor	Верхний левый резец
+left upper leg	левое бедро
+Left upper leg	Левое бедро
+left upper tentacle	верхнее левое щупальце
+Left upper tentacle	Верхнее левое щупальце
+left wing	левое крыло
+Left wing	Левое крыло
+left wrist	левое запястье
+Left wrist	Левое запястье
+liver	печень
+Liver	Печень
+lower body	нижняя часть тела
+Lower body	Нижняя часть тела
+lower carapace	нижняя часть панциря
+Lower carapace	Нижняя часть панциря
+lower front tooth	нижний передний зуб
+Lower front tooth	Нижний передний зуб
+lower left back tooth	нижний левый коренной зуб
+Lower left back tooth	Нижний левый коренной зуб
+lower lip	нижняя губа
+Lower lip	Нижняя губа
+lower right back tooth	нижний правый коренной зуб
+Lower right back tooth	Нижний правый коренной зуб
+lower spine	нижний отдел позвоночника
+Lower spine	Нижний отдел позвоночника
+middle spine	средний отдел позвоночника
+Middle spine	Средний отдел позвоночника
+mouth	рот
+Mouth	Рот
+neck	шея
+Neck	Шея
+pancreas	поджелудочная железа
+Pancreas	Поджелудочная железа
+proboscis	хобот
+Proboscis	Хобот
+rear hump	задний горб
+Rear hump	Задний горб
+right ankle	правая лодыжка
+Right ankle	Правая лодыжка
+right antenna	правая антенна
+Right antenna	Правая антенна
+right antler	правый ветвистый рог
+Right antler	Правый ветвистый рог
+right arm	правая рука
+Right arm	Правая рука
+right cheek	правая щека
+Right cheek	Правая щека
+right claw	правый коготь
+Right claw	Правый коготь
+right ear	правое ухо
+Right ear	Правое ухо
+right elbow	правый локоть
+Right elbow	Правый локоть
+right eye	правый глаз
+Right eye	Правый глаз
+right eye tooth	верхний правый клык
+Right eye tooth	Верхний правый клык
+right eyelid	правое веко
+Right eyelid	Правое веко
+right eyestalk	правый стеблеглаз
+Right eyestalk	Правый стеблеглаз
+right false rib	правое ложное ребро
+Right false rib	Правое ложное ребро
+right fang	правый клык
+Right fang	Правый клык
+right fifth foot	пятая правая ступня
+Right fifth foot	Пятая правая ступня
+right fifth leg	пятая правая нога
+Right fifth leg	Пятая правая нога
+right fin	правый плавник
+Right fin	Правый плавник
+right first foot	первая правая ступня
+Right first foot	Первая правая ступня
+right first leg	первая правая нога
+Right first leg	Первая правая нога
+right flipper	правый плавник
+Right flipper	Правый плавник
+right floating rib	правое свободное ребро
+Right floating rib	Правое свободное ребро
+right foot	правая ступня
+Right foot	Правая ступня
+right forefoot	ступня правой передней конечности
+Right forefoot	Ступня правой передней конечности
+right fourth foot	четвертая правая ступня
+Right fourth foot	Четвертая правая ступня
+right fourth leg	четвёртая правая нога
+Right fourth leg	Четвёртая правая нога
+right front fin	правый передний плавник
+Right front fin	Правый передний плавник
+right front flipper	правый передний плавник
+Right front flipper	Правый передний плавник
+right front foot	правая передняя ступня
+Right front foot	Правая передняя ступня
+right front hoof	переднее правое копыто
+Right front hoof	Переднее правое копыто
+right front leg	правая передняя нога
+Right front leg	Правая передняя нога
+right front wheel	переднее правое колесо
+Right front wheel	Переднее правое колесо
+right frontal appendage	правый передний придаток
+Right frontal appendage	Правый передний придаток
+right frontal endite	правый передний эндит
+Right frontal endite	Правый передний эндит
+right hand	правая ладонь
+Right hand	Правая ладонь
+right head	правая голова
+Right head	Правая голова
+right hip	правое бедро
+Right hip	Правое бедро
+right hoof	правое копыто
+Right hoof	Правое копыто
+right horn	правый рог
+Right horn	Правый рог
+right kidney	правая почка
+Right kidney	Правая почка
+right knee	правое колено
+Right knee	Правое колено
+right leg	правая нога
+Right leg	Правая нога
+right lower arm	правое предплечье
+Right lower arm	Правое предплечье
+right lower claw	нижний правый коготь
+Right lower claw	Нижний правый коготь
+right lower foreleg	голень правой передней конечности
+Right lower foreleg	Голень правой передней конечности
+right lower horn	правый нижний рог
+Right lower horn	Правый нижний рог
+right lower incisor	нижний правый резец
+Right lower incisor	Нижний правый резец
+right lower leg	правая голень
+Right lower leg	Правая голень
+right lower tentacle	нижнее правое щупальце
+Right lower tentacle	Нижнее правое щупальце
+right lung	правое лёгкое
+Right lung	Правое лёгкое
+right mandible	правое жвало
+Right mandible	Правое жвало
+right middle claw	средний правый коготь
+Right middle claw	Средний правый коготь
+right middle tentacle	среднее правое щупальце
+Right middle tentacle	Среднее правое щупальце
+right neck	правая шея
+Right neck	Правая шея
+right pincer	правая клешня
+Right pincer	Правая клешня
+right rear fin	правый задний плавник
+Right rear fin	Правый задний плавник
+right rear flipper	правый задний плавник
+Right rear flipper	Правый задний плавник
+right rear foot	правая задняя ступня
+Right rear foot	Правая задняя ступня
+right rear hoof	правое копыто
+Right rear hoof	Правое копыто
+right rear leg	правая задняя нога
+Right rear leg	Правая задняя нога
+right rear wheel	заднее правое колесо
+Right rear wheel	Заднее правое колесо
+right second foot	вторая правая ступня
+Right second foot	Вторая правая ступня
+right second leg	вторая правая нога
+Right second leg	Вторая правая нога
+right shoulder spine	правый плечевой шип
+Right shoulder spine	Правый плечевой шип
+right tail	правый хвост
+Right tail	Правый хвост
+right tentacle	правое щупальце
+Right tentacle	Правое щупальце
+right tentacle club	булава правого щупальца
+Right tentacle club	Булава правого щупальца
+right third foot	третья правая ступня
+Right third foot	Третья правая ступня
+right third leg	третья правая нога
+Right third leg	Третья правая нога
+right tooth	правый зуб
+Right tooth	Правый зуб
+right true rib	правое истинное ребро
+Right true rib	Правое истинное ребро
+right tusk	правый бивень
+Right tusk	Правый бивень
+right upper arm	правое плечо
+Right upper arm	Правое плечо
+right upper claw	верхний правый коготь
+Right upper claw	Верхний правый коготь
+right upper foreleg	бедро правой передней конечности
+Right upper foreleg	Бедро правой передней конечности
+right upper horn	правый верхний рог
+Right upper horn	Правый верхний рог
+right upper incisor	верхний правый резец
+Right upper incisor	Верхний правый резец
+right upper leg	правое бедро
+Right upper leg	Правое бедро
+right upper tentacle	верхнее правое щупальце
+Right upper tentacle	Верхнее правое щупальце
+right wing	правое крыло
+Right wing	Правое крыло
+right wrist	правое запястье
+Right wrist	Правое запястье
+second arm	вторая конечность
+Second arm	Вторая конечность
+second eye	второй глаз
+Second eye	Второй глаз
+second finger	второй палец
+Second finger	Второй палец
+second head	вторая голова
+Second head	Вторая голова
+second horn	второй рог
+Second horn	Второй рог
+second left finger	второй палец левой руки
+Second left finger	Второй палец левой руки
+second left front toe	второй палец левой передней ноги
+Second left front toe	Второй палец левой передней ноги
+second left hand	вторая левая ладонь
+Second left hand	Вторая левая ладонь
+second left lower arm	второе левое предплечье
+Second left lower arm	Второе левое предплечье
+second left rear toe	второй палец левой задней ноги
+Second left rear toe	Второй палец левой задней ноги
+second left toe	второй палец левой ноги
+Second left toe	Второй палец левой ноги
+second left upper arm	второе левое плечо
+Second left upper arm	Второе левое плечо
+second neck	вторая шея
+Second neck	Вторая шея
+second right finger	второй палец правой руки
+Second right finger	Второй палец правой руки
+second right front toe	второй палец правой передней ноги
+Second right front toe	Второй палец правой передней ноги
+second right hand	вторая правая ладонь
+Second right hand	Вторая правая ладонь
+second right lower arm	второе правое предплечье
+Second right lower arm	Второе правое предплечье
+second right rear toe	второй палец правой задней ноги
+Second right rear toe	Второй палец правой задней ноги
+second right toe	второй палец правой ноги
+Second right toe	Второй палец правой ноги
+second right upper arm	второе правое плечо
+Second right upper arm	Второе правое плечо
+second toe	второй палец ноги
+Second toe	Второй палец ноги
+seventh arm	седьмая конечность
+Seventh arm	Седьмая конечность
+seventh head	седьмая голова
+Seventh head	Седьмая голова
+seventh neck	седьмая шея
+Seventh neck	Седьмая шея
+sixth arm	шестая конечность
+Sixth arm	Шестая конечность
+sixth head	шестая голова
+Sixth head	Шестая голова
+sixth neck	шестая шея
+Sixth neck	Шестая шея
+spleen	селезёнка
+Spleen	Селезёнка
+stomach	желудок
+Stomach	Желудок
+tail	хвост
+Tail	Хвост
+thagomizer	тагомайзер
+Thagomizer	Тагомайзер
+third arm	третья конечность
+Third arm	Третья конечность
+third eye	третий глаз
+Third eye	Третий глаз
+third finger	третий палец
+Third finger	Третий палец
+third head	третья голова
+Third head	Третья голова
+third horn	третий рог
+Third horn	Третий рог
+third left finger	третий палец левой руки
+Third left finger	Третий палец левой руки
+third left front toe	третий палец левой передней ноги
+Third left front toe	Третий палец левой передней ноги
+third left hand	третья левая ладонь
+Third left hand	Третья левая ладонь
+third left lower arm	третье левое предплечье
+Third left lower arm	Третье левое предплечье
+third left rear toe	третий палец левой задней ноги
+Third left rear toe	Третий палец левой задней ноги
+third left toe	третий палец левой ноги
+Third left toe	Третий палец левой ноги
+third left upper arm	третье левое плечо
+Third left upper arm	Третье левое плечо
+third neck	третья шея
+Third neck	Третья шея
+third right finger	третий палец правой руки
+Third right finger	Третий палец правой руки
+third right front toe	третий палец правой передней ноги
+Third right front toe	Третий палец правой передней ноги
+third right hand	третья правая ладонь
+Third right hand	Третья правая ладонь
+third right lower arm	третье правое предплечье
+Third right lower arm	Третье правое предплечье
+third right rear toe	третий палец правой задней ноги
+Third right rear toe	Третий палец правой задней ноги
+third right toe	третий палец правой ноги
+Third right toe	Третий палец правой ноги
+third right upper arm	третье правое плечо
+Third right upper arm	Третье правое плечо
+third toe	третий палец ноги
+Third toe	Третий палец ноги
+thorax	грудь
+Thorax	Грудь
+throat	горло
+Throat	Горло
+thumb	большой палец
+Thumb	Большой палец
+tongue	язык
+Tongue	Язык
+trunk	хобот
+Trunk	Хобот
+tusk	трётесь бивнем
+Tusk	Трётесь бивнем
+upper body	верхняя часть тела
+Upper body	Верхняя часть тела
+upper carapace	верхняя часть панциря
+Upper carapace	Верхняя часть панциря
+upper front tooth	верхний передний зуб
+Upper front tooth	Верхний передний зуб
+upper left back tooth	верхний левый коренной зуб
+Upper left back tooth	Верхний левый коренной зуб
+upper lip	верхняя губа
+Upper lip	Верхняя губа
+upper right back tooth	верхний правый коренной зуб
+Upper right back tooth	Верхний правый коренной зуб
+upper spine	верхний отдел позвоночника
+Upper spine	Верхний отдел позвоночника
+Head	Голова

@@ -1,0 +1,608 @@
+# русский перевод; источники: словарь автора, правки (corrections.tsv), модель. Строки без перевода пропущены.
+!  Amazing ability.	!  Чудесные способности.
+!  It's terrifying.	!  Это ужасно.
+!  Praise the miners!	!  Слава шахтёрам!
+!  See to yourself before you face what's ahead.	!  Для начала позаботься о себе.
+"You are close.  Follow your senses to the entrance.	"Вы близко.  Используйте свои ощущения, чтобы найти вход.
+(C temporary)	(Временный)
+, but the attack glances away!	, но атака отскакивает!
+, but the attack passes right through!	, но атака проходит мимо!
+, who bled to death	, который истёк кровью
+.  Destiny is calling!	.  Судьба зовет!
+.  Do not tempt fate.	.  Не искушайте судьбу.
+.  How can I even describe the skill?	.  Как вообще можно описать это?
+.  It is good to see you.	. Рад видеть вас.
+.  Please be respectful of the materials.	. Пожалуйста, экономьте материалы.
+.  What can I do for you?	.  Чем я могу быть полезен?
+.  What happened to bring us to this?	.  Как мы дошли до такого?
+.  While defeated, the latter escaped unscathed	.  Несмотря на поражение, последний бежал невредимым
+?  Unbelievable talent!	?  Невероятно талантливо!
+[B]The rhythm system is fundamentally polymetric.  There are always multiple rhythm lines, and the beats are always played together, even if one rhythm line completes (and then repeats) before the other is finished.  The rhythm lines are thought of as one, without a primary-subordinate relationship, though individual lines can be named.  	[B]Основа ритмической системы полиметрическая. Используются разнообразные ритмические рисунки и музыкальные размеры. Такты всегда играются вместе, даже если один из них заканчивается (и затем повторяется), прежде чем другой будет закончен. Ритмические рисунки играются независимо друг от друга, однако каждый из них можно выделить. 
+[B]The rhythm system is fundamentally polyrhythmic.  There are always multiple rhythm lines, and each of their bars is played over the same period of time, regardless of the number of beats.  The rhythm lines are thought of as one, without a primary-subordinate relationship, though individual lines can be named.  	[B]Основа ритмической системы полиритмическая. Используются разнообразные ритмические рисунки, и каждый из тактов играется за тот же самый промежуток времени, независимо от числа долей. Ритмические рисунки играются независимо друг от друга, однако каждый из них можно выделить. 
+[C:6:0:1]Furniture[C:7:0:0] created at the [C:6:0:0]Carpenter's Workshop[C:7:0:0] usually takes one [C:6:0:1]Wood[C:7:0:0] to build.  Add a task and make a [C:6:0:1]Bed[C:7:0:0].  	Для изготовления [C:6:0:1]Мебели[C:7:0:0] в [C:6:0:0]Мастерской плотника[C:7:0:0] обычно требуется только [C:6:0:1]Древесина[C:7:0:0].  Добавьте задание на изготовление [C:6:0:1]Кровати[C:7:0:0]. 
+[C:6:0:1]Skins[C:7:0:0] are tanned at the [C:6:0:0]Tanner's Shop[C:7:0:0], and made into [C:6:0:1]Clothing[C:7:0:0] at the [C:6:0:0]Leather Works[C:7:0:0].	[C:6:0:1]Шкуры[C:7:0:0] дубят в [C:6:0:0]Кожевенной мастерской[C:7:0:0], а из них делают [C:6:0:1]Одежду[C:7:0:0] на [C:6:0:0]Кожевенном заводе[C:7:0:0].
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: I don't know very much about the outside world.  I wish I had more to tell you.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Я не так много знаю о внешнем мире.  Хотелось бы мне больше рассказать тебе.
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Peace is calling out to us.  How do you respond?	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Мир взывает к нам.  Что вы ответите?
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Remember, trade agreements strengthen bonds.  Please consider an import agreement next year.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Помните, что торговые соглашения укрепляют связи.  Подумайте о заключении соглашения об импорте в следующем году.
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: The Mountainhomes have some need of the same goods you have requested, sadly, so there is no export agreement to be had.  We will still try to fill your needs as best we can.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: К сожалению, у Горного Дома есть некоторая потребность в тех же товарах, которые вы запросили, поэтому экспортное соглашение невозможно.  Мы все же постараемся удовлетворить ваши потребности, насколько это возможно.
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Well then, we have finalized the import agreement.  Feel free to go over the documents.[B]	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Ну что ж, мы завершили работу над договором об импорте.  Вы можете ознакомиться с его условиями.[B]
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: You continue to impress!  I have come empowered to elevate this land in the eyes of our realm.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Вы продолжаете удивлять!  Я пришел с полномочиями повысить этот край в глазах нашего реалма.
+A chain can be placed for use in the justice system or for the restraint of an animal.	Цепь может быть установлена для использования в системе правосудия или для удержания животного.
+a fantastic dining room	фантастической столовой
+a good dining room	хорошей столовой
+a great dining room	великолепной столовой
+a horrible dining room	отвратительной столовой
+A legend?  Here?  I can scarcely believe it.  	Легенда? Здесь? Невероятно! 
+a legendary dining room	легендарной столовой
+a loyal soldier	верный солдат
+A moaning spirit returned from the dead.  It will generally trouble one unfortunate at a time.	Стонущий призрак восстал из мёртвых.  Обычно он беспокоит одного несчастного за один раз.
+a modest bard	скромный бард
+a poet, according to some	поэт, согласно некоторым
+a poor dining room	плохой столовой
+a storyteller, or at least tells stories	рассказчик; по крайней мере, любит рассказывать истории
+a very loyal soldier	очень верный солдат
+a well-known thug	широко известный бандит
+accepted in admiration of power	принято в восхищении властью
+added a masterful covering	нанёс превосходное покрытие
+added a masterful handle	мастерски добавил ручку
+added a masterful image	нанёс великолепный рисунок
+added masterful bands	мастерски добавил полосы
+added masterful cloth	мастерски добавил ткань
+added masterful coloration	мастерски раскрасил
+added masterful rings	мастерски добавил кольца
+added masterful rollers	добавил превосходные валки
+added masterful spikes	мастерски добавил шипы
+added masterful thread	нанёс превосходную резьбу
+addition of masterful bands	мастерское добавление полос
+addition of masterful cloth	мастерское добавление ткани
+addition of masterful coloration	мастерское раскраишвание
+addition of masterful rings	мастерское добавление колец
+addition of masterful rollers	добавление мастерски выполненных валков
+addition of masterful spikes	мастерское добавление шипов
+addition of masterful thread	мастерское добавление нити
+after being away from animals	из-за невозможности видеть животных
+after being away from family	из-за невозможности быть с семьёй
+after being away from friends	из-за невозможности быть с друзьями
+after being away from people	из-за жизни вдали ото всех
+after being away from traditions	из-за невозможности соблюдать традиции
+after being recognized and arrested	будучи узнанным и арестованным
+an infamous brigand	печально известный разбойник
+an infamous flatterer	печально известный льстец
+an infamous killer	печально известный убийца
+an infamous murderer	печально известный душегуб
+an infamous thug	печально известный бандит
+an infamous villain	печально известный злодей
+And a true ruler requires seven symbols, symbols not of this world. Mere steel will not suffice. 	А истинному правителю нужны семь символов, символов не этого мира. Простой стали будет недостаточно. 
+and control them while the others follow, or control each party member tactically.  The game ends when the entire party is deceased or retired.  	и управлять им, тогда как остальные члены группы будут следовать за ним, или управлять каждым членом в тактическом режиме.  Игра завершается, когда все члены группы погибают или уходят на пенсию.  
+Animal traps can be placed in the wild and baited with meat, plants, or gems, in order to catch small creatures.	Ловушки для мелких животных могут быть поставлены в дикой местности и снабжены приманкой в виде мяса, растений или самоцветов, чтобы поймать небольших существ.
+Any ability you possess that doesn't fit elsewhere will appear here.  For instance, many creatures can spit or pet animals.  Others can breathe fire.  	Все ваши способности, которые не подходят под другие категории, будут отображаться здесь.  Например, многие существа могут плеваться или гладить животных.  Другие могут дышать огнем.  
+armorsmith's shop sign	знак "Лавка бронника"
+asking for duties from your leader if you have one, and the ability to trade in shops.  You can also ask anybody to join you, but many people will be shy of danger. 	просьбы о заданиях у своего лидера, если он у вас есть, и возможность торговать в магазинах.  Также можно попросить кого-то присоединиться к вам, но многие будут бояться опасностей. 
+Attacks target specific body parts and have various modifiers.  You will select these in the subsequent menus.  	Атаки направляются на конкретные части тела и имеют различные модификаторы.  Вы будете выбирать их в следующих меню. 
+badly distracted by unmet needs	сильно рассеян из-за неудовлетворённых потребностей
+been drained of blood	был обескровлен.
+been found boiled.	был найден сваренным.
+been found condensed.	был найден сконденсированным.
+been found dead.	был найден мёртвым.
+been found melted.	был найден расплавленным.
+been found scuttled.	был найден утонувшим.
+been found solidified.	был найден окаменевшим.
+been scared to death	был напуган до смерти
+being forced to endure the decay of a child	быть вынужденным терпеть угасание ребенка
+being forced to endure the decay of a father	будучи вынужден терпеть угасание отца
+being forced to endure the decay of a friend	будучи вынужден терпеть угасание друга
+being forced to endure the decay of a lover	будучи вынужден терпеть угасание любовника
+being forced to endure the decay of a mother	будучи вынужден терпеть угасание матери
+being forced to endure the decay of a pet	вынужден наблюдать медленное угасание питомца
+being forced to endure the decay of a sibling	будучи вынужден терпеть угасание близкого родственника
+being forced to endure the decay of a spouse	будучи вынужден терпеть угасание супруга
+being tormented in nightmares by a dead friend	мучения кошмарами о покойном друге
+being tormented in nightmares by a dead lover	мучения кошмарами о покойном возлюбленном
+being tormented in nightmares by a dead pet	мучения кошмарами о мёртвом животном
+being tormented in nightmares by a dead sibling	мучения кошмарами о покойном близком родственнике
+being tormented in nightmares by a dead spouse	мучения кошмарами о покойном супруге
+being unable to pray	будучи не в состоянии молиться
+blacksmith's shop sign	знак "Лавка кузнеца"
+bowyer's shop sign	знак "Лавка лукодела"
+breaking away	отрывая
+Building friendships is a waste.  There is no bond that can withstand distance or a change of circumstance.	Создание дружеских отношений - это пустая трата времени. Нет уз, которые могли бы выдержать проверку расстоянием или обстоятельствами.
+burning to death	сгораете насмерть
+But this is only the beginning.  Ultimately, your true goals are up to your imagination. 	Но это только начало. В конечном итоге ваши истинные цели зависят от вашего воображения. 
+Butchering requires a sharp-edged weapon or tool, as well as a butcherable carcass.  Butchering is an excellent source of meat.  The other products cannot currently be used.  	Для разделки требуется острое оружие или инструмент, а также туша, которую можно разделать.  Разделка - отличный способ получить мясо.  Остальные продукты пока не могут использоваться.  
+Cages can be used to contain an animal, and metal cages can be used by the justice system.  Glass cages can be filled with water and used as aquariums.	Клетки могут использоваться для содержания животных, а металлические клетки могут использоваться системой правосудия. Стеклянные клетки можно наполнять водой и использовать в качестве аквариумов.
+Can the elevation 400 be placed enough times to provide space for your peaks?  	Может ли высота 400 установлена достаточное количество раз, чтобы предоставить пространство для ваших пиков?  
+Can volcanism be placed at the value 100 enough times to provide space for each of your volcanos?  	Может ли вулканизм принять значение 100 достаточно раз, чтобы разместить все ваши вулканы?  
+capable of such violence	способен на подобную жестокость
+carpenter's shop sign	знак "Мастерская плотника"
+Congratulations! This fortress is now a Mountainhome, proof that any suggestion of hubris was childish nonsense. 	Поздравляю! Теперь эта крепость - Горный Дом, доказательство того, что любое предположение о высокомерии было детской глупостью. 
+Continue moving in the same direction to build up speed.  If you or your mount are moving quickly, your attacks gain velocity.  	Продолжайте двигаться в одном направлении, чтобы наращивать скорость.  Если вы или ваш скакун движетесь быстро, ваши атаки получают дополнительную силу за счёт скорости и инерции. 
+Crafting in the base game is limited to constructing a stone axe necessary to fell trees.  You can pick up few rocks and a tree branch to get started.  	Изготовление в базовой игре ограничено созданием каменного топора, необходимого для рубки деревьев.  Для начала достаточно собрать несколько камней и ветку дерева. 
+crime of blood-drinking	вампиризм
+crime of espionage	шпионаж
+crime of murder	убийство
+crime of robbery	ограбление
+crime of theft	кража
+crime of treason	измена
+cry on priest	кричит на священника
+devotional form of music	религиозной жанр музыки
+distracted by unmet needs	довольно сильно рассеян из-за неудовлетворённых потребностей
+due to a shared artistic interest	из-за общего художественного интереса
+due to a shared scholarly interest	из-за общего научного интереса
+eighth eldest child	восьмой ребёнок
+eighth eldest daughter	восьмая дочь
+eighth eldest son	восьмой сын
+Everyone should broaden their horizons.  Any work beyond learning the basics is just a waste.	Каждый должен расширять свои горизонты. Любая работа без обучения основам, лишь пустая трата времени.
+Everything is properly royal, properly furnished.  And yet? 	Все по-королевски, должным образом обставлено. И все же? 
+Family is complicated and those ties be both a boon and a curse.  Sometimes both at once!	Семейные отношения сложны, и семейные узы могут быть как благом, так и проклятием. А иногда и тем и другим!
+famous for your loyalty as a soldier	известен своей верностью солдата
+famous preserver of knowledge	знаменитый хранитель знаний
+fifth eldest child	пятый ребёнок
+fifth eldest daughter	пятая дочь
+fifth eldest son	пятый сын
+find relative	найти родственника
+form of music used during marches and military engagements	жанр музыки, используемый для военных маршей
+form of music used for entertainment	развлекательный жанр музыки
+form of music used to commemorate important events	жанр музыки, предназначенный чтобы ознаменовать даты важных событий
+fourth eldest child	четвёртый ребёнок
+fourth eldest daughter	четвёртая дочь
+fourth eldest son	четвёртый сын
+freezing to death	замерзаете на смерть
+Friends are future enemies.  I don't see the difference.  People do as they must.	Друзья - это будущие враги. Нет никакой разницы. Люди делают то что должны делать.
+gave in to fear of death	поддался страху смерти
+gives sermons, and may be a preacher	читает проповеди, и может стать проповедником
+going there.  Obviously, your copious wit is matched only by your industry!	удивили.  Похоже, ваша мудрость может сравниться только с вашей производством!
+Greetings from our mountain halls to yours.  Let us strengthen our bonds in trade.	Приветствуем вас из наших горных чертогов. Почтение вашим чертогам. Укрепим же наши узы узами торговли.
+has a massive broad body, highly muscular, with thick rolls of lard hanging from it	массивный и коренастый, очень мускулистый, со свисающими складками сала
+Hatches can be placed at the tops of stairwells or above ramps to control movement in the fort when they are forbidden or attached to levers.	Люки можно расположить поверх лестниц или пандусов, чтобы контролировать движение в форте, запретив их или присоединив к рычагам.
+Here you can interact with the objects you are carrying.  Items can be dropped, worn, eaten, thrown, named, etc.  The icon tooltips describe your options for each item.  	Здесь вы можете взаимодействовать с объектами, которые несёте с собой. Предметы можно выбрасывать, надевать, есть, бросать, называть и так далее. Всплывающие подсказки над значками описывают возможные способы взаимодействия с каждым предметом. 
+Here you can travel great distances without having to move in the local mode.  You still become thirsty, hungry, and drowsy while traveling.  	Здесь вы можете путешествовать на большие расстояния, без необходимости двигаться в локальном режиме.  Вы всё равно будете испытывать жажду, голод и сонливость во время путешествия. 
+I am a merchant, yes.  You see, I wish to trade.  Which of my goods do you desire?	Я торговец, да.  Я не прочь поторговать.  Что из моих товаров вам приглянулось?
+If you are carrying too much, you'll see an encumbrance indicator above the inventory button.  Encumbrance can cause you to move very slowly and should be avoided if possible.  	Если вы несёте слишком много, вы увидите индикатор перегрузки над кнопкой инвентаря.  Перегрузка может вас очень сильно замедлить, и её стоит избегать.  
+If you have some [C:6:0:1]Wood[C:7:0:0] stockpiled, you'll be able to place a [C:6:0:0]Carpenter's Workshop[C:7:0:0].  	Если у вас есть [C:6:0:1]Древесина[C:7:0:0], вы сможете построить [C:6:0:0]Мастерскую плотника[C:7:0:0]. 
+in need of sleep	нуждаешься во сне
+in order to avert	чтобы предотвратить
+in order to be brought safely away from	чтобы проводить в безопасное место из
+in order to drink	для того, чтобы пить
+in order to flee	чтобы бежать
+in order to form	чтобы сформировать
+in order to pray	для того, чтобы помолиться
+in order to relax	для того, чтобы отдохнуть
+in order to rescue	чтобы спасти
+in order to study	для того, чтобы учиться
+infamous information source	печально известный источник информации
+infamously quarrelsome	печально известный спорщик
+is fat and very short	толстый и низкий
+is muscular and very short	мускулистый и очень короткий
+is seeking information	ищет информацию
+is skinny and very short	худой и очень низкий
+is somewhat weak and very short	довольно слабый и очень низкий
+Is there ever a time when honesty by itself overrides other considerations?  Say what is right, not what is true.	Было ли когда-либо время, когда сама по себе честность перевешивала другие соображения? Говорите то, что правильно, а не то что истинно.
+is very muscular and very short	очень мускулистый и очень низкий
+is very short	очень короткий
+is very weak and very short	очень слабый и очень низкий
+is weak and skinny and also very short	слабый, худой и очень низкий
+is weak, skinny and very short	слабый, худой и очень низкий
+jamming the	защемляя
+known enemy fighter	известный вражеский боец
+known information source	известный источник информации
+known loyal soldier	известный верный солдат
+known preserver of knowledge	известный хранитель знаний
+known protector of the weak	известный защитник слабых
+known treasure hunter	известный охотник за сокровищами
+leather body part	кожаная часть тела
+Leave it to the besotted dullard to miss the finer points of discourse.  I'm leaving.  Do reflect.	Чего еще ждать от пьяного тупицы.  Я ухожу.  Обдумайте это.
+legendary information source	легендарный источник информации
+legendary preserver of knowledge	легендарный хранитель знаний
+Let's make a safe place to work.  Select [C:5:0:1]Regular Mining[C:7:0:0] mode, to the left of [C:5:0:1]Stair Mining[C:7:0:0] mode.	Давайте создадим безопасное место для работы.  Выберите режим [C:5:0:1]Обычная раскопка[C:7:0:0] слева от режима [C:5:0:1]Раскопка лестниц[C:7:0:0].
+lock the ways into your fortress.  The ways to build traps are as wild as your imagination. 	запри пути в свою крепость.  Способы создания ловушек столь же дикие, как и ваше воображение. 
+main part	большую часть
+Maybe after you've improved.  Prove you have what it takes.  The life of the traveling performer is a hard one.	Вам нужно еще практиковаться. Поговорим, когда вы будете готовы. Жизнь странствующего артиста тяжела.
+ninth eldest child	девятый ребёнок
+ninth eldest daughter	девятая дочь
+ninth eldest son	девятый сын
+none assigned	не назначен
+Not useful unless you retire and subsequently become a resident in Fortress mode.	Бесполезно, пока персонаж не уйдет на пенсию и потом станет жителем в режиме крепости.
+noted information source	знаменитый источник информации
+noted preserver of knowledge	признанный хранитель знаний
+Once the shop is built, open the [C:5:0:1]Creatures[C:7:0:0] info menu.  From there select the [C:5:0:1]Pets/Livestock[C:7:0:0] tab. 	Когда лавка будет построена, откройте информационное меню [C:5:0:1]Существа[C:7:0:0].  Оттуда выберите вкладку [C:5:0:1]Питомцы и скот[C:7:0:0]. 
+out of the wound	из раны
+personal punishment delayed	личное наказание отложено
+personal punishment reduced	личное наказание уменьшено
+Process plants and work with livestock here.  Milk and shear animals, make cheese, and spin thread.	Перерабатывайте растения и работайте здесь со скотом. Здесь можно доить и стричь животных, делать сыр и прячь нитки.
+quite focused with satisfied needs	довольно сильно сосредоточен, благодаря удовлетворённым потребностям
+Relative body size is the most important determiner of wrestling outcomes.  A character's wrestling skill is also important.  	Относительный размер тела - это самый важный фактор, определяющий исход борьбы.  Но навык борьбы тоже важен. 
+rough gems and glass	необработанные самоцветы и стекло
+rumored enemy fighter	известный по слухам вражеский боец
+rumored information source	известный по слухам источник информации
+rumored loyal soldier	известный по слухам верный солдат
+rumored preserver of knowledge	известный по слухам хранитель знаний
+rumored protector of the weak	известный по слухам защитник слабых
+rumored treasure hunter	известный по слухам охотник за сокровищами
+second eldest child	второй ребёнок
+second eldest daughter	вторая дочь
+second eldest son	второй сын
+seventh eldest child	седьмой ребёнок
+seventh eldest daughter	седьмая дочь
+seventh eldest son	седьмой сын
+sixth eldest child	шестой ребёнок
+sixth eldest daughter	шестая дочь
+sixth eldest son	шестой сын
+soap body part	мыльная часть тела
+Some injuries require [C:6:0:1]Splints[C:7:0:0], or [C:6:0:1]Gypsum Plaster Powder[C:7:0:0] for [C:6:0:1]Orthopedic Casts[C:7:0:0].  [C:6:0:1]Soap[C:7:0:0] is necessary to prevent infection. 	Для некоторых травм требуются [C:6:0:1]Шины[C:7:0:0], или [C:6:0:1]Гипсовый порошок[C:7:0:0] для [C:6:0:1]Ортопедического гипса[C:7:0:0].  [C:6:0:1]Мыло[C:7:0:0] необходимо для предотвращения инфекции. 
+something of a dancer	как бы танцор
+something of a flatterer	как бы льстец
+something of a hunter	вроде как охотник
+Sometimes the blunt truth just does more damage.  Think about how the situation will unfold before you speak.	Иногда простая истина несёт большой вред. Подумайте над тем, что будет дальше, прежде чем говорить.
+somewhat focused with satisfied needs	сосредоточен, благодаря удовлетворённым потребностям
+somewhat quarrelsome	немного сварливый
+somewhat violent	немного жестокий
+stopped being the apprentice of	перестал быть учеником 
+stopped being the child of	перестал быть ребёнком 
+stopped being the father of	перестал быть отцом 
+stopped being the master of	перестал быть мастером 
+stopped being the mother of	перестала быть матерью 
+stopped being the owner of	перестал быть владельцем 
+stopped being the parent of	перестал быть родителем 
+stopped being the pet of	перестал быть домашним животным
+such a loyal soldier	очень верный солдат
+tenth eldest child	десятый ребёнок
+tenth eldest daughter	десятая дочь
+tenth eldest son	десятый сын
+the area enclosed by a parabola and a line	площадь фигуры, ограниченной прямой и параболой
+the concept of death	концепция смерти
+the concept of family	концепция семьи
+the concept of hunting	концепция охоты
+the concept of nature	концепция природы
+the concept of war	концепция войны
+The dead are buried in coffins.  Coffins must be placed in their own tomb zone in order to work.  A coffin object must be made before it can be placed.	Мертвых хоронят в гробах. Гробы должны быть размещены в их собственной зоне захоронения, чтобы работать. Предмет для гроба должен быть изготовлен до того, как его можно будет поместить.
+the ghost of a pet	призрак питомца 
+the ghost of an acquaintance	призрак знакомого
+the ghost of my animal training partner	призрак моего партнёра по тренировке животных
+the ghost of my child	призрак моего ребенка
+the ghost of my father	призрак моего отца
+the ghost of my friend	призрак моего друга
+the ghost of my lover	призрак моего любовника
+the ghost of my mother	призрак моей матери
+the ghost of my sibling	призрак моего близкого родственника
+the ghost of my spouse	призрак моего супруга/супруги  
+the great tower	большая башня
+The hold menu also allows you to lead and mount pets.  You can claim stray animals as pets here too.  To name your new pets, use the talk menu.  	Меню захвата также позволяет вести и оседлать домашних животных.  Вы можете также взять бродячих животных в качестве питомцев.  Чтобы дать имя питомцам, используйте меню разговора. 
+the verse paragraph	свободную строфу
+The whole idea of loyalty is pointless.  Acting purely out of loyalty implies acting against one's own best interest.	Идея преданности абсолютно бессмысленна. Действие только из лояльности - это действие против собственных интересов.
+The world isn't always safe.  I can see the value in martial training, the beauty even, but it shouldn't be exalted.	В таком мире нужно уметь постоять за себя. Боевые тренировки - вот, что действительно важно в наше время. Про грацию, конечно, тоже забывать не стоит, но это не главное.
+There is no value in telling the truth thoughtlessly.  Consider the circumstances and say what is best.	Нельзя говорить правду бездумно. Нужно говорить так, как того требуют обстоятельства.
+there was a ceremony	там прошла церемония
+there was a performance	там прошло выступление
+there was a procession	там прошла процессия
+There you can select which [C:2:0:0]Animals[C:7:0:0] to slaughter.  You may need to minimize the tutorial to see the [C:5:0:1]Slaughter[C:7:0:0] buttons.	Там вы можете выбрать, каких [C:2:0:0]животных[C:7:0:0] нужно забить.  Чтобы увидеть кнопки [C:5:0:1]Забить[C:7:0:0], вам может понадобиться свернуть учебник.
+third eldest child	третий ребёнок
+third eldest daughter	третья дочь
+third eldest son	третий сын
+This is the attack menu.  Here you can strike creatures with an item or body part, or you can initiate a dodge or parry movement.  	Это меню атаки.  Здесь вы можете нанести удар существу с помощью предмета или части тела, или начать движение для уклонения или парирования. 
+This is the movement options menu.  Here you can choose your gait and see your current stealth profile.  	Это меню вариантов перемещения.  Здесь вы можете выбрать походку и увидеть текущую степень скрытности.  
+This is the performance menu.  Here you can initiate a poetry recital, tell a story, dance, sing, or play a musical instrument.  	Это меню представления.  Здесь вы можете начать читать стихи, рассказывать истории, танцевать, петь или играть на музыкальном инструменте. 
+This is the projectile aiming menu.  You can shoot projectiles with a launcher like a bow or crossbow, and you can throw almost any object that you are carrying in a grasp.  	Это окно прицеливания.  Вы можете выпускать снаряды с помощью лука или арбалета, а также можете бросать почти любой предмет, который у вас в руках.  
+This is the sleep menu.  Here you can sleep to overcome drowsiness or wait to pass time.	Это меню сна.  Здесь вы можете поспать, чтобы избавиться от сонливости, или подождать какое-то время.
+This is the squad menu. 	Это меню управления отрядом. 
+This is the wrestling menu.  Here you can grab creatures and then execute a variety of wrestling moves.  You can also initiate defensive actions here.  	Это меню борьбы. Здесь вы можете схватить существ и выполнить различные приёмы борьбы.  Также можно выполнять оборонительные действия. 
+This isn't rich soil, but will suffice for now.  Dig deeper to find better soil. 	Это небогатая почва, но пока ее достаточно. Копайте глубже, чтобы найти лучшую почву. 
+This object is heavily worn.  	Этот предмет сильно изношен.  
+This object is in tatters.  	Этот предмет буквально рассыпается.  
+This object is mangled.  	Этот предмет искромсан.  
+This object is threadbare.  	Этот предмет изношен.  
+too proud to give in to death	слишком гордая, чтобы поддаться смерти
+too vain to give in to death	слишком тщеславен, чтобы поддаться смерти
+Trading and bartering happen during conversation.  Trading occurs in shops and bartering happens in every other context.  	Торговля и обмен происходят во время диалогов.  Торговля возможна в магазинах, обмен возможен во всех других ситуациях.  
+untroubled by unmet needs	не обращает внимания на неудовлетворённые потребности
+very focused with satisfied needs	сильно сосредоточен, благодаря удовлетворённым потребностям
+was a failure	завершилось неудачей
+was a resounding failure	завершилось сокрушительным провалом
+was a spectacular failure	завершилось грандиозным провалом
+was an embarrassing failure	завершилось позорным провалом
+was not successful	не увенчалось успехом
+Weapon traps use a weapon or trap component to strike intruders.  Can be used with ranged weapons and loaded with ammo.  Can use multiple weapons at once.	Оружейные ловушки используют оружие или компонент ловушки для поражения нарушителей. Могут использоваться с оружием дальнего боя и заряженными боеприпасами. Можно использовать несколько видов оружия одновременно.
+weaponsmith's shop sign	знак "Лавка оружейника"
+well-known brawler	широко известный драчун
+Whatever possessed you to brave these wilds, where our animal friends are even larger than your kind than usual, we do not know.  But know that this land is sacred to us, these trees more than any others.	Что заставило вас посягнуть на этот девственный дикий край, где наши братья-животные крупнее вашего вида - нам это неведомо.  Но знайте, что земля эта для нас священнее иной, а деревья эти старше прочих.
+wooden body part	деревянная часть тела
+yarn body part	шерстяная часть тела
+Yes, and trade we will!  Simply tell me what interests you and what you're prepared to offer in exchange.	Да, поторгуем!  Просто скажите, что вас интересует, и покажите, что у вас есть на обмен.
+You can also assign [C:5:0:0]Performers[C:7:0:0] to the [C:1:0:1]Temple[C:7:0:0] and even [C:5:0:0]Priests[C:7:0:0] once the [C:1:0:1]Temple[C:7:0:0] becomes more established.	Вы также можете назначить [C:5:0:0]Исполнителей[C:7:0:0] в [C:1:0:1]Храм[C:7:0:0] и даже [C:5:0:0]Священников[C:7:0:0], когда [C:1:0:1]Храм[C:7:0:0] станет более авторитетным.
+You can be powerful or powerless.  The choice is yours, until somebody makes it for you.	Вы можете быть сильны или немощны. Выбор за вами, пока кто-то не сделает его за вас.
+You can climb trees.  First you must establish a hold with a free grasp.  Then you can continue to move up into the air, while maintaining a hold on an adjacent tile.  	Вы можете взбираться на деревья.  Сначала нужно схватиться свободной рукой.  После этого можно продолжить движение вверх, удерживая захват на соседней клетке. 
+You can find water in wells in towns, or in rivers.  Salt and brackish waters are not safe for drinking.  	Воду можно набрать из колодцев в городах или из рек.  Соленая вода не подходит для питья.  
+You don't always need to be slain in combat or starve to death.  If you are in a friendly community, you can retire there.  	Вам необязательно быть убитым в бою или умереть от истощения.  Если вы находитесь в дружественном сообществе, вы можете уйти на пенсию.  
+You might want to adjust the parameters governing drainage.  	Вы можете настроить параметры, регулирующие дренаж.  
+You might want to adjust the parameters governing elevation.  	Вы можете настроить параметры, регулирующие высоту.  
+You might want to adjust the parameters governing rainfall.  	Вы можете настроить параметры, регулирующие количество осадков.  
+You might want to adjust the parameters governing savagery.  	Вы можете настроить параметры, регулирующие суровость природы.  
+You might want to adjust the parameters governing volcanism.  	Вы можете настроить параметры, регулирующие вулканизм.  
+You truly despise life, don't you?  I am beside myself with grief.  Perhaps we will show you how they suffered.	Вы настолько презираете жизнь?  Я вне себя от горя.  Мы заставим вас почувствовать, как они страдали.
+You've finally got your equipment together, such as it is.  Now it's time for action and adventure!  	Наконец-то, вы подготовили необходимое снаряжение.  Вперёд, к приключениям!  
+Your childish games have made me tired.  Perhaps next time I visit you'll take this seriously.	Ваше ребячество утомляет.  Надеюсь, в следующий раз вы будете серьёзнее.
+your more ethical works.  We've come to trade.	вашей высокоэтической работой.  Давайте торговать.
+Your name precedes you.  Thank you for all that you have done.  	Ваша слава летит впереди вас. Спасибо за всё, что вы сделали. 
+[C:7:0:1]A Dwarven Outpost:[C:7:0:0] You have arrived.	[C:7:0:1]Дварфийский Форпост:[C:7:0:0] Вы прибыли.
+[C:7:0:1]A Dwarven Outpost:[C:7:0:0]  You have arrived.	[C:7:0:1]Дварфийский форпост:[C:7:0:0]. Вы прибыли.
+[C:2:0:1]Strike the earth![C:7:0:0]	[C:2:0:1]Ударить землю![C:7:0:0]
+Strike the earth!	Бей землю!
+Assigned residents will only perform tasks in any of their active assigned burrows.	Назначенные жители будут выполнять задачи только в любом из своих активных назначенных нор.
+[C:2:0:1]Strike the earth!	[C:2:0:1]Нанесите удар по земле!
+king consort	король-консорт
+kings consort	короли-консорты
+queen consort	королева-консорт
+queens consort	королевы-консорт
+duke consort	герцог-консорт
+dukes consort	герцоги-консорты
+duchess consort	герцогиня-консорт
+duchesses consort	герцогини-консорты
+count consort	граф-консорт
+counts consort	графы-консорты
+countess consort	графиня-консорт
+countesses consort	графини-консорты
+lord	лорд
+chief advisor	вождь-советник
+chief advisors	Вождь советников
+royal executioner	Палач королевский
+royal executioners	Палачи
+Assigned residents will only	Назначенные жители будут выполнять
+perform tasks in any of their	задачи только в любом из своих
+active assigned burrows.	Активные назначенные норы.
+Small arena	Маленькая арена
+Morale/Fear	Мораль/страх
+DESERT REJECTION	ОТКАЗ ОТ ПУСТЫНИ
+DRAINAGE REJECTION	ОТКАЗ ОТ ДРЕНАЖА
+FOREST REJECTION	ОТКАЗ ОТ ЛЕСА
+GLACIER REJECTION	ОТКАЗ ОТ ЛЕДНИКА
+GRASSLAND REJECTION	ОТКАЗ ОТ ПАСТБИЩ
+HIGH ELEVATION REJECTION	ОТКАЗ ОТ РАБОТЫ НА БОЛЬШОЙ ВЫСОТЕ
+HILLS REJECTION	ОТКАЗ ОТ ХОЛМОВ
+LOW ELEVATION REJECTION	ОТКАЗ ОТ ИСПОЛЬЗОВАНИЯ НИЗКИХ ВЫСОТ
+MEDIUM ELEVATION REJECTION	ОТКАЗ ОТ СРЕДНИХ ВЫСОТ
+MOUNTAIN REJECTION	ОТКАЗ ОТ ГОР
+OCEAN REJECTION	ОТКАЗ ОТ ОКЕАНА
+RAINFALL REJECTION	ОТКАЗ ОТ ВЫПАДЕНИЯ ОСАДКОВ
+SAVAGERY REJECTION	ОТКАЗ ОТ ДИКОЙ СРЕДЫ
+SWAMP REJECTION	ОТКАЗ ОТ БОЛОТА
+TUNDRA REJECTION	ОТКАЗ ОТ ТУНДРЫ
+VOLCANISM REJECTION	ОТКАЗ ОТ ВУЛКАНИЗМА
+ALLOW THIS REJECTION TYPE and continue reporting others.	РАЗРЕШИТЕ ЭТОТ ТИП ОТКАЗА и продолжайте сообщать о других.
+UNABLE TO PLACE CONTROLLABLE CIVILIZATION	НЕВОЗМОЖНО РАЗМЕСТИТЬ КОНТРОЛИРУЕМУЮ ЦИВИЛИЗАЦИЮ
+UNABLE TO PLACE ENOUGH CIVILIZATIONS	НЕВОЗМОЖНО РАЗМЕСТИТЬ ДОСТАТОЧНОЕ КОЛИЧЕСТВО ЦИВИЛИЗАЦИЙ
+NO BINDING	НЕТ КЛАВИШИ
+Spouse:	Супруг:
+Child:	Ребенок:
+Lover:	Любовник:
+Alias:	Псевдоним:
+Ally:	Союзник:
+Author:	Автор:
+Civilization:	Цивилизация:
+Parent Civ:	Родительская цивилизация:
+Owner:	Владелец:
+Profession:	Профессия:
+Relationship:	Отношение:
+Priest:	Священник:
+Officer:	Офицер:
+Population:	Население:
+Worships	Поклоняется
+Notable Kill	Известное убийство
+Other Kill	Другое убийство
+(associated civilization)[R]	(ассоциированная цивилизация)[R]
+(militant worshippers)[R]	(воинствующие последователи)[R]
+(religious worshippers)[R]	(религиозные последователи)[R]
+River:	Река:
+Brook:	Ручей:
+Stream:	Поток:
+Mountain:	Гора:
+Volcano:	Вулкан:
+Trees:	Деревья:
+Surroundings:	Окружение:
+Temperature:	Климат:
+Distance:	Расстояние:
+Timeline:	Линия времени:
+Seed:	Зерно:
+History Seed:	Зерно истории:
+Name Seed:	Зерно имён:
+Creature Seed:	Зерно существ:
+Witness:	Свидетель:
+Convicted:	Осуждённый:
+Accuses:	Обвиняемый:
+Implicates:	Подразумевает:
+Reported:	Сообщено:
+Needs:	Нужно:
+Unmet need:	Нужда:
+Squad:	Отряд:
+Broker:	Брокер:
+Bookcases:	Книжные шкафы:
+Chairs:	Стулья:
+Tables:	Столы:
+Value:	Стоимость:
+Weight:	Вес:
+Date:	Дата:
+Keywords:	Кл. слова:
+Toward you:	К вам:
+In party:	В группе:
+Intimidate:	Угрожающе:
+Persuade:	Убеждающе:
+Outpost Revisited:[C:7:0:0] You have returned.	Форпост посещен вновь:[C:7:0:0] Вы вернулись.
+[C:7:0:0]This is common knowledge where you are from.	[C:7:0:0]Это общее знание, откуда вы.
+[C:2:0:1]You have been ordered to kill this creature.	[C:2:0:1]Вам дан приказ убить это существо.
+[C:5:0:1]This creature is known to be dead.	[C:5:0:1]Известно, что это существо мертво.
+Ability to fly lost	Потеря способности летать
+Ability to fly somewhat impaired	Немного нарушена способность летать
+Ability to grasp lost	Возможность схватить потерянный
+Ability to grasp somewhat impaired	Немного нарушена способность схватывать
+Ability to stand lost	Возможность стоять потерянная
+Ability to stand somewhat impaired	Немного затруднено стоять
+Advanced rot	Прогрессирующее гниение
+Artery torn	Артерия разорвана
+Broken apart	Разбит на части
+Bruised ligament	Ушибленная связка
+Bruised tendon	Ушибленное сухожилие
+Butchered	Убит на бойне
+Cannot breathe	Не могу дышать
+Cleaned	Очистил
+Complete numbness	Полное без чувств
+Completely numb	Полностью онемел
+Compound fracture	Сложный перелом
+Crutch required	Нужна костыль
+Cut apart	Разрезан на части
+Dented	Повреждён
+Diagnosis required	Необходима диагностика
+Dizziness	Головокружение
+Evaluated	Оценен
+Extreme swelling	Острая отечность
+Function totally impaired	Функция полностью нарушена
+Gelded	Кастрирован
+Has been sutured	Было зашито
+Heavy bruising	Тяжёлое ушибание
+In traction	Подвергнут вытяжению
+Light bruising	Лёгкое ушибание
+Major artery torn	Мажорная артерия разорвана
+Minor blistering	Мелкая покраснение кожи
+Minor boiling	Кипящая травма
+Minor burn	Малый ожог
+Minor condensation	Мелкая конденсация
+Minor freezing	Лёгкая заморозка
+Minor frost-bite	Лёгкое замерзание
+Minor melting	Плавятся предметы
+Minor pain	Малая боль
+Minor rot	Малое гниение
+Minor swelling	Мелкая опухоль
+Moderate blistering	Умеренное покрывание пузырями
+Moderate blood loss	Умеренная потеря крови
+Moderate boiling	Умеренное кипение
+Moderate bruising	Умеренная ушибая
+Moderate burn	Умеренный ожог
+Moderate condensation	Умеренная конденсация
+Moderate fever	Умеренная лихорадка
+Moderate freezing	Умеренное замораживаетесь
+Moderate frost-bite	Умеренный мороз
+Moderate melting	Умеренное плавление
+Moderate pain	Умерительная боль
+Moderate rot	Умеренное гниение
+Moderate swelling	Умеренное опухание
+Motor nerve damage	Ущерб двигательному нерву
+Motor nerve severed	Двигательный нерв разорван
+Nausea	Тошнота
+Needs cleaning	Нужда в уборке
+Needs dressing	Нужда в повязке
+Needs immobilization	Нужда в иммобилизации
+Needs setting	Нужды настройки
+Needs surgery	Нужда в хирургии
+Needs sutures	Нужда в налаживании швов
+Needs traction	Нуждается в вытяжении
+No evaluated wounds	Нет оцененных ран
+No health problems	Нет проблем со здоровьем
+No medical history	Нет медицинской истории
+No treatment scheduled	Нет назначенного лечения
+No wounds	Нет ран
+Overlapping fracture	Перекрывающаяся ломка
+Overlapping fracture (in traction)	Перекрывающаяся трещина (в вытяжке)
+Paralysis	Паралич
+Partial numbness	Частичная без чувств
+Partial paralysis	Частичная паралич
+Partially impaired function	Частично нарушена функция
+Partially numb	Частично онемел
+Rotten -- inoperable	Гнилой – не подлежит ремонту
+Sensory nerve damage	Ущерб чувствительному нерву
+Sensory nerve severed	Чувствительный нерв разорван
+Serious blistering	Серьёзное покрывание пузырями
+Serious boiling	Серьёзно кипящий
+Serious burn	Серьёзный ожог
+Serious condensation	Серьёзное сжатие
+Serious fever	Серьёзная лихорадка
+Serious freezing	Серьёзное замораживание
+Serious frost-bite	Серьёзный мороз
+Serious melting	Серьёзное плавление
+Severe blood loss	Глубокая кровь Потеря
+Slight fever	Небольшая лихорадка
+Slight numbness	Легкое онемение
+Slight pain	Небольшая боль
+Slightly impaired function	Немного нарушена функция
+Slightly numb	Немного онемел
+Smashed apart	Раздроблен
+Some sluggishness	Некоторое медлительность
+Spilled	Перелит
+Sprained ligament	Растянута связка
+Strained tendon	Растянутая связка
+Time before time	Время до времени
+Torn apart	Разорван
+Torn ligament	Разорванная связка
+Torn tendon	Разорванное сухожилие
+Trouble breathing	Неприятность Дыхание
+Vision impaired	Зрение нарушено
+Vision lost	Зрение потеряно
+Vision somewhat impaired	Зрение несколько нарушено
+[C:6:0:0]Stockpiles[C:7:0:0] are placed with the [C:5:0:1]Stockpile[C:7:0:0] button (highlighted.)	[C:6:0:0]Склады[C:7:0:0] располагаются с помощью кнопки [C:5:0:1]Склад[C:7:0:0] (выделена)
+It's time to build a [C:6:0:0]Stockpile[C:7:0:0] underground to unload them.	Время построить [C:6:0:0]Склад[C:7:0:0] подземный, чтобы разгрузить их.
+[C:6:0:0]Stockpiles[C:7:0:0] are crucial to moving supplies around your fortress where they are needed.	[C:6:0:0]Склады[C:7:0:0] являются важны для движения припасов в крепости, где они необходимы.
+Click two corners of a rectangle somewhere safe to place your pile.	Нажмите на два угла прямоугольника в безопасном месте, чтобы разместить свой склад.
+Right-clicking can always be used to close most menus, as well as	Правой кнопкой мыши можно всегда закрыть большинство меню, а также
+There are several ways to mine.	Существует несколько способов добывать.
+Stairwells (selected) start at one elevation and are completed at the next.	Лестницы (выбрано) начинаются с одной высоты и завершены на следующей.
+[C:2:0:1]Click[C:7:0:0] the surface, [C:2:0:1]move the camera down one level[C:7:0:0], and [C:2:0:1]click[C:7:0:0] the underground.	[C:2:0:1]Нажмите[C:7:0:0] на поверхность, [C:2:0:1]переместите камеру вниз на один уровень[C:7:0:0], и [C:2:0:1]нажмите[C:7:0:0] в подземелье.
+Reversing the order also works.	Можно и в обратном порядке.
+Now we'll unpause the game and let the miner finish the task.	Теперь мы возобновим игру и дадим минеру закончить задачу.
+The view will be dark underground until you begin mining.	Взгляд будет темным подземным, пока вы не начнете добывать руду.
+You can move the camera to the surface with the surface button (highlighted.)	Вы можете переместить камеру на поверхность с помощью кнопки поверхности (подсвеченной)
+The underground rectangle must be near the surface, where there is soil (loam, clay, or sand.)	Надземная прямоугольная площадь должна находиться близко к поверхности, где есть почва (луг, глина или песок)
+One level down should suffice, before you hit rock.	Одна ступенька вниз должна быть достаточно, прежде чем вы столкнетесь с камнем.
+If there is a river or pond nearby you may consider fishing.	Если рядом есть река или пруд, вы можете рассмотреть рыбалку.
+If the water isn’t frozen, a worker with the fishing labor assigned will begin fishing automatically.	Если вода не замерзла, рабочий с назначенным рыболовством начнет ловлю автоматически.
+If the water isn't frozen, a worker with the fishing labor assigned will begin fishing automatically.	Если вода не замерзла, рабочий с назначенным рыболовством начнет ловлю автоматически.
+And remember: [C:2:0:1]Losing is fun!	И помните: [C:2:0:1]Умение проигрывать весело!
+And remember: [C:2:0:1]Losing is fun, and now it's personal!	И помните: [C:2:0:1]Потерять интересно, и теперь это лично!
+Press [KEY:8] to unpause or use the highlighted controls at the top of the screen.	Нажмите [KEY:8] для возобновления или используйте подсвеченные кнопки в верхней правой части экрана.
+This can be used to view your injuries, skills and needs.	Это можно использовать для просмотра своих ран, навыков и потребностей.
+Your character generally starts with a variety of local knowledge, including a few places to have an adventure.	Ваш персонаж обычно начинает с разнообразными местными знаниями, включая несколько мест для приключения.
+In particular, this is an easy way to pick things up.	В частности, это простой способ поднять предметы.
+People can share troubles they'd like your help with, and you can also trade with shopkeepers or barter with most others.	Люди могут делиться проблемами, с которыми они хотели бы вашего помощи, и вы также можете торговать с торговцами или обмениваться с большинством других.
+Hunting is an important way to get food.	Охотничий промысел важен для получения еды.
+The base game has limited crafting.	В базовой игре ограничено кузнечное дело.
+If the conflict has not reached a No Quarter state, your opponent should stand down.	Если конфликт не достиг состояния Без Милосердия, ваш соперник должен сдаться.
+If your weapons are drawn and you aren't a local soldier, people may panic.	Если оружие вытянуто и вы не местный солдат, люди могут запаниковать.
+Parrying is by weapon skill and only works on other weapons.	Отбивание работает по навыку владения оружием и действует только на другие виды оружия.
+Your retired and abandoned fortresses are available to visit, if you can remember where to find them.	Ваши отставные и заброшенные крепости доступны для посещения, если вы можете вспомнить, где их найти.
+You may also leave a cleared space your tavern-goers will use as a dance floor.	Вы также можете оставить свободное место, которое посетители вашего таверны будут использовать в качестве танцпола.
+In the [C:6:0:1]Temple Info Menu[C:7:0:0] you can see the value of the [C:1:0:1]Temple[C:7:0:0].	В меню [C:6:0:1]Информация о Храме[C:7:0:0] вы можете увидеть стоимость [C:1:0:1]Храма[C:7:0:0].
+[C:6:0:0]Tables[C:7:0:0] for your [C:5:0:0]Scribes[C:7:0:0] to work on.	[C:6:0:0]Столы[C:7:0:0] для работы ваших [C:5:0:0]писцов[C:7:0:0].
+Your unfortunate citizens are taken to the [C:1:0:1]Hospital[C:7:0:0] when injured.	Ваше несчастное население направляется в [C:1:0:1]Госпиталь[C:7:0:0], когда получает ранение.
+Then from the [C:5:0:1]Squad[C:7:0:0] menu you can assign your first squad, led by the [C:5:0:0]Commander[C:7:0:0].	Затем из меню [C:5:0:1]Сотня[C:7:0:0] вы можете назначить свою первую сотню, возглавляемую [C:5:0:0]Командиром[C:7:0:0].
+You can make a [C:3:0:1]Station[C:7:0:0] order to have your squad stand in that position.	Вы можете сделать приказ [C:3:0:1]Пост[C:7:0:0], чтобы иметь свою команду стоять на этой позиции.
+The inhabitants also like to drink from [C:6:0:1]Goblets[C:7:0:0], [C:6:0:1]Cups[C:7:0:0], or [C:6:0:1]Mugs[C:7:0:0].	Жители также любят пить из [C:6:0:1]Кубков[C:7:0:0], [C:6:0:1]Чашек[C:7:0:0] или [C:6:0:1]Кружек[C:7:0:0].
+[C:6:0:1]Barrels[C:7:0:0], and [C:6:0:1]Bags[C:7:0:0].	[C:6:0:1]Бочки[C:7:0:0], и [C:6:0:1]Мешки[C:7:0:0].
+Failed to save active game; synchronization would likely result in corruption, so this has not been done.	Не удалось сохранить активную игру; синхронизация, скорее всего, приведет к коррупции, поэтому это не было сделано.
+Check for problems such as your storage being too full.	Проверьте, нет ли проблем, таких как переполнение хранилища.
+Put on	Надеть
+Put in	Класть внутрь
+Throw at	Кинуть в
+Throw by	Бросок с помощь
+Adventure: Get Date	Приключение: Получить финик
+Adventure: Get Temperature	Приключение: Получить температуру
+Adventure: Get Weather	Приключение: Получить Погоду
+Adventure: Inv. Put In	Приключение: Внесение в Инвентарь
+Adventure: Inv. Wear	Приключение: Инвентарь. Ношение
+Put on 	Надеть 
+Put in 	Класть внутрь 
+Throw at 	Кинуть в 
+Throw by 	Бросок с помощь 
+Go into hiding	Укрываться
+hiding	скрывают
+hearth	Земляничка
+You emerged from the wilds and managed to prove yourself to the locals.	Вы вышли из дикой природы и сумели доказать себя местным населению.
+The party:	Вечеринка:
+Remove Existing	Удалить существующее
+Remove Plans	Удалить Планы
+Remove Zone Rect	Удалить Зону прямоугольную
+Remove Pet	Удалить питомца
+Tables are required for dining.	Для столовой необходимы столы.
+A chair should be placed adjacent to the table.	Стул следует поставить рядом со столом.
+A table object must be made before it can be placed.	Стол должен быть создан до того, как его можно будет разместить.
+Your most valuable objects can be placed for display in rooms to increase their value and to entertain passing citizens.	Ваши наиболее ценные объекты можно разместить для демонстрации в комнатах, чтобы увеличить их ценность и развлекать проходящих граждан.
+A pedestal or display case must be made before it can be placed.	Перед тем, как можно положить его, необходимо сделать пьедестал или витрину.
+What will you do with 	Что вы хотите сделать с 
+Where do you put 	Куда вы хотите положить 
+Click a target or move the cursor and press 	Кликните по цели или переместите курсор и нажмите 
+Move the cursor to view and press 	Передвигайте курсор, чтобы просмотреть и нажмите 
+You can prepare in advance with 	Вы можете заранее приготовиться с помощью 
