@@ -26,8 +26,12 @@ jobs:
         shell: bash
         run: HOOK_VERSION=${{ github.sha }} cargo build --release
 
+      - name: Rename dll for the game
+        shell: bash
+        run: cp ./target/release/dfint_hook.dll ./target/release/dfhooks_dfint.dll
+
       - name: Upload artifact (win)
         uses: actions/upload-artifact@v7
         with:
-          name: dfint_hook.dll
-          path: ./target/release/dfint_hook.dll
+          name: dfhooks_dfint
+          path: ./target/release/dfhooks_dfint.dll
