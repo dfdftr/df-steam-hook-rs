@@ -24,7 +24,7 @@ jobs:
 
       - name: Apply log patch
         shell: bash
-        run: cp patch/misslog.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
+        run: cp patch/misslog.rs patch/template.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
 
       - name: Build
         shell: bash
