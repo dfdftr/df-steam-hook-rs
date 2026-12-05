@@ -18,10 +18,6 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
-      - name: Apply log patch
-        shell: bash
-        run: cp patch/misslog.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
-
       - name: Build
         shell: bash
         run: HOOK_VERSION=${{ github.sha }} cargo build --release
